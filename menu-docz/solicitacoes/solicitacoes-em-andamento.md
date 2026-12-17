@@ -24,6 +24,12 @@ layout:
 
 # Solicitações em Andamento
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissões de consulta e atendimento**</mark>
+
+<mark style="color:red;">**Visualizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite consultar os pedidos;</mark> <mark style="color:red;"></mark><mark style="color:red;">**Guarda**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita as atividades operacionais de atendimento de O.S., respeitando o fluxo e a atribuição ao responsável.</mark>
+{% endhint %}
+
 Essa tela permite visualizar, filtrar e acompanhar as solicitações em andamento registradas no sistema, com informações detalhadas sobre tipo, status, solicitante, SLA e tempo decorrido.
 
 <figure><img src="../../.gitbook/assets/image (350).png" alt=""><figcaption></figcaption></figure>

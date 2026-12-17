@@ -17,9 +17,19 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Como fazer solicitações de objeto?
+
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos para abrir uma solicitação**</mark>
+
+* <mark style="color:red;">**Realizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite abrir pedidos pelo carrinho, como empréstimos e digitalizações.</mark>
+* <mark style="color:red;">**Realizar Solicitação de Implantação**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite criar solicitações de implantação pela opção própria.</mark>
+* <mark style="color:red;">**Visualizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite acompanhar solicitações.</mark>
+{% endhint %}
 
 Por meio do painel de pesquisa de objetos, o usuário pode selecionar caixas ou documentos e abrir uma Ordem de Serviço (OS) conforme a ação desejada — como digitalização, empréstimos, devolução ou guarda.
 
@@ -61,7 +71,7 @@ Nesses casos, o sistema exibe uma mensagem explicando o motivo.\
 {% step %}
 Na nova tela, selecione o **tipo de solicitação** (empréstimo, implantação, digitalização, devolução, etc.)
 
-<mark style="background-color:blue;">Clique em</mark> <mark style="background-color:blue;"></mark><mark style="background-color:blue;">**"Continuar"**</mark><mark style="background-color:blue;">.</mark>
+<mark style="background-color:blue;">Clique em</mark> <mark style="background-color:blue;">**"Continuar"**</mark><mark style="background-color:blue;">.</mark>
 
 <figure><img src="https://manualsosdocs.gitbook.io/~gitbook/image?url=https%3A%2F%2F4270511437-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FTOkpktW1KcGIR73wpKDq%252Fuploads%252FpZ76eygoBLqZtIYkwcWg%252Fimage.png%3Falt%3Dmedia%26token%3Dae37e3d5-1742-4d6f-81e0-c523b9d47eac&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=e35021fb&#x26;sv=2" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -73,7 +83,7 @@ Preencha os Campos Obrigatórios
 
 **📋 Preenchimento dos campos da Ordem de Serviço**
 
-<table><thead><tr><th width="185">Campo</th><th>Descrição</th></tr></thead><tbody><tr><td><sup><strong>Tipo de Solicitação</strong></sup></td><td> <sup>Campo preenchido automaticamente pelo sistema.</sup></td></tr><tr><td><sup><strong>Prioridade *:</strong></sup></td><td><sup>Defina o nível de urgência da solicitação (ex: baixa, média ou alta).</sup></td></tr><tr><td><sup><strong>Responsável pelo Transporte *:</strong></sup> </td><td><sup>Indique se o transporte será de responsabilidade do <strong>cliente</strong> ou da <strong>SOS Docs</strong>.</sup><br><img src="https://manualsosdocs.gitbook.io/~gitbook/image?url=https%3A%2F%2F4270511437-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FTOkpktW1KcGIR73wpKDq%252Fuploads%252FbM4rgIVUJoHXH6CHOU7g%252Fimage.png%3Falt%3Dmedia%26token%3D9ceecbd2-33ee-42c0-a12e-9b3d5d1be7fb&#x26;width=300&#x26;dpr=4&#x26;quality=100&#x26;sign=11317a30&#x26;sv=2" alt=""></td></tr><tr><td><sup><strong>Departamento e Local de Recolhimento/Entrega:</strong></sup> </td><td><sup>Selecione o departamento e o local onde os objetos (caixas ou documentos) serão recolhidos ou entregues.</sup></td></tr><tr><td><sup><strong>Tempo de duração do empréstimo (em dias):</strong></sup> </td><td><sup>Caso essa funcionalidade esteja habilitada no seu contrato, o usuário que abriu a Ordem de Serviço será notificado sobre os objetos emprestados, conforme o tempo definido na solicitação.</sup></td></tr></tbody></table>
+<table><thead><tr><th width="185">Campo</th><th>Descrição</th></tr></thead><tbody><tr><td><sup><strong>Tipo de Solicitação</strong></sup></td><td><sup>Campo preenchido automaticamente pelo sistema.</sup></td></tr><tr><td><sup><strong>Prioridade *:</strong></sup></td><td><sup>Defina o nível de urgência da solicitação (ex: baixa, média ou alta).</sup></td></tr><tr><td><sup><strong>Responsável pelo Transporte *:</strong></sup></td><td><sup>Indique se o transporte será de responsabilidade do <strong>cliente</strong> ou da <strong>SOS Docs</strong>.</sup><br><img src="https://manualsosdocs.gitbook.io/~gitbook/image?url=https%3A%2F%2F4270511437-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FTOkpktW1KcGIR73wpKDq%252Fuploads%252FbM4rgIVUJoHXH6CHOU7g%252Fimage.png%3Falt%3Dmedia%26token%3D9ceecbd2-33ee-42c0-a12e-9b3d5d1be7fb&#x26;width=300&#x26;dpr=4&#x26;quality=100&#x26;sign=11317a30&#x26;sv=2" alt=""></td></tr><tr><td><sup><strong>Departamento e Local de Recolhimento/Entrega:</strong></sup></td><td><sup>Selecione o departamento e o local onde os objetos (caixas ou documentos) serão recolhidos ou entregues.</sup></td></tr><tr><td><sup><strong>Tempo de duração do empréstimo (em dias):</strong></sup></td><td><sup>Caso essa funcionalidade esteja habilitada no seu contrato, o usuário que abriu a Ordem de Serviço será notificado sobre os objetos emprestados, conforme o tempo definido na solicitação.</sup></td></tr></tbody></table>
 {% endstep %}
 
 {% step %}
@@ -103,8 +113,8 @@ Durante o processo de solicitação, acesse a aba **“Compartilhamento”** e p
 {% endstep %}
 
 {% step %}
-Clique em **“Enviar Solicitação”** para concluir o processo. \
-<mark style="background-color:blue;">➕ Se desejar incluir mais de um documento ou caixa no mesmo pedido, clique em</mark> <mark style="background-color:blue;"></mark><mark style="background-color:blue;">**“Adicionar Mais Itens”**</mark> <mark style="background-color:blue;"></mark><mark style="background-color:blue;">antes de finalizar.</mark>
+Clique em **“Enviar Solicitação”** para concluir o processo.\
+<mark style="background-color:blue;">➕ Se desejar incluir mais de um documento ou caixa no mesmo pedido, clique em</mark> <mark style="background-color:blue;">**“Adicionar Mais Itens”**</mark> <mark style="background-color:blue;">antes de finalizar.</mark>
 
 ![](https://manualsosdocs.gitbook.io/~gitbook/image?url=https%3A%2F%2F4270511437-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FTOkpktW1KcGIR73wpKDq%252Fuploads%252FhnMJCw8KL8XbcG4Nt9EF%252Fimage.png%3Falt%3Dmedia%26token%3D6aee0ea2-012e-4dab-b382-3b8d456cb433\&width=768\&dpr=4\&quality=100\&sign=e34c9b79\&sv=2)
 {% endstep %}
@@ -197,7 +207,5 @@ Confira abaixo as regras para cada tipo de solicitação:
 <table><thead><tr><th width="148.99993896484375" align="center">🧾 Tipo de O.S.</th><th width="126.63629150390625" align="center">📦 Objeto</th><th>✅ Condições para Abertura</th></tr></thead><tbody><tr><td align="center"><strong>Digitalização</strong></td><td align="center">Documento</td><td><ul><li>Deve estar em <strong>caixa implantada</strong> com status <strong>ARQUIVADO</strong></li><li>Não pode conter <strong>imagem nem arquivo digital</strong></li></ul></td></tr><tr><td align="center"><strong>Empréstimo</strong></td><td align="center">Caixa e/ou Documento</td><td><ul><li>Status deve ser <strong><code>ARQUIVADO</code></strong></li><li><strong>Não pode estar</strong> como: <code>EMPRESTADO</code> <code>NÃO IMPLANTADO</code> <code>SOLICITADO</code> ou <code>EM MOVIMENTAÇÃO</code></li></ul></td></tr><tr><td align="center"><strong>Devolução</strong></td><td align="center"><sub>Caixa e/ou Documento</sub></td><td>O item deve estar com status <code>EMPRESTADO</code></td></tr><tr><td align="center"><strong>Implantação</strong></td><td align="center"><sub>Caixa e/ou Documento</sub></td><td>O item deve estar com status <code>NÃO IMPLANTADO</code></td></tr><tr><td align="center"><strong>Cópia</strong></td><td align="center"><sub>Documento</sub></td><td>O documento deve estar com status <code>ARQUIVADO</code></td></tr><tr><td align="center"><strong>Atualização Cadastral</strong></td><td align="center"><sub>Caixa e/ou Documento</sub></td><td><ul><li>Status deve ser <code>ARQUIVADO</code> ou <code>EM TRATAMENTO</code></li><li>🔐 Ação permitida apenas para <strong>Administradores ou Guarda</strong></li></ul></td></tr><tr><td align="center"><strong>Expurgo</strong></td><td align="center"><sub>Caixa e/ou Documento</sub></td><td>O item deve estar com status <code>ARQUIVADO</code></td></tr><tr><td align="center"><strong>Saída Definitiva</strong></td><td align="center"><sub>Caixa e/ou Documento</sub></td><td>O item deve estar com status <code>ARQUIVADO</code></td></tr><tr><td align="center"><strong>Reimplantação</strong></td><td align="center"><sub>Caixa e/ou Documento</sub></td><td>O item deve estar com status <code>SAÍDA DEFINITIVA</code></td></tr><tr><td align="center"><strong>Movimentação</strong></td><td align="center"><sub>Caixa e/ou Documento</sub></td><td><ul><li>O item deve estar com status <code>ARQUIVADO</code> , <code>EM EXPEDIÇÃO</code><br>ou <code>EM TRATAMENTO</code></li><li>⛔ Não é possível abrir outras solicitações quando o status for<br><code>EM MOVIMENTAÇÃO</code></li></ul></td></tr><tr><td align="center"><strong>Solicitação de Suprimentos</strong></td><td align="center"><hr></td><td>🔐 O usuário deve ter a permissão <strong>"Pode Realizar Solicitação"</strong></td></tr><tr><td align="center"><strong>Recolhimento</strong></td><td align="center"><sub>Caixa e/ou Documento</sub></td><td>Utilizada para solicitar o recolhimento de documentos ou objetos documentais, seguindo o fluxo padrão de Ordens de Serviço do sistema.</td></tr></tbody></table>
 
 </details>
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

@@ -55,7 +55,11 @@ A funcionalidade **Nova Pasta** permite que o usuário **crie uma nova pasta ou 
 
 A funcionalidade **Navegar por Fotolabel** permite que o usuário visualize **todas as fotolabels das caixas de um projeto ao mesmo tempo**, facilitando o controle de qualidade sem a necessidade de abrir caixa por caixa no repositório de documentos.
 
-Essa opção está disponível **somente para usuários com a permissão “Navegar por Fotolabel”** ativa no sistema.
+{% hint style="info" %}
+<mark style="color:red;">**Permissão para navegar por Fotolabel**</mark>
+
+<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Navegar por Fotolabel**</mark> <mark style="color:red;"></mark><mark style="color:red;">e acesso ao projeto/pasta cujas imagens serão consultadas.</mark>
+{% endhint %}
 
 #### 🚀 Como acessar
 
@@ -194,7 +198,5 @@ A funcionalidade **Remover** permite que o usuário **exclua uma pasta seleciona
 <figure><img src="../../../.gitbook/assets/© 2025 SOS Docs  Todos os direitos reservados. (1280 x 500 px) (1440 x 900 px) (9).gif" alt=""><figcaption></figcaption></figure>
 
 </details>
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

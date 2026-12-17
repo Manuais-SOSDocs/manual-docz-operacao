@@ -84,9 +84,10 @@ Dessa forma, cada conjunto documental pode possuir seus próprios critérios de 
 ##### Configuração das Regras de Embarque
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisito de acesso**</mark>
+<mark style="color:red;">**Requisitos de acesso**</mark>
 
-<mark style="color:red;">A configuração é feita por projeto, por usuários autorizados a gerenciar suas configurações. Se o recurso de edição não estiver disponível, verifique a permissão de gerenciamento e a regra Gerenciar no projeto.</mark>
+* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Pode Gerenciar Projetos dos Clientes**</mark><mark style="color:red;">, conforme o perfil de acesso.</mark>
+* <mark style="color:red;">Para usuários não administradores, o projeto precisa estar vinculado ao usuário com a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar**</mark><mark style="color:red;">. Se a opção de configuração não aparecer, confira o acesso ao projeto com o responsável.</mark>
 {% endhint %}
 
 <details>

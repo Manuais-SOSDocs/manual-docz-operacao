@@ -1,5 +1,13 @@
 # Aba - Detalhes
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissões para consulta e edição**</mark>
+
+* <mark style="color:red;">**Indexador**</mark><mark style="color:red;">: permite editar os metadados do objeto e, quando disponível, criar volume.</mark>
+* <mark style="color:red;">**Indexar Arquivos**</mark><mark style="color:red;">: permite editar metadados de arquivos digitais na aba Arquivos.</mark>
+* <mark style="color:red;">**Visualizar Dados Ocultados pela LGPD**</mark><mark style="color:red;">: permite visualizar metadados protegidos pela configuração de privacidade. Restrições de edição do documento finalizado continuam válidas.</mark>
+{% endhint %}
+
 A aba **Detalhes** permite consultar os metadados associados ao objeto. Essas informações podem ter sido preenchidas manualmente durante a indexação ou obtidas automaticamente por meio da leitura de documentos utilizando tecnologias de reconhecimento de caracteres (OCR).
 
 Além da consulta, esta aba também possibilita a edição dos metadados, desde que o usuário possua as permissões necessárias para realizar atividades de indexação.
@@ -26,7 +34,7 @@ Nesta aba, no **canto superior esquerdo**, estão disponíveis as seguintes aç�
 
 clique no ícone de disquete para salvar alterações realizadas nos metadados do documento.
 
-_<mark style="color:$warning;">Esta ação estará disponível apenas para usuários com permissão de indexador e indexar arquivos.</mark>_
+<mark style="color:red;">Para editar os metadados do objeto, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Indexador**</mark><mark style="color:red;">. Para editar os metadados dos arquivos vinculados, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Indexar Arquivos**</mark><mark style="color:red;">.</mark>
 
 <figure><img src="../../../../.gitbook/assets/image (548).png" alt=""><figcaption></figcaption></figure>
 
@@ -140,7 +148,5 @@ Os [campos de metadados](../../campos.md) podem ser personalizados conforme as e
 * **Observações**
 
 </details>
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

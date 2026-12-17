@@ -18,6 +18,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Grupos
@@ -54,6 +56,12 @@ Pronto! O grupo foi criado com sucesso.
 
 <summary><strong>👤 Para incluir um usuário em um grupo já existente</strong></summary>
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissão para atribuir usuários ao grupo**</mark>
+
+<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrar Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a atribuição de usuários a grupos.</mark>
+{% endhint %}
+
 1. Na grid da esquerda, selecione o grupo desejado.\
    O grupo será exibido na grid da direita com o título <mark style="color:red;">**\[Editando]**</mark>.
 2. Vá até o campo **"Selecione os usuários"**.
@@ -65,7 +73,5 @@ Usuário adicionado ao grupo com sucesso.
 {% endhint %}
 
 </details>
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

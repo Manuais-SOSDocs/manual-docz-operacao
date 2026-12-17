@@ -5,7 +5,10 @@ A aba **Adicionar** é utilizada para incluir novos arquivos no objeto. Por meio
 Os arquivos podem ser adicionados selecionando-os manualmente no computador ou por meio do recurso de arrastar e soltar (drag and drop). Após a conclusão do upload, os arquivos passam a ficar disponíveis na aba **Arquivos**, onde poderão ser visualizados e gerenciados conforme as permissões do usuário.
 
 {% hint style="info" %}
-**Importante:** Para adicionar novos arquivos ao objeto, o usuário deve possuir a permissão **Adicionar Arquivos**.
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+* <mark style="color:red;">Possuir a permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Upload**</mark><mark style="color:red;">, que permite adicionar arquivos ao objeto, e ter acesso ao documento ou caixa de destino.</mark>
+* <mark style="color:red;">O botão Adicionar Arquivos é a ação de inclusão; o cadastro da permissão é apresentado como Realizar Upload na página de permissões.</mark>
 {% endhint %}
 
 <figure><img src="../../../../.gitbook/assets/image (562).png" alt=""><figcaption></figcaption></figure>
@@ -89,7 +92,5 @@ A tabela abaixo apresenta o comportamento esperado para cada formato suportado:
 <table><thead><tr><th width="108.66665649414062">Formato</th><th width="162.88888549804688">Tipo</th><th width="271.22222900390625">Comportamento no Sistema</th><th width="121.92352294921875">Assinatura</th></tr></thead><tbody><tr><td>PDF</td><td>Documento</td><td>Visualização direta no sistema e download</td><td>Permitida</td></tr><tr><td>TIFF</td><td>Imagem</td><td>Visualização no visualizador do sistema e download</td><td>Não permite assinatura</td></tr><tr><td>WAV</td><td>Áudio</td><td>Reprodução no visualizador do sistema e download</td><td>Não permite assinatura</td></tr><tr><td>MP4</td><td>Vídeo</td><td>Reprodução no visualizador do sistema e download</td><td>Não permite assinatura</td></tr><tr><td>ZIP</td><td>Arquivo compactado</td><td>Extração automática dos arquivos após o upload e disponibilização para download</td><td>Não permite assinatura</td></tr><tr><td>XLSX</td><td>Planilha</td><td>Download automático para a máquina do usuário</td><td>Não permite assinatura</td></tr><tr><td>CSV</td><td>Planilha / Dados</td><td>Download automático para a máquina do usuário</td><td>Não permite assinatura</td></tr><tr><td>DOCX</td><td>Documento</td><td>Download automático para a máquina do usuário</td><td>Não permite assinatura</td></tr></tbody></table>
 
 </details>
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

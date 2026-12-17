@@ -1,5 +1,11 @@
 # Como cadastrar e editar projetos.
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissão para editar projeto existente**</mark>
+
+<mark style="color:red;">**Pode Gerenciar Projetos dos Clientes**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite editar as configurações de um projeto existente. Para o usuário não administrador, é necessário ter a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar**</mark> <mark style="color:red;"></mark><mark style="color:red;">no projeto autorizado.</mark>
+{% endhint %}
+
 ### <mark style="color:red;">Como cadastrar um projeto</mark>
 
 1. <mark style="color:red;">Acesse Projetos no menu lateral.</mark>

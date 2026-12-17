@@ -6,6 +6,13 @@ icon: pen-field
 
 # Editar usuário
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos para editar usuários**</mark>
+
+* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrar Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">para editar perfis existentes e atribuir usuários a grupos.</mark>
+* <mark style="color:red;">**Gerenciar Projetos Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite administrar vínculos de projetos. Somente um</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">pode conceder a permissão Administrador.</mark>
+{% endhint %}
+
 {% stepper %}
 {% step %}
 Clique no ícone ![](<../../../.gitbook/assets/image (216).png>) ao lado do nome do usuário para reabrir o formulário.
@@ -52,9 +59,5 @@ Habilite a **integração SmartDocs ↔ DocZ** para que o usuário participe do 
 {% hint style="success" %}
 **Pronto!** O usuário está atualizado para acessar o sistema conforme as especificações definidos.
 {% endhint %}
-
-
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

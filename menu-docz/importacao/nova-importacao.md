@@ -7,6 +7,12 @@ description: >-
 
 # Nova importação
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Importar Objetos**</mark> <mark style="color:red;"></mark><mark style="color:red;">para executar a importação em massa de objetos documentais.</mark>
+{% endhint %}
+
 Esta tela permite realizar a importação em massa de metadados no DocZ, com a opção de aplicar automaticamente a classificação dos registros conforme regras previamente configuradas.
 
 <figure><img src="../../.gitbook/assets/image (2) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
@@ -44,11 +50,11 @@ Nessa mesma área, o usuário pode **realizar o download do modelo** de importa�
 {% step %}
 Após o download do modelo, o usuário deverá definir os seguintes parâmetros de importação, conforme necessidade:
 
-* <mark style="color:$info;">**Desconsiderar Localização para importação**</mark><mark style="color:$info;">:</mark>\ <mark style="color:$info;">Este parâmetro está relacionado aos</mark> <mark style="color:$info;"></mark><mark style="color:$info;">**endereços físicos dos objetos**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">(caixas ou documentos).</mark>
-  * <mark style="color:$info;">Quando</mark> <mark style="color:$info;"></mark><mark style="color:$info;">**não marcado**</mark><mark style="color:$info;">, o preenchimento da coluna</mark> <mark style="color:$info;"></mark>_<mark style="color:$info;">**Localização (C2)**</mark>_ <mark style="color:$info;"></mark><mark style="color:$info;">no arquivo de importação é</mark> <mark style="color:$info;"></mark><mark style="color:$info;">**obrigatório**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">para concluir o processo.</mark>
-  * <mark style="color:$info;">Quando</mark> <mark style="color:$info;"></mark><mark style="color:$info;">**marcado**</mark><mark style="color:$info;">, o sistema desconsidera a informação de localização, não sendo necessário preencher a coluna no arquivo.</mark>
-* <mark style="color:$info;">**Aplicar Classificação Automática**</mark><mark style="color:$info;">:</mark>\ <mark style="color:$info;">Quando marcado, o sistema aplica as regras de classificação automática configuradas.</mark>\ <mark style="color:$info;">Caso não seja marcado,</mark> <mark style="color:$info;"></mark><mark style="color:$info;">**mesmo que existam regras configuradas**</mark><mark style="color:$info;">, a classificação automática</mark> <mark style="color:$info;"></mark><mark style="color:$info;">**não será aplicada**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">durante a importação.</mark>
-* <mark style="color:$info;">**Data para Importação**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">(formato dd/mm/aaaa):</mark>\ <mark style="color:$info;">Permite agendar a data em que a importação será executada, conforme as</mark> [<mark style="color:$info;">regras de processamento do sistema</mark>](nova-importacao.md#regras-de-processamento-da-importacao)<mark style="color:$info;">.</mark>
+* <mark style="color:$info;">**Desconsiderar Localização para importação**</mark><mark style="color:$info;">:</mark>\ <mark style="color:$info;">Este parâmetro está relacionado aos</mark> <mark style="color:$info;">**endereços físicos dos objetos**</mark> <mark style="color:$info;">(caixas ou documentos).</mark>
+  * <mark style="color:$info;">Quando</mark> <mark style="color:$info;">**não marcado**</mark><mark style="color:$info;">, o preenchimento da coluna</mark> _<mark style="color:$info;">**Localização (C2)**</mark>_ <mark style="color:$info;">no arquivo de importação é</mark> <mark style="color:$info;">**obrigatório**</mark> <mark style="color:$info;">para concluir o processo.</mark>
+  * <mark style="color:$info;">Quando</mark> <mark style="color:$info;">**marcado**</mark><mark style="color:$info;">, o sistema desconsidera a informação de localização, não sendo necessário preencher a coluna no arquivo.</mark>
+* <mark style="color:$info;">**Aplicar Classificação Automática**</mark><mark style="color:$info;">:</mark>\ <mark style="color:$info;">Quando marcado, o sistema aplica as regras de classificação automática configuradas.</mark>\ <mark style="color:$info;">Caso não seja marcado,</mark> <mark style="color:$info;">**mesmo que existam regras configuradas**</mark><mark style="color:$info;">, a classificação automática</mark> <mark style="color:$info;">**não será aplicada**</mark> <mark style="color:$info;">durante a importação.</mark>
+* <mark style="color:$info;">**Data para Importação**</mark> <mark style="color:$info;">(formato dd/mm/aaaa):</mark>\ <mark style="color:$info;">Permite agendar a data em que a importação será executada, conforme as</mark> [<mark style="color:$info;">regras de processamento do sistema</mark>](nova-importacao.md#regras-de-processamento-da-importacao)<mark style="color:$info;">.</mark>
 
 {% hint style="info" %}
 Importações de planilhas com **mais de 10 mil linhas** são iniciadas na data agendada, sempre às **20:00**. Caso nenhuma data seja informada, a importação será executada automaticamente no mesmo dia em que o arquivo for enviado ao sistema.
@@ -90,7 +96,5 @@ Durante o processo de importação de metadados, o sistema avalia o campo **Iden
   Os metadados já cadastrados no sistema **são mantidos** sempre que não forem explicitamente sobrescritos no arquivo de importação, garantindo a integridade das informações.
 
 </details>
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

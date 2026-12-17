@@ -18,6 +18,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Visão Geral do DocZ
@@ -51,6 +53,12 @@ Cada um desses níveis é descrito a seguir.
 <table data-card-size="large" data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><h4>🏢Cliente</h4><p>O <strong>Cliente</strong> representa a instituição, órgão ou entidade responsável pelos documentos cadastrados no DocZ. É o nível mais alto da estrutura do sistema, onde são definidas as configurações gerais de gestão documental, como a <strong>Tabela de Temporalidade</strong>, compartilhada por todos os Projetos vinculados.</p><p><strong>Regras importantes:</strong></p><ul><li>Um Cliente pode possuir vários Projetos.</li><li>Cada Cliente possui uma única Tabela de Temporalidade.</li><li>Todos os Projetos compartilham as regras de classificação e temporalidade do Cliente.</li></ul></td></tr><tr><td><h4>🗃️Projeto</h4><p>O <strong>Projeto</strong> organiza o acervo documental dentro de um Cliente, permitindo separar documentos por áreas, departamentos, unidades ou outros critérios definidos pela instituição.</p><p>Cada Projeto possui estrutura própria de pastas, formulários de indexação, usuários, permissões e demais configurações operacionais.</p><p><strong>Regras importantes:</strong></p><ul><li>Um Cliente pode possuir vários Projetos.</li><li>Cada Projeto possui um Código de Guarda exclusivo.</li><li>As configurações podem ser definidas individualmente para cada Projeto.</li></ul></td></tr><tr><td><h4>📁Pastas</h4><p>As <strong>Pastas</strong> organizam hierarquicamente o acervo dentro de cada Projeto. Sua estrutura pode representar áreas, assuntos, processos, classes documentais ou qualquer outro modelo adotado pela instituição.</p><p>Também é nesse nível que podem ser aplicadas regras de acesso para controlar a visualização e o gerenciamento dos documentos.</p></td></tr><tr><td><h4>📄Objetos Documentais</h4><p>Os <strong>Objetos Documentais</strong> correspondem aos documentos, caixas e demais registros gerenciados pelo sistema.</p><p>Cada objeto recebe um <strong>Número da Etiqueta</strong> exclusivo, garantindo sua identificação e rastreabilidade. Todas as operações realizadas sobre esses objetos são registradas na <strong>Trilha de Auditoria</strong>, assegurando o histórico completo das ações executadas.</p></td></tr></tbody></table>
 
 ***
+
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso ao sistema**</mark>
+
+<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Login Externo (Keycloak)**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite utilizar o login externo. A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Acessar Exclusivo por Certificado Digital**</mark> <mark style="color:red;"></mark><mark style="color:red;">restringe o acesso ao sistema exclusivamente por certificado digital, conforme a configuração da conta.</mark>
+{% endhint %}
 
 ## 🚪 Como acessar o DocZ <a href="#como-acessar-o-docz" id="como-acessar-o-docz"></a>
 
@@ -253,7 +261,5 @@ Com a certificação **S-RES – Segurança da Informação**, o DocZ demonstrou
 A certificação obtida reforça o compromisso do sistema DocZ com boas práticas de governança da informação, gestão documental e segurança dos dados, proporcionando maior confiabilidade para organizações que utilizam a plataforma em seus processos de negócio.
 
 </details>
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

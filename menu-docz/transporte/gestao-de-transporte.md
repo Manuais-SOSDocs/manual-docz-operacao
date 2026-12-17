@@ -18,9 +18,17 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Gestão de transporte
+
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar Transportes**</mark><mark style="color:red;">, que habilita criar, editar, acompanhar e finalizar operações de transporte documental.</mark>
+{% endhint %}
 
 Esta aba permite registrar e organizar o transporte de Ordens de Serviço (O.S.) com controle de equipe, veículo e itens.
 
@@ -213,7 +221,5 @@ As movimentações realizadas nos itens do transporte também podem ser registra
 {% endhint %}
 
 </details>
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

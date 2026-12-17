@@ -6,10 +6,12 @@ Por meio dessa funcionalidade, o administrador pode definir quais campos serão 
 
 Cada projeto pode possuir seus próprios espelhos, adaptados às necessidades operacionais e aos padrões exigidos pelo cliente.
 
-O acesso está disponível apenas para usuários com as permissões:
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
 
-* Administrador;
-* Configurar Espelho Personalizado.
+* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Configurar Espelho Personalizado**</mark><mark style="color:red;">.</mark>
+* <mark style="color:red;">Ter autorização no projeto em que o espelho será criado ou editado.</mark>
+{% endhint %}
 
 {% hint style="info" %}
 **O que é um Espelho de Caixa?**
@@ -129,7 +131,5 @@ O espelho ficará disponível para utilização nas impressões e consultas do p
 > * Exibição da logo;
 > * Código de barras;
 > * Informações de temporalidade.
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

@@ -5,6 +5,12 @@ icon: file-lines
 
 # Indexação
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso à indexação**</mark>
+
+<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Indexador**</mark> <mark style="color:red;"></mark><mark style="color:red;">para editar os metadados dos objetos dentro do projeto autorizado. Para visualizar arquivos digitais na operação, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Digitalização**</mark><mark style="color:red;">.</mark>
+{% endhint %}
+
 A funcionalidade de Indexação é utilizada para associar informações (metadados) aos documentos digitais ou físicos armazenados no sistema.
 
 **Fluxo de uso:**

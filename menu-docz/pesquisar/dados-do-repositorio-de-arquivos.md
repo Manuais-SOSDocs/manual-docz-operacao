@@ -5,8 +5,10 @@ icon: database
 
 # Dados do repositório de arquivos
 
-{% hint style="warning" %}
-Esta funcionalidade está disponível apenas para usuários que possuem a **permissão&#x20;**_**Emitir Relatório de Arquivo**_ habilitada.
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+<mark style="color:red;">Possuir a permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir Relatório de Arquivos**</mark> <mark style="color:red;"></mark><mark style="color:red;">e acesso aos projetos cujos dados serão consultados.</mark>
 {% endhint %}
 
 A funcionalidade **Repositório DocZ File Service** permite acompanhar e analisar os arquivos digitais armazenados no ambiente DocZ, fornecendo informações sobre ocupação do repositório, volume de arquivos, quantidade de imagens e utilização de espaço por projeto.
@@ -157,7 +159,5 @@ Esta visualização é especialmente útil para auditorias técnicas, conferênc
 <table data-card-size="large" data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><img src="../../.gitbook/assets/image (537).png" alt=""><br>Aplica os filtros informados e atualiza os dados apresentados na consulta.</td></tr><tr><td><img src="../../.gitbook/assets/image (538).png" alt=""><br>Gera uma planilha contendo as informações dos arquivos encontrados.</td></tr><tr><td><p><img src="../../.gitbook/assets/image (539).png" alt=""><br>Gera um relatório detalhado combinando:</p><ul><li>Informações do Objeto</li><li>Informações do Arquivo</li></ul><p>Por se tratar de um relatório mais pesado, normalmente é processado em segundo plano e disponibilizado posteriormente para download.</p></td></tr><tr><td><img src="../../.gitbook/assets/image (540).png" alt="" data-size="original"><br>Direciona o usuário para a Central de Downloads do DocZ, onde ficam disponíveis os relatórios processados em segundo plano.</td></tr></tbody></table>
 
 </details>
-
-
 
 <a href="./#acoes-disponiveis-localizadas-acima-da-grade-projeto" class="button secondary" data-icon="circle-left">Voltar</a>

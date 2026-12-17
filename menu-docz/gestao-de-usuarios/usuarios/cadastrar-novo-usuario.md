@@ -6,6 +6,13 @@ icon: plus-large
 
 # Cadastrar Novo Usuário
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos para cadastrar usuários**</mark>
+
+* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrar Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">para cadastrar novos usuários.</mark>
+* <mark style="color:red;">Para atribuir acesso a projetos, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar Projetos Usuários**</mark><mark style="color:red;">. Somente um</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">pode conceder a permissão Administrador.</mark>
+{% endhint %}
+
 {% stepper %}
 {% step %}
 No canto inferior direito da grade de usuários, clique no botão ![](<../../../.gitbook/assets/image (217).png>) para abrir o formulário de cadastro.
@@ -85,7 +92,5 @@ Clique em **Salvar**.
 {% hint style="success" %}
 **Pronto!** O usuário está habilitado para acessar o sistema conforme as permissões e projetos definidos.
 {% endhint %}
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

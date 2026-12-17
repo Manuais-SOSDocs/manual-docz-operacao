@@ -6,6 +6,12 @@ icon: window
 
 # Forms
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos para configurar Forms**</mark>
+
+<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Criar Formulários dos Projetos**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a configuração dos formulários de indexação. Para a criação e edição de Campos e Forms, observar a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar**</mark> <mark style="color:red;"></mark><mark style="color:red;">do projeto autorizado, quando aplicável ao perfil.</mark>
+{% endhint %}
+
 A funcionalidade **Forms** é responsável por **definir e gerenciar os campos de metadados** que serão utilizados nos objetos (caixas e documentos) dentro de um projeto.
 
 Esses formulários controlam **quais informações podem ser registradas, pesquisadas e exibidas** no sistema, garantindo padronização e consistência dos dados.
@@ -49,8 +55,6 @@ Na tela de Forms, o usuário pode:
 
 <summary>✏️ Editar formulário</summary>
 
-
-
 <figure><img src="../../.gitbook/assets/Estamos trabalhando para disponibilizar esse conteúdo o quanto antes. Volte em breve ou entre em contato caso precise de ajuda! (3).png" alt="" width="375"><figcaption></figcaption></figure>
 
 </details>
@@ -58,8 +62,6 @@ Na tela de Forms, o usuário pode:
 <details>
 
 <summary>🧾Clonagem de Formulários (Forms e Indexação)</summary>
-
-
 
 <figure><img src="../../.gitbook/assets/Estamos trabalhando para disponibilizar esse conteúdo o quanto antes. Volte em breve ou entre em contato caso precise de ajuda! (3).png" alt="" width="375"><figcaption></figcaption></figure>
 
@@ -75,8 +77,6 @@ Os Forms impactam diretamente:
   → os campos dos Forms são usados como critérios para regras de classificação.
 * **Pesquisa de objetos**\
   → determinam os filtros disponíveis e as colunas exibidas nos resultados.
-
-
 
 {% hint style="info" %}
 🔐 Controle de acesso

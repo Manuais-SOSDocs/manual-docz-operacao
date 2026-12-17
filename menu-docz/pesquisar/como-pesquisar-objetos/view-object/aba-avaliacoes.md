@@ -21,7 +21,9 @@ As informações apresentadas auxiliam no acompanhamento do fluxo de Avaliação
 > Importante: somente objetos liberados para avaliação poderão ser incluídos em lotes de avaliação. A aprovação desta etapa contribui para garantir a qualidade e a consistência das informações antes da conclusão do processamento documental.
 
 {% hint style="info" %}
-O acesso a esta aba depende do **perfil de permissões do usuário**. Em caso de dúvidas, entre em contato com o suporte técnico ou com o gerente de projetos responsável do Grupo SOS Docs.
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+<mark style="color:red;">**Avaliar Lotes**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a funcionalidade Avaliação para revisão e validação de lotes.</mark> <mark style="color:red;"></mark><mark style="color:red;">**Aprovar Transferência**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite aprovar, reprovar ou liberar registros conforme o fluxo do projeto.</mark>
 {% endhint %}
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

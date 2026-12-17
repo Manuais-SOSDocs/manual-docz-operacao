@@ -18,9 +18,17 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Solicitar Implantação
+
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Solicitação de Implantação**</mark> <mark style="color:red;"></mark><mark style="color:red;">para criar a solicitação de implantação. Para consultar o andamento do pedido no menu Solicitações, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Solicitação**</mark><mark style="color:red;">.</mark>
+{% endhint %}
 
 {% stepper %}
 {% step %}
@@ -59,8 +67,6 @@ Se você quiser que outra pessoa receba notificações sobre a solicitação (co
 Vá até a aba **Destinatário(s)**.
 
 <figure><img src="https://manualsosdocs.gitbook.io/~gitbook/image?url=https%3A%2F%2F4270511437-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FTOkpktW1KcGIR73wpKDq%252Fuploads%252Fo2UEKBuGjiOmSULgALs1%252Fimage.png%3Falt%3Dmedia%26token%3Dc97deb31-ddad-4c7d-8f37-52e22a91f363&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=c00a23da&#x26;sv=2" alt=""><figcaption></figcaption></figure>
-
-
 {% endstep %}
 
 {% step %}
@@ -97,7 +103,5 @@ Após preencher os campos, na aba **"Dados"** clique no botão ![](https://manua
 
 📞 Caso tenha dúvidas, entre em contato com o suporte do Grupo Sos Docs.
 {% endhint %}
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

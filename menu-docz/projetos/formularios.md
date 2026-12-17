@@ -6,6 +6,13 @@ tags:
 
 # Formulários
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos para configurar formulários**</mark>
+
+* <mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Criar Formulários dos Projetos**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a configuração de formulários de indexação. Para a manutenção de Campos e Forms, é necessário observar a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar**</mark> <mark style="color:red;"></mark><mark style="color:red;">no projeto autorizado, quando aplicável ao perfil.</mark>
+* <mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Indexador**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite editar os metadados dos objetos, e não alterar a configuração dos formulários.</mark>
+{% endhint %}
+
 O botão **“Formulários”** direciona o usuário para a página de **Formulários de Indexação**, onde são definidos os metadados do projeto.
 
 Nesta seção, é possível **criar, editar e gerenciar formulários** utilizados para a **indexação de documentos**, configurando os campos (metadados) que serão preenchidos durante o cadastro de objetos no sistema.

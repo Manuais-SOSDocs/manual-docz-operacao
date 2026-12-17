@@ -18,6 +18,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # SmartDocs
@@ -35,8 +37,10 @@ Por meio dessa funcionalidade, o administrador pode acessar diferentes ambientes
 
 O acesso às instâncias respeita as permissões configuradas no DocZ, bem como os vínculos entre usuários, projetos e tenants associados ao ambiente. Apenas usuários autorizados poderão visualizar e acessar as instâncias disponíveis.
 
-{% hint style="info" icon="user-lock" %}
-O acesso ao módulo requer permissões específicas e autenticação nos ambientes integrados.
+{% hint style="info" %}
+<mark style="color:red;">**Permissão para vinculação com SmartDocs**</mark>
+
+<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Vinculação com SmartDocs**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite associar registros do DocZ a documentos ou informações do SmartDocs. Ela não substitui os vínculos de acesso aos ambientes.</mark>
 {% endhint %}
 
 ![](https://codahosted.io/docs/1vt-3gSZE6/blobs/bl-9-x2icWyOS/b21f038d39c0e41d330c673f9094a0bbd98b0989d1c59eda1c748a7d1bdf165157f22188f68196bca2e4bfb38aa0805c6f237c953c1e536d7c0985f5883cc377da7e46a3e7dcb0bdaeef3cd47c6086b1c77473c8ee14cf33450fe99ce862d80287e1a8f5)
@@ -76,7 +80,5 @@ Quando integrado ao DocZ, o SmartDocs complementa a gestão arquivística ao aut
 **🚀 O próximo nível da sua gestão começa com um passo!Descubra o que o SmartDocs pode fazer por você. Fale com o Grupo SOSDocs e solicite uma apresentação personalizada.**
 
 </details>
-
-
 
 <a href="painel.md" class="button secondary" data-icon="circle-left">Voltar</a>

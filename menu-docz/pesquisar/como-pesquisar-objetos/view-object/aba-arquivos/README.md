@@ -16,6 +16,15 @@ Dependendo das permissões atribuídas ao usuário, também é possível executa
 
 A visualização desta aba está condicionada à permissão de acesso a arquivos. Usuários que não possuírem essa permissão não terão acesso ao conteúdo da aba nem às ações relacionadas aos arquivos vinculados ao objeto.
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissões das ações na aba Arquivos**</mark>
+
+* <mark style="color:red;">**Visualizar Digitalização**</mark><mark style="color:red;">: consultar os arquivos e exportar seus metadados para Excel, respeitando o objeto autorizado.</mark>
+* <mark style="color:red;">**Realizar Download**</mark><mark style="color:red;">: baixar arquivos;</mark> <mark style="color:red;"></mark><mark style="color:red;">**Excluir Arquivos**</mark><mark style="color:red;">: remover arquivos do objeto.</mark>
+* <mark style="color:red;">**Indexar Arquivos**</mark><mark style="color:red;">: editar metadados dos arquivos;</mark> <mark style="color:red;"></mark><mark style="color:red;">**Versionar Arquivo**</mark><mark style="color:red;">: substituir arquivo, preservando o histórico de versões.</mark>
+* <mark style="color:red;">**Realizar Chancela no Arquivo**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Arquivos**</mark><mark style="color:red;">: conforme a modalidade de assinatura autorizada.</mark>
+{% endhint %}
+
 **Como visualizar:**
 
 1️⃣ Vá até a aba **Arquivos**.

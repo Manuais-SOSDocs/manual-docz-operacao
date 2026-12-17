@@ -1,5 +1,13 @@
 # Assinatura em lote nos resultados de pesquisa
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+* <mark style="color:red;">Para assinatura com certificado do usuário:</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Lote**</mark><mark style="color:red;">.</mark>
+* <mark style="color:red;">Para chancela:</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Chancela em Documentos em Lote**</mark><mark style="color:red;">.</mark>
+* <mark style="color:red;">Ter acesso aos objetos e arquivos selecionados; as opções dependem da modalidade autorizada. Para usar o certificado, confira as condições de assinatura do projeto e a disponibilidade do certificado.</mark>
+{% endhint %}
+
 {% stepper %}
 {% step %}
 Na tela de pesquisar, realize a pesquisa e selecione o(s) documento(s) desejado(s).
@@ -41,8 +49,6 @@ Clique no **ícone de chancela** <img src="../../../../../../.gitbook/assets/ima
 Confirme a ciência da ação na pop-up exibida clicando em **OK**.
 
 <figure><img src="../../../../../../.gitbook/assets/image (189).png" alt=""><figcaption></figcaption></figure>
-
-
 {% endstep %}
 
 {% step %}
@@ -57,7 +63,5 @@ Assim que os documentos forem assinados e/ou chancelados, o usuário receberá u
 {% hint style="success" %}
 Ação concluída com sucesso!
 {% endhint %}
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

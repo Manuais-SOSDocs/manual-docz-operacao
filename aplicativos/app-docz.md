@@ -23,6 +23,12 @@ layout:
 
 # App DocZ
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso ao App DocZ**</mark>
+
+<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Acesso via Aplicativo Android**</mark> <mark style="color:red;"></mark><mark style="color:red;">para utilizar o aplicativo oficial DocZ em dispositivo Android. O acesso ao aplicativo não amplia os vínculos de acesso atribuídos ao usuário.</mark>
+{% endhint %}
+
 O **DocZ Mobile** é o aplicativo utilizado para executar operações de gestão documental diretamente no campo ou no ambiente de armazenamento físico.
 
 Ele permite que usuários realizem atividades como:
@@ -71,7 +77,7 @@ A lista apresentada é definida com base em dois critérios:
 * **Cliente informado no login**
 * **Perfil de acesso do usuário**
 
-Esse mecanismo garante o **isolamento de dados entre clientes (multi-tenant)** e restringe o acesso apenas aos projetos autorizados.&#x20;
+Esse mecanismo garante o **isolamento de dados entre clientes (multi-tenant)** e restringe o acesso apenas aos projetos autorizados.
 
 <figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -116,6 +122,12 @@ O sistema exibe o **total de itens processados**, permitindo que o usuário acom
 <details>
 
 <summary><strong>Arquivar documento</strong></summary>
+
+{% hint style="info" %}
+<mark style="color:red;">**Permissão de arquivamento**</mark>
+
+<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Arquivar/Desarquivar Documentos**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite movimentar documentos para um novo status, inclusive pelo aplicativo.</mark>
+{% endhint %}
 
 Essa funcionalidade permite **associar documentos ou objetos a um container**, como caixas, paletes ou lotes, garantindo a rastreabilidade do arquivamento.
 
@@ -298,6 +310,12 @@ O funcionamento da **Fotolabel com Indexação Automática** depende de regras e
 
 <summary><mark style="color:$tint;"><strong>Consultar Objeto</strong></mark></summary>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de consulta**</mark>
+
+<mark style="color:red;">Para consultar os arquivos digitais do objeto, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Digitalização**</mark><mark style="color:red;">. A permissão de consulta não autoriza editar ou excluir os arquivos.</mark>
+{% endhint %}
+
 A funcionalidade **Consulta de Objeto** permite localizar caixas ou documentos dentro do projeto ativo.
 
 Por meio dessa funcionalidade, o usuário pode acessar informações detalhadas do objeto, visualizar seu histórico de movimentações e realizar determinadas ações operacionais.
@@ -328,15 +346,19 @@ Consulta de Objeto ➡️ Visualização do objeto ➡️ Histórico / Expurgo /
 **Consulta Contínua:** O usuário pode realizar uma nova busca de objeto diretamente pelos botões superiores sem precisar sair da tela de histórico.
 {% endhint %}
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><p><img src="../.gitbook/assets/image (655).png" alt=""></p><p><strong>Histórico do Objeto</strong></p><p>A funcionalidade <strong>Histórico do Objeto</strong> apresenta o registro completo das movimentações e alterações realizadas no item ao longo do tempo.</p><p>Cada registro do histórico contém:</p><ul><li><strong>Data e hora</strong> da ocorrência</li><li><strong>Tipo de evento</strong> registrado</li><li><strong>Usuário ou sistema responsável pela ação</strong></li></ul><p>Esse recurso permite acompanhar o <strong>ciclo de vida documental do objeto.</strong></p></td></tr><tr><td><p><img src="../.gitbook/assets/image (656).png" alt=""></p><p><strong>Expurgo do Objeto</strong></p><p>O <strong>expurgo</strong> representa o descarte definitivo do objeto no sistema, indicando que o item atingiu o fim de seu ciclo de vida documental.</p><p><strong>Ações disponíveis:</strong></p><ul><li><strong>Cancelar:</strong> fecha a janela e retorna à consulta do objeto sem alterações.</li><li><strong>Confirmação de Sucesso: a</strong>pós a confirmação, o sistema exibe a mensagem <strong>“Expurgo solicitado com sucesso”</strong>.</li></ul><p>A operação é registrada no <strong>histórico do objeto.</strong></p></td></tr></tbody></table>
-
-
+<table data-card-size="large" data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><p><img src="../.gitbook/assets/image (655).png" alt="" data-size="original"></p><p><strong>Histórico do Objeto</strong></p><p>A funcionalidade <strong>Histórico do Objeto</strong> apresenta o registro completo das movimentações e alterações realizadas no item ao longo do tempo.</p><p>Cada registro do histórico contém:</p><ul><li><strong>Data e hora</strong> da ocorrência</li><li><strong>Tipo de evento</strong> registrado</li><li><strong>Usuário ou sistema responsável pela ação</strong></li></ul><p>Esse recurso permite acompanhar o <strong>ciclo de vida documental do objeto.</strong></p></td></tr><tr><td><p><img src="../.gitbook/assets/image (656).png" alt="" data-size="original"></p><p><strong>Expurgo do Objeto</strong></p><p>O <strong>expurgo</strong> representa o descarte definitivo do objeto no sistema, indicando que o item atingiu o fim de seu ciclo de vida documental.</p><p><strong>Ações disponíveis:</strong></p><ul><li><strong>Cancelar:</strong> fecha a janela e retorna à consulta do objeto sem alterações.</li><li><strong>Confirmação de Sucesso: a</strong>pós a confirmação, o sistema exibe a mensagem <strong>“Expurgo solicitado com sucesso”</strong>.</li></ul><p>A operação é registrada no <strong>histórico do objeto.</strong></p></td></tr></tbody></table>
 
 </details>
 
 <details>
 
 <summary><mark style="color:$tint;"><strong>Consultar Conteúdo</strong></mark></summary>
+
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de consulta**</mark>
+
+<mark style="color:red;">Para consultar os arquivos digitais do objeto, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Digitalização**</mark><mark style="color:red;">. A permissão de consulta não autoriza editar ou excluir os arquivos.</mark>
+{% endhint %}
 
 Essa funcionalidade permite visualizar todos os **documentos ou objetos armazenados em um container específico**.
 
@@ -367,7 +389,5 @@ Entre os dados apresentados estão:
 Essas informações permitem a **conferência detalhada do registro e sua rastreabilidade no sistema**.
 
 </details>
-
-
 
 <a href="../" class="button secondary" data-icon="circle-left">Voltar</a>

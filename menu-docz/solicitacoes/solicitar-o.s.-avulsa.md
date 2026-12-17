@@ -18,12 +18,17 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Solicitar O.S. Avulsa
 
-{% hint style="danger" %}
-**Atenção:** Esta funcionalidade é **restrita** e requer **permissão específica** para acesso.
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir O.S Avulsa**</mark> <mark style="color:red;"></mark><mark style="color:red;">e estar autorizado no cliente/projeto correspondente.</mark>
+* <mark style="color:red;">A O.S. avulsa é uma modalidade específica; a permissão geral de abrir solicitações não comprova acesso a essa ação.</mark>
 {% endhint %}
 
 Os usuários podem **gerar uma Ordem de Serviço fora do fluxo padrão**, utilizada quando **um objeto (caixa ou documento) não é localizado via pesquisa no sistema**.
@@ -49,7 +54,5 @@ Após preencher todos os campos, clique em **Enviar Solicitação**.
 {% hint style="success" %}
 A solicitação será processada para avaliação e resposta pela equipe responsável.
 {% endhint %}
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

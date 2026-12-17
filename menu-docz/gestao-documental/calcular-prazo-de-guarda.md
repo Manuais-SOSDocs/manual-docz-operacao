@@ -18,9 +18,17 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Calcular Prazo de Guarda
+
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos para consulta e cálculo**</mark>
+
+<mark style="color:red;">A funcionalidade integra a área Gestão Documental, cujo acesso é habilitado pela permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar Gestão Documental**</mark><mark style="color:red;">. A consulta do monitoramento de prazos é uma ação própria da permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Monitorar Prazo de Guarda**</mark><mark style="color:red;">.</mark>
+{% endhint %}
 
 A funcionalidade **Calcular Prazo de Guarda** permite gerar listagens de documentos com seus respectivos prazos, conforme a Tabela de Temporalidade configurada para o projeto.
 
@@ -44,7 +52,7 @@ No campo **Classificação**, selecione a opção **Classificação** configurad
 {% step %}
 No campo _Ano de Produção_, selecione o campo correspondente ao ano de criação/produção do objeto, que será utilizado como base para o cálculo do prazo de guarda.
 
-Exemplos de metadados: _`Ano inicial`_  ou  _`Ano de produção`_
+Exemplos de metadados: _`Ano inicial`_ ou _`Ano de produção`_
 
 <figure><img src="../../.gitbook/assets/image (479).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -75,7 +83,5 @@ Os relatórios em **Excel e PDF são gerados em segundo plano** e ficam disponí
 {% hint style="success" %}
 Ação concluída
 {% endhint %}
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

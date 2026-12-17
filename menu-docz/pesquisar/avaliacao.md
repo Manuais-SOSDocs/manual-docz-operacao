@@ -5,6 +5,13 @@ icon: folder-check
 
 # Avaliação
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissões para cada etapa da avaliação**</mark>
+
+* <mark style="color:red;">**Avaliar Lotes**</mark><mark style="color:red;">: permite acessar a funcionalidade Avaliação para revisar e validar lotes.</mark>
+* <mark style="color:red;">**Aprovar Transferência**</mark><mark style="color:red;">: permite aprovar ou reprovar registros e controlar a liberação para composição de lotes, conforme as regras do projeto.</mark>
+{% endhint %}
+
 A funcionalidade de avaliação é utilizada para a conferência, validação e aprovação dos objetos documentais carregados no sistema.
 
 Seu principal objetivo é garantir a verificação das imagens digitalizadas e dos metadados indexados antes que os documentos avancem para as próximas etapas do fluxo documental.

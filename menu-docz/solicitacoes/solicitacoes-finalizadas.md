@@ -18,9 +18,17 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Solicitações Finalizadas
+
+{% hint style="info" %}
+<mark style="color:red;">**Requisito para consulta**</mark>
+
+<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">para consultar as solicitações autorizadas.</mark>
+{% endhint %}
 
 Essa tela permite visualizar e filtrar as solicitações finalizadas no sistema, com informações detalhadas sobre tipo, status, solicitante, SLA e tempo decorrido.
 
@@ -31,7 +39,7 @@ Essa tela permite visualizar e filtrar as solicitações finalizadas no sistema,
 <table><thead><tr><th width="238">Filtro</th><th>Descrição</th></tr></thead><tbody><tr><td><strong>Tipo de Solicitação</strong></td><td>Escolha entre empréstimo, digitalização, movimentação etc.</td></tr><tr><td><strong>Prioridade da Solicitação</strong></td><td>Filtra por normal, urgente, etc.</td></tr><tr><td><strong>Status SLA</strong></td><td>Permite consultar solicitações dentro ou fora do prazo.</td></tr><tr><td><strong>Tipo de Solicitante</strong></td><td>Interno ou cliente.</td></tr><tr><td><strong>Período (Data Inicial / Final)</strong></td><td>Delimite a busca por data de criação.</td></tr><tr><td><strong>Nº da Solicitação</strong></td><td>Busque por um número específico (sem o “0” inicial e o ano).</td></tr><tr><td><strong>Nº da Etiqueta SOS</strong></td><td>Consulte pelo código de identificação do item.</td></tr></tbody></table>
 
 {% hint style="success" %}
-Após preencher os filtros, clique em  ![](<../../.gitbook/assets/image (221).png>).
+Após preencher os filtros, clique em ![](<../../.gitbook/assets/image (221).png>).
 {% endhint %}
 
 ### 📥 **Resultados da Pesquisa (Parte Inferior da Tela)**
@@ -69,7 +77,5 @@ Exibir o **histórico completo de eventos** relacionados à Ordem de Serviço (O
 <table><thead><tr><th width="190">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>NOVA OCORRÊNCIA</strong></td><td>Adiciona um novo registro sobre acontecimentos durante o atendimento.</td></tr><tr><td><strong>VOLTAR</strong></td><td>Fecha a janela pop-up e retorna à tela anterior.</td></tr></tbody></table>
 
 </details>
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

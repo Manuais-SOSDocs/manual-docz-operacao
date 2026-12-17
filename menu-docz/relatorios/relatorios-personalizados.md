@@ -18,13 +18,19 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Relatórios Personalizados
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir Relatórios**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita o acesso ao módulo e permite criar e visualizar relatórios personalizados.</mark>
+{% endhint %}
+
 O módulo de **Relatórios Personalizados** do sistema DocZ permite extrair dados em formato `.xlsx` , com base em filtros específicos como tipo de relatório e período.
-
-
 
 {% stepper %}
 {% step %}
@@ -53,7 +59,5 @@ Clique no botão verde ![](<../../.gitbook/assets/image (273).png>) .
 {% hint style="success" %}
 O sistema gerará automaticamente o relatório e fará o download em formato **`.xlsx`** direto para seu computador.
 {% endhint %}
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

@@ -7,6 +7,15 @@ description: >-
 
 # Assinatura de documentos
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissões conforme o tipo de assinatura**</mark>
+
+* <mark style="color:red;">**Realizar Assinatura em Arquivos**</mark><mark style="color:red;">: autorização de assinatura, respeitando as modalidades concedidas.</mark>
+* <mark style="color:red;">**Realizar Chancela no Arquivo**</mark><mark style="color:red;">: aplicar chancela;</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Arquivos**</mark><mark style="color:red;">: assinar com certificado do usuário.</mark>
+* <mark style="color:red;">Para operações em lote, use a autorização correspondente:</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Chancela em Documentos em Lote**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Lote**</mark><mark style="color:red;">.</mark>
+* <mark style="color:red;">Ter acesso aos arquivos; quando utilizar certificado pessoal, ele deve estar válido e disponível no perfil.</mark>
+{% endhint %}
+
 ##### ℹ️Diferença entre Chancela e Assinatura com Certificado Digital
 
 {% hint style="info" %}

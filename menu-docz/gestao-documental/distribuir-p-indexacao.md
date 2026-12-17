@@ -18,9 +18,17 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Distribuir p/ Indexação
+
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+<mark style="color:red;">**Gerenciar Gestão Documental**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita o acesso às atividades e configurações de indexação da área Gestão Documental.</mark> <mark style="color:red;"></mark><mark style="color:red;">**Indexador**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a edição de metadados, não a administração da distribuição.</mark>
+{% endhint %}
 
 Esta tela tem como objetivo **organizar e automatizar a distribuição para indexação** entre os usuários do sistema. Ao centralizar essa operação, ela promove **mais controle, agilidade e rastreabilidade** em todo o processo de gestão documental — tanto para documentos físicos quanto digitais.
 
@@ -36,8 +44,8 @@ Esta tela tem como objetivo **organizar e automatizar a distribuição para inde
 {% step %}
 **Configure os filtros** conforme necessário:
 
-<sub><kbd>Identificador SOS: para busca direta.<kbd></sub> \
-<sub><kbd>Status e Tipo de Objeto: para refinar os resultados.<kbd></sub> \
+<sub><kbd>Identificador SOS: para busca direta.<kbd></sub>\
+<sub><kbd>Status e Tipo de Objeto: para refinar os resultados.<kbd></sub>\
 <sub><kbd>Arquivo Digital: escolha entre objetos com ou sem arquivo.<kbd></sub>\
 <sub><kbd>Etapa de Indexação: defina a etapa atual dos objetos.<kbd></sub>
 {% endstep %}
@@ -73,7 +81,5 @@ Clique em ![](<../../.gitbook/assets/image (231).png>) .
 {% hint style="success" %}
 **Ação concluída com sucesso!**
 {% endhint %}
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

@@ -18,9 +18,17 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Tabela de temporalidade
+
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos para manutenção da Tabela de Temporalidade**</mark>
+
+<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar Gestão Documental**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita o cadastro e a edição da Tabela de Temporalidade Documental.</mark>
+{% endhint %}
 
 Esta tela permite a gestão da **Tabela de Temporalidade Documental**, onde são definidos os prazos de guarda dos documentos, tanto na fase corrente quanto na fase intermediária, bem como a destinação final (eliminação ou guarda permanente). Apresenta uma lista com as classificações documentais e seus respectivos prazos e destinações.
 
@@ -75,8 +83,6 @@ Esta tela permite a gestão da **Tabela de Temporalidade Documental**, onde são
 <details>
 
 <summary><img src="../../.gitbook/assets/image (1) (1) (1).png" alt=""> - Excluir código</summary>
-
-
 
 **Excluindo um Código da Tabela de Temporalidade**
 
@@ -299,7 +305,5 @@ Essas informações permitem acompanhar detalhadamente todas as alterações apl
 
 A reclassificação automática não altera documentos individualmente por ação manual do usuário. O recurso foi desenvolvido para aplicar, de forma controlada e auditável, alterações de temporalidade decorrentes da atualização da Tabela de Temporalidade.
 {% endhint %}
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

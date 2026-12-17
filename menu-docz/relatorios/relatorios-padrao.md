@@ -24,6 +24,13 @@ layout:
 
 # Relatórios Padrão
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissões de acesso aos relatórios padrão**</mark>
+
+* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir Relatórios**</mark> <mark style="color:red;"></mark><mark style="color:red;">e</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Relatórios Padrão**</mark><mark style="color:red;">, conforme o perfil e a autorização para os clientes e projetos selecionados.</mark>
+* <mark style="color:red;">Os relatórios específicos exigem as permissões correspondentes. Para o relatório analítico de arquivos e Storage, confira os requisitos descritos abaixo.</mark>
+{% endhint %}
+
 <figure><img src="../../.gitbook/assets/image (270).png" alt=""><figcaption></figcaption></figure>
 
 A interface apresenta os seguintes campos de preenchimento para geração de relatórios:

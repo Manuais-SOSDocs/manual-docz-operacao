@@ -1,5 +1,13 @@
 # Assinatura em lote nos Detalhes do Objeto
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+* <mark style="color:red;">Para assinatura com certificado do usuário:</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Lote**</mark><mark style="color:red;">.</mark>
+* <mark style="color:red;">Para chancela:</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Chancela em Documentos em Lote**</mark><mark style="color:red;">.</mark>
+* <mark style="color:red;">Ter acesso aos objetos e arquivos selecionados; as opções dependem da modalidade autorizada. Para usar o certificado, confira as condições de assinatura do projeto e a disponibilidade do certificado.</mark>
+{% endhint %}
+
 {% stepper %}
 {% step %}
 Faça uma pesquisa e selecione o documento desejado.
@@ -64,7 +72,5 @@ Uma nova janela será exibida para confirmar a ação.
 {% hint style="success" %}
 **Pronto!** Seus documentos foram assinados..
 {% endhint %}
-
-
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

@@ -5,6 +5,12 @@ icon: list-dropdown
 
 # Campos
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos para gerenciar campos**</mark>
+
+<mark style="color:red;">Para gerenciar configurações do projeto:</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Pode Gerenciar Projetos dos Clientes**</mark><mark style="color:red;">, com a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar**</mark> <mark style="color:red;"></mark><mark style="color:red;">no projeto para usuários não administradores. Essa regra permite criar e editar campos no projeto autorizado.</mark>
+{% endhint %}
+
 A tela **Campos** é utilizada para definir os metadados que irão compor a grade de pesquisa e os resultados exibidos no sistema.
 
 Cada objeto exibido na grade apresentará as informações correspondentes aos campos configurados. Quando não houver valor cadastrado para determinado campo, ele será exibido em branco.
@@ -154,7 +160,5 @@ A preservação de metadados não impede a eliminação dos arquivos físicos do
 {% endhint %}
 
 </details>
-
-
 
 <a href="./#acoes-disponiveis-localizadas-acima-da-grade-projeto" class="button secondary" data-icon="circle-left">Voltar</a>

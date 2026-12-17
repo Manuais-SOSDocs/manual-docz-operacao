@@ -24,6 +24,13 @@ layout:
 
 # Solicitações Abertas
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissões de consulta e atendimento**</mark>
+
+* <mark style="color:red;">**Visualizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite consultar os pedidos.</mark>
+* <mark style="color:red;">**Guarda**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita o atendimento operacional. A inclusão posterior em O.S. de empréstimo pode ser realizada por quem possui</mark> <mark style="color:red;"></mark><mark style="color:red;">**Guarda**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Solicitação**</mark><mark style="color:red;">, atendidas as regras de negócio descritas abaixo.</mark>
+{% endhint %}
+
 Essa tela permite visualizar, filtrar e acompanhar as solicitações em aberto registradas no sistema, com informações detalhadas sobre tipo, status, solicitante, SLA e tempo decorrido.
 
 <figure><img src="../../.gitbook/assets/image (348).png" alt=""><figcaption></figcaption></figure>

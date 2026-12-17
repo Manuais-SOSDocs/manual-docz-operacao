@@ -24,6 +24,13 @@ layout:
 
 # Todas as Solicitações
 
+{% hint style="info" %}
+<mark style="color:red;">**Permissões de consulta e atendimento**</mark>
+
+* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">para consultar as solicitações autorizadas. Essa permissão também habilita o cancelamento, quando cabível.</mark>
+* <mark style="color:red;">Para atender uma O.S., possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Guarda**</mark> <mark style="color:red;"></mark><mark style="color:red;">e estar atribuído como responsável pelo atendimento.</mark>
+{% endhint %}
+
 Essa tela permite visualizar, filtrar e acompanhar todas as solicitações registradas no sistema, com informações detalhadas sobre tipo, status, solicitante, SLA e tempo decorrido.
 
 <figure><img src="../../.gitbook/assets/image (347).png" alt=""><figcaption></figcaption></figure>
