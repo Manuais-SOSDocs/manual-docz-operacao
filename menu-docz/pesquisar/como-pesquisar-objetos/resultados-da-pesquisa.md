@@ -268,6 +268,12 @@ O acesso permanecerá disponível apenas durante o período definido no momento 
 
 ### <mark style="color:red;">Download em lote: organização dos arquivos</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisito de acesso**</mark>
+
+<mark style="color:red;">Possuir a permissão Realizar Download e acesso aos objetos e arquivos selecionados. Selecionar documentos na pesquisa não concede automaticamente o direito de baixar seus arquivos.</mark>
+{% endhint %}
+
 <mark style="color:red;">Ao solicitar o Download em Lote, escolha a estrutura de exportação que atende à sua necessidade:</mark>
 
 * <mark style="color:red;">Exportação Completa: o ZIP contém uma pasta individual para cada documento selecionado, organizando os arquivos conforme o documento de origem.</mark>
@@ -280,10 +286,42 @@ O acesso permanecerá disponível apenas durante o período definido no momento 
 
 <mark style="color:red;">As opções e os arquivos disponíveis respeitam as permissões do usuário.</mark>
 
+<details>
+
+<summary>[novo] Qual modalidade de exportação devo escolher?</summary>
+
+<mark style="color:red;">Escolha apenas uma opção. Exportação Completa separa os documentos em pastas, facilitando a organização por documento. Exportação Direta reúne os arquivos no mesmo local, com o Identificador SOS do documento antes do nome original e mantendo a extensão. Assim é possível reconhecer a origem do arquivo mesmo sem pasta individual.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Por que não consigo baixar todos os arquivos?</summary>
+
+<mark style="color:red;">O sistema respeita as permissões de download e de acesso aos registros. Confira os documentos selecionados e a disponibilidade dos arquivos; a escolha do formato do ZIP não altera essas autorizações.</mark>
+
+</details>
+
 ### <mark style="color:red;">Pesquisa de documentos excluídos e alterações em documentos finalizados</mark>
 
 <mark style="color:red;">A pesquisa na pasta Documentos deve respeitar o filtro correspondente à visualização de objetos excluídos, de modo que esses objetos não apareçam indevidamente na pesquisa regular.</mark>
 
 <mark style="color:red;">Quando a configuração do projeto exigir justificativa para alteração de documento finalizado, preencha a justificativa solicitada antes de confirmar. A razão da alteração deve ficar registrada e vinculada à versão correspondente, permitindo consultar o histórico.</mark>
+
+<details>
+
+<summary>[novo] Por que preciso informar uma justificativa para editar?</summary>
+
+<mark style="color:red;">Em projetos que exigem justificativa ao alterar um documento finalizado, informe a razão antes de confirmar. Essa informação acompanha a versão correspondente para que a alteração possa ser consultada posteriormente. Se o projeto limitar alterações ao autor, a justificativa não elimina essa restrição.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Por que um objeto excluído não aparece na pesquisa comum?</summary>
+
+<mark style="color:red;">A pesquisa regular e a consulta de objetos excluídos têm finalidades diferentes. Para localizar registros excluídos, utilize o filtro correspondente e confira se possui o acesso necessário. Não confunda um objeto ausente dos resultados com a inexistência do registro.</mark>
+
+</details>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

@@ -38,6 +38,12 @@ Este é o seu espaço para acompanhar tudo o que está mudando e melhorando no s
 
 ### <mark style="color:red;">Release de 15/12/2026</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Antes de utilizar uma novidade**</mark>
+
+<mark style="color:red;">As melhorias publicadas são disponibilizadas conforme as permissões do seu perfil e as configurações do cliente ou projeto. Se uma opção citada nas novidades não aparecer, consulte a página da funcionalidade para conferir os requisitos de acesso. Comunicados de mudanças futuras não significam que o recurso já esteja disponível.</mark>
+{% endhint %}
+
 {% content-ref url="repositorio-release-notes/novidades-da-versao-publicada-em-15-12-2026.md" %}
 [novidades-da-versao-publicada-em-15-12-2026.md](repositorio-release-notes/novidades-da-versao-publicada-em-15-12-2026.md)
 {% endcontent-ref %}

@@ -6,11 +6,25 @@
 
 ### <mark style="color:red;">Novas funcionalidades e melhorias</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Como utilizar as melhorias**</mark>
+
+<mark style="color:red;">As funcionalidades podem exigir permissões específicas, acesso ao projeto ou parâmetros habilitados. Confira as orientações nas páginas correspondentes antes de testar uma ação.</mark>
+{% endhint %}
+
 #### <mark style="color:red;">Sentinela</mark>
 
 <mark style="color:red;">O Dashboard Sentinela foi ampliado com cinco abas para as esteiras de documentos e caixas: Posições Monitoradas, Transições Registradas, Sem Movimentação, Gargalos e Impedimentos e Histórico Detalhado. As visões permitem analisar posições, fluxos efetivos, eventos, movimentações e situações de atenção.</mark>
 
 #### <mark style="color:red;">Ordens de Serviço de empréstimo</mark>
+
+<details>
+
+<summary>[novo] Quando é possível incluir novos objetos?</summary>
+
+<mark style="color:red;">A O.S. precisa ser de empréstimo, estar ABERTA ou EM ATENDIMENTO e o cliente deve permitir a inclusão após abertura. O usuário deve possuir Guarda ou Realizar Solicitação. Somente objetos ARQUIVADOS e ainda não vinculados à mesma solicitação podem ser incluídos.</mark>
+
+</details>
 
 <mark style="color:red;">Passa a ser possível incluir objetos em ordens de serviço de empréstimo abertas ou em atendimento, respeitando a configuração do cliente, as permissões e as regras de elegibilidade dos objetos. As inclusões são registradas no histórico da solicitação.</mark>
 
@@ -19,6 +33,14 @@
 <mark style="color:red;">A interface de configurações foi reorganizada em abas e subabas, proporcionando melhor localização dos parâmetros de dados do projeto, solicitações, notificações, pesquisa e visualização, digitalização e assinatura, permissões e metadados.</mark>
 
 #### <mark style="color:red;">Avaliação em lote</mark>
+
+<details>
+
+<summary>[novo] Por que um objeto pode não aparecer na avaliação?</summary>
+
+<mark style="color:red;">O acesso à avaliação não substitui a autorização para acessar a pasta onde o objeto está. Confira a coluna Pasta e as permissões concedidas pelo responsável do projeto.</mark>
+
+</details>
 
 <mark style="color:red;">A avaliação em lote passa a considerar as permissões por pasta. A coluna Pasta auxilia na identificação da pasta a que o objeto pertence.</mark>
 

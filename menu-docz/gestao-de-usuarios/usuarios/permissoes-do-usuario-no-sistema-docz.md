@@ -11,6 +11,36 @@ Cada permissão define as funcionalidades e ações que o usuário pode executar
 
 <figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+<mark style="color:red;">**Antes de solicitar ou alterar uma permissão**</mark>
+
+<mark style="color:red;">Uma permissão indica quais ações o perfil pode executar. Para que a ação funcione, pode ser necessário também ter acesso ao cliente, projeto, pasta e objeto, bem como atender às configurações e à situação do registro.</mark>
+{% endhint %}
+
+<details>
+
+<summary>[novo] Por que dois usuários com a mesma permissão veem opções diferentes?</summary>
+
+<mark style="color:red;">Os vínculos de cliente, projeto e pasta, as regras de projeto e o tipo de usuário podem ser diferentes. Por exemplo, Avaliar Lotes não permite avaliar objetos de uma pasta à qual o usuário não tem acesso. Confira o escopo antes de solicitar novas permissões.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Tenho permissão, mas o botão está indisponível. O que conferir?</summary>
+
+<mark style="color:red;">Verifique se o cliente ou projeto habilitou o parâmetro exigido, o tipo do objeto, seu status ou etapa e se a ação é aplicável à situação atual. Por exemplo, a inclusão em empréstimo após abertura depende de O.S. aberta ou em atendimento, objeto arquivado e autorização do cliente.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] A configuração de um projeto concede acesso aos demais?</summary>
+
+<mark style="color:red;">Não. A regra Gerenciar é concedida por projeto e não substitui uma permissão de usuário. Ao solicitar acesso, informe ao responsável o cliente, o projeto e a funcionalidade necessária. Para Storage, após receber a permissão, entre novamente no sistema.</mark>
+
+</details>
+
 ## Permissões no sistema DocZ
 
 Cada permissão define as funcionalidades e ações que o usuário pode executar dentro do sistema. Esta tabela tem como objetivo servir de **referência rápida e prática**, auxiliando na **compreensão de cada permissão** disponível e no **ajuste seguro dos perfis de acesso**.
@@ -107,6 +137,12 @@ Essa funcionalidade é essencial para administradores e gestores de projeto que 
 <mark style="color:red;">A regra Gerenciar não é uma nova permissão global de usuário e não concede, por si só, autorização para alteração de objetos em lote ou gerenciamento de Domínios.</mark>
 
 <mark style="color:red;">A interface de Configurações do Projeto foi reorganizada: os parâmetros estão distribuídos em abas e subabas, incluindo dados do projeto, solicitações, notificações, pesquisa/visualização, digitalização/assinatura, permissões e metadados. Use a ação Editar (ícone de lápis) e a pesquisa de parâmetros para localizar a configuração. A imagem de referência acima pode apresentar a disposição anterior.</mark>
+
+{% hint style="info" %}
+<mark style="color:red;">**Quando a edição não aparece**</mark>
+
+<mark style="color:red;">Confira a regra Gerenciar no projeto selecionado. Conceder acesso ao projeto não é suficiente para editar seus parâmetros. A regra não concede acesso a outros projetos nem autorização para gerenciar Domínios.</mark>
+{% endhint %}
 
 </details>
 
@@ -325,6 +361,12 @@ Ao ativar essa permissão, a opção **"Gestão Documental"** aparecerá no menu
 
 <mark style="color:red;">Dashboard Indexação por IA: Administrador ou Gerenciar Gestão Documental, exclusivamente para usuários do tipo Usuário SOS, permite acessar as abas Por Usuário e Campos Ausentes. Os dados e filtros respeitam o cliente e os projetos autorizados. A análise de validações por usuário não constitui uma avaliação individual de desempenho.</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Atenção ao tipo de usuário**</mark>
+
+<mark style="color:red;">O Dashboard Indexação por IA é restrito ao tipo Usuário SOS, mesmo quando o usuário cliente possui Gerenciar Gestão Documental. O Sentinela depende do cliente, projeto e esteira configurados; abrir o objeto exige acesso àquele registro.</mark>
+{% endhint %}
+
 </details>
 
 <details>
@@ -344,6 +386,12 @@ Essa permissão permite que o usuário **visualize imagens digitalizadas** armaz
 > [Clique aqui para visualizar o passo a passo completo.](../../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/)
 
 <mark style="color:red;">Na aba Arquivos da View Object, a permissão também contempla a ação Exportar para Excel, que gera uma listagem dos metadados dos arquivos vinculados a um documento ou caixa, respeitando o acesso à visualização de arquivos. O arquivo é processado em segundo plano e disponibilizado na Central de Downloads, com aviso por e-mail após a conclusão. A exportação de metadados não equivale ao download dos arquivos digitais.</mark>
+
+{% hint style="info" %}
+<mark style="color:red;">**Exportar informações não é baixar arquivos**</mark>
+
+<mark style="color:red;">Exportar para Excel gera uma planilha com os metadados dos arquivos vinculados ao objeto. Para baixar os arquivos digitais, é necessária a autorização de download correspondente.</mark>
+{% endhint %}
 
 </details>
 
@@ -686,6 +734,12 @@ Por meio dessa funcionalidade, o usuário pode gerar relatórios contendo inform
 
 <mark style="color:red;">A concessão desta permissão não amplia os vínculos com outros clientes ou projetos nem concede privilégios administrativos. Usuários sem autorização não visualizam o item de menu nem conseguem acessar a funcionalidade diretamente. Alterações na permissão são refletidas no menu após novo login.</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Quando o menu ou o relatório não aparece**</mark>
+
+<mark style="color:red;">Confira a autorização de Storage e os vínculos de cliente e projeto. Se a permissão foi concedida recentemente, faça novo login. A visão global e o acesso a relatórios de outros solicitantes são reservados ao administrador interno (Usuário SOS).</mark>
+{% endhint %}
+
 </details>
 
 <details>
@@ -858,6 +912,12 @@ Para conferir o passo a passo de como realizar uma solicitação, [acesse aqui](
 <mark style="color:red;">A permissão Realizar Solicitação, assim como Guarda, permite incluir objetos em uma O.S. de Empréstimo existente, quando o cliente estiver com o parâmetro Permitir Inclusão de Objetos em O.S Após Abertura habilitado e a O.S. estiver ABERTA ou EM ATENDIMENTO.</mark>
 
 <mark style="color:red;">A inclusão deve ocorrer em Itens da O.S > Adicionar Objeto. O objeto precisa estar cadastrado, com status ARQUIVADO e não vinculado à mesma O.S. A inclusão atualiza os itens sem alterar automaticamente o status ou o número da solicitação e gera registro no histórico.</mark>
+
+{% hint style="info" %}
+<mark style="color:red;">**Condições da inclusão em O.S. de empréstimo**</mark>
+
+<mark style="color:red;">O cliente deve permitir inclusão após abertura, a solicitação deve estar ABERTA ou EM ATENDIMENTO e o objeto deve estar ARQUIVADO, sem duplicidade na O.S. Habilitar a permissão sozinha não torna a ação disponível.</mark>
+{% endhint %}
 
 </details>
 

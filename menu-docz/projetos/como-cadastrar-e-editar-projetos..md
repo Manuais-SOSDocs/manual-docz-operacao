@@ -9,12 +9,35 @@
 
 ### <mark style="color:red;">Como acessar e editar as configurações</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+* <mark style="color:red;">Administrador ou Pode Gerenciar Projetos dos Clientes, com acesso ao projeto.</mark>
+* <mark style="color:red;">Para quem não é administrador, a regra Gerenciar deve estar concedida no projeto.</mark>
+{% endhint %}
+
 1. <mark style="color:red;">No menu Projetos, selecione o projeto desejado na grade Selecione o Projeto.</mark>
 2. <mark style="color:red;">Na área Projeto, utilize a ação Editar Projeto.</mark>
 3. <mark style="color:red;">Navegue pelas abas e subabas da interface; utilize a pesquisa de parâmetros para localizar configurações.</mark>
 4. <mark style="color:red;">Revise os valores e salve apenas as alterações autorizadas.</mark>
 
 <mark style="color:red;">A regra Gerenciar concedida no projeto permite consultar e editar configurações, criar e editar campos e formulários do projeto conforme a autorização atribuída ao usuário. Não equivale à permissão administrativa global.</mark>
+
+<details>
+
+<summary>[novo] Por que consigo editar um projeto, mas não outro?</summary>
+
+<mark style="color:red;">As autorizações são definidas por projeto. A regra Gerenciar de um projeto não permite alterar automaticamente os demais. Sem a autorização correspondente, o usuário pode consultar informações disponíveis, mas não editar parâmetros, campos ou formulários.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] O que acontece ao alterar um parâmetro?</summary>
+
+<mark style="color:red;">Parâmetros determinam como determinadas ações funcionam naquele projeto. Por exemplo, exigir justificativa ao alterar objetos faz com que o usuário precise informar a razão da mudança quando a regra se aplicar. Confirme com o responsável antes de salvar, pois a alteração pode afetar a operação de outros usuários.</mark>
+
+</details>
 
 ### <mark style="color:red;">Organização das configurações do projeto</mark>
 
@@ -27,6 +50,14 @@
 * <mark style="color:red;">Configurar Metadados: configurações relativas aos campos e metadados utilizados no projeto.</mark>
 
 <mark style="color:red;">A aba Prazos e Expurgo da estrutura antiga não é mais apresentada como aba independente. Os parâmetros foram redistribuídos. Localize a configuração pelo nome na pesquisa de parâmetros ou na aba relacionada.</mark>
+
+<details>
+
+<summary>[novo] Como localizar os parâmetros na nova interface</summary>
+
+<mark style="color:red;">Pesquise pelo nome da configuração desejada. Visualizar Versões, Permitir Arquivar e Desarquivar Documentos e Permitir Relacionamentos ficam na área Dados do Projeto. Verifique também as abas Solicitações e Notificações para localizar parâmetros que antes estavam em Prazos e Expurgo.</mark>
+
+</details>
 
 <mark style="color:red;">\[Revisão editorial: inserir capturas atualizadas das abas e subabas e validar, individualmente, a localização dos parâmetros da tabela abaixo. Os nomes de campos existentes são referência, não um mapa de sua localização atual.]</mark>
 

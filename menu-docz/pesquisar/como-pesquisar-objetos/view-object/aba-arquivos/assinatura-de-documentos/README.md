@@ -202,6 +202,28 @@ Nesse modelo, é definido um fluxo operacional no qual, ao atingir uma etapa pre
 
 ### <mark style="color:red;">Identificação do certificado na mensagem de confirmação</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisito de acesso**</mark>
+
+<mark style="color:red;">A permissão para realizar assinatura em arquivos e as autorizações específicas da modalidade escolhida devem estar concedidas. O acesso a uma modalidade não habilita automaticamente as demais.</mark>
+{% endhint %}
+
 <mark style="color:red;">Na confirmação de assinatura com certificado digital, a mensagem apresenta a identificação Certificado do usuário. Confira o certificado utilizado e os dados do documento antes de confirmar a assinatura.</mark>
+
+<details>
+
+<summary>[novo] Por que a opção de assinatura não aparece?</summary>
+
+<mark style="color:red;">Confira a autorização para assinar arquivos e, se for o caso, a permissão específica de assinatura em lote. Também é necessário ter acesso ao arquivo que será assinado.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] O que significa Certificado do usuário?</summary>
+
+<mark style="color:red;">É a identificação apresentada na confirmação da assinatura com certificado digital. Verifique o certificado que será utilizado e o documento selecionado antes de concluir. Se o certificado exigido pela modalidade não estiver disponível ou não for possível validá-lo, não prossiga até conferir o recurso e a autorização. A assinatura automatizada segue uma configuração própria.</mark>
+
+</details>
 
 <a href="../../" class="button secondary" data-icon="circle-left">Voltar</a>

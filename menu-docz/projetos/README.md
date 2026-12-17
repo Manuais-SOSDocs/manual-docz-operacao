@@ -171,8 +171,31 @@ Dessa forma, a exclusão só será efetivada **após a aprovação e execução 
 
 ### <mark style="color:red;">Configurações reorganizadas do projeto</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+* <mark style="color:red;">Possuir a permissão Administrador ou Pode Gerenciar Projetos dos Clientes.</mark>
+* <mark style="color:red;">Para usuários não administradores, possuir também a regra Gerenciar no projeto selecionado.</mark>
+{% endhint %}
+
 <mark style="color:red;">Na edição do projeto, os parâmetros estão organizados nas abas Dados do Projeto, Solicitações (O.S.), Notificações e E-mails, Pesquisa e Visualização, Digitalização e Assinatura, Permissões Avançadas e Configurar Metadados. Utilize a pesquisa de parâmetros para localizar configurações e consulte Como cadastrar e editar projetos para o procedimento detalhado.</mark>
 
 <mark style="color:red;">A regra Gerenciar, atribuída no escopo do projeto, possibilita consultar e editar suas configurações e criar ou editar campos e formulários do projeto, conforme as permissões concedidas.</mark>
+
+<details>
+
+<summary>[novo] Consigo acessar um projeto, mas não consigo editá-lo</summary>
+
+<mark style="color:red;">Consultar documentos de um projeto e gerenciar suas configurações são autorizações diferentes. A regra Gerenciar deve ser concedida individualmente no projeto. Se o lápis de edição ou uma opção de configuração não aparecer, solicite a conferência das permissões ao responsável.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Onde encontrar uma configuração que mudou de lugar?</summary>
+
+<mark style="color:red;">A reorganização das abas não significa que o parâmetro deixou de existir. Use a pesquisa pelo nome do parâmetro. Prazos e Expurgo não é mais uma aba independente; seus parâmetros foram redistribuídos.</mark>
+
+</details>
 
 <a href="../painel.md" class="button secondary" data-icon="circle-left">Voltar</a>

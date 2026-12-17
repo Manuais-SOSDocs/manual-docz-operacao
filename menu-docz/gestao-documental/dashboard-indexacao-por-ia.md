@@ -20,6 +20,13 @@ O painel será exibido considerando automaticamente:
 
 #### Filtros disponíveis
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+* <mark style="color:red;">Ser usuário do tipo Usuário SOS.</mark>
+* <mark style="color:red;">Possuir Administrador ou Gerenciar Gestão Documental e autorização para os clientes e projetos consultados.</mark>
+{% endhint %}
+
 Antes de analisar os indicadores, é possível restringir os dados exibidos utilizando os filtros do painel.
 
 <figure><img src="../../.gitbook/assets/docz.sosdocs.com.br_Docz_app_dashboard_validacao_ia(laptop).png" alt=""><figcaption></figcaption></figure>
@@ -28,7 +35,7 @@ Os filtros disponíveis são:
 
 <table><thead><tr><th width="131.7777099609375">Filtro</th><th>Descrição</th></tr></thead><tbody><tr><td><strong>Cliente</strong></td><td>Define para qual cliente os indicadores serão exibidos. Usuários com acesso a apenas um cliente visualizarão esse campo preenchido e bloqueado automaticamente. Administradores poderão selecionar outros clientes conforme suas permissões.</td></tr><tr><td><strong>Projeto</strong></td><td>Permite restringir os indicadores a um projeto específico ou visualizar os dados consolidados de todos os projetos aos quais o usuário possui acesso. Apenas projetos autorizados são exibidos na lista.</td></tr><tr><td><strong>Período</strong></td><td>Define o intervalo de datas utilizado para calcular os indicadores do painel. A consulta considera a data de conclusão da validação dos documentos. Por padrão, o período corresponde do primeiro dia do mês atual até a data da consulta.</td></tr><tr><td><strong>Tipo Documental</strong></td><td>Filtra os indicadores por um tipo documental específico, permitindo analisar a qualidade da indexação apenas para determinada categoria de documentos, como contratos, prontuários, processos ou outros tipos cadastrados no projeto.</td></tr><tr><td><strong>Etapa Documental</strong></td><td>Restringe os indicadores conforme a etapa documental selecionada. Nesta versão, o filtro é preenchido, por padrão, com <strong>Validado por Humano</strong>, exibindo apenas documentos cuja validação humana foi concluída.</td></tr><tr><td><strong>Metadado</strong></td><td>Permite analisar os indicadores de um metadado específico, como CPF, Nome, Data, Número do Processo ou qualquer outro campo configurado no projeto. Esse filtro facilita a identificação de quais informações apresentam maior assertividade ou maior necessidade de correção durante a validação.</td></tr></tbody></table>
 
-> _Nesta versão da funcionalidade, os campos **Usuário Validador** e **Nível de Atenção** estão presentes apenas para composição da interface e ainda não influenciam os resultados da consulta._
+<mark style="color:red;">O filtro Usuário Validador permite direcionar os resultados ao responsável pela validação. O filtro Nível de Atenção permite analisar os registros conforme a classificação disponível, considerando os demais filtros aplicados.</mark>
 
 Após selecionar os filtros desejados:
 
@@ -196,6 +203,30 @@ Caso não existam registros para os filtros selecionados:
 </details>
 
 ### <mark style="color:red;">Análise por usuário validador</mark>
+
+<details>
+
+<summary>[novo] Campo ausente significa que a indexação está errada?</summary>
+
+<mark style="color:red;">Não. Significa que a IA não sugeriu um valor para aquele campo. Durante a validação, um usuário pode preencher manualmente a informação. Se o campo for opcional, permanecer vazio pode ser aceitável segundo as regras de preenchimento do projeto. Avalie a obrigatoriedade antes de concluir que houve falha.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Por que não aparecem dados de um determinado validador?</summary>
+
+<mark style="color:red;">Confira o cliente, projeto, período e os demais filtros. A consulta considera os documentos que possuem validação registrada dentro dos critérios selecionados. Se não houver registros compatíveis, a tela pode não apresentar indicadores; isso não prova que o usuário não tenha indexado documentos.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Os indicadores servem para classificar o desempenho individual?</summary>
+
+<mark style="color:red;">O objetivo é compreender como as sugestões da IA foram utilizadas, corrigidas ou complementadas. Uma quantidade maior de correções ou campos ausentes pode refletir o tipo de documento, a configuração dos metadados e a complexidade da validação. Use os resultados para orientar melhorias, não como uma avaliação isolada de desempenho.</mark>
+
+</details>
 
 <mark style="color:red;">Na aba Por Usuário, acompanhe documentos e campos avaliados, valores mantidos conforme a IA, corrigidos ou preenchidos manualmente e divergências identificadas. Utilize o filtro Usuário Validador para direcionar a consulta a um responsável, conforme os clientes, projetos e filtros autorizados.</mark>
 

@@ -78,6 +78,12 @@ A exibição desses ícones depende das **permissões definidas para o seu o usu
 
 ### <mark style="color:red;">Exportar metadados dos arquivos para Excel</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisito de acesso**</mark>
+
+<mark style="color:red;">Possuir a permissão Visualizar Digitalização e acesso ao documento ou caixa. A opção Exportar para Excel não concede permissão para baixar, substituir ou excluir arquivos.</mark>
+{% endhint %}
+
 <mark style="color:red;">A aba Arquivos disponibiliza a opção Exportar para Excel para gerar uma planilha com os metadados dos arquivos vinculados diretamente ao documento ou à caixa selecionada.</mark>
 
 1. <mark style="color:red;">Na Pesquisa, localize o objeto desejado e abra os seus detalhes (View Object).</mark>
@@ -86,5 +92,21 @@ A exibição desses ícones depende das **permissões definidas para o seu o usu
 4. <mark style="color:red;">Confira os metadados dos arquivos vinculados ao objeto na planilha.</mark>
 
 <mark style="color:red;">A exportação corresponde aos metadados dos arquivos e não ao download do conteúdo dos arquivos digitais. As opções exibidas dependem das permissões e da configuração de acesso do usuário.</mark>
+
+<details>
+
+<summary>[novo] Por que o Excel não é gerado na hora?</summary>
+
+<mark style="color:red;">A exportação é processada em segundo plano. Aguarde a conclusão e consulte a Central de Downloads; o DocZ envia aviso por e-mail quando o arquivo estiver disponível.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] O que será incluído na planilha?</summary>
+
+<mark style="color:red;">A planilha lista informações dos arquivos diretamente vinculados ao objeto selecionado, como os metadados exibidos na aba Arquivos. Se não houver arquivos vinculados, não há uma listagem a exportar. Para baixar o conteúdo dos arquivos digitais, use a ação de download, quando autorizada.</mark>
+
+</details>
 
 <a href="../" class="button secondary" data-icon="circle-left">Voltar</a>

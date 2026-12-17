@@ -51,6 +51,12 @@ Após inserir os dados de todas as caixas desejadas:
 
 ### <mark style="color:red;">Configurar individualmente os campos dos espelhos</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisito de acesso**</mark>
+
+<mark style="color:red;">Possuir a permissão Configurar Espelho Personalizado ou Administrador, respeitando o projeto autorizado. Sem essa autorização, a edição das propriedades dos campos não está disponível.</mark>
+{% endhint %}
+
 <mark style="color:red;">A personalização individual permite ajustar as propriedades de exibição e formatação de cada campo do espelho personalizado, quando o usuário possui a permissão Configurar espelho personalizado.</mark>
 
 1. <mark style="color:red;">Abra a configuração do espelho personalizado correspondente ao projeto e à necessidade de impressão.</mark>
@@ -60,6 +66,22 @@ Após inserir os dados de todas as caixas desejadas:
 5. <mark style="color:red;">Utilize o espelho configurado no procedimento de impressão.</mark>
 
 <mark style="color:red;">As alterações da configuração são registradas na trilha de auditoria. A impressão em lote continua sujeita aos limites e permissões aplicáveis.</mark>
+
+<details>
+
+<summary>[novo] A engrenagem não aparece para o campo</summary>
+
+<mark style="color:red;">A configuração é individual: localize o campo que já foi selecionado no espelho e acesse a engrenagem ao lado dele. Confirme também se o perfil possui a autorização para configurar o espelho.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Alterar a apresentação não altera o cadastro</summary>
+
+<mark style="color:red;">A formatação determina como a informação será exibida no espelho. Não modifica o valor original registrado na caixa. Confira a pré-visualização e salve a configuração antes de utilizar o modelo para impressão.</mark>
+
+</details>
 
 <mark style="color:red;">\[Revisão editorial: inserir capturas da engrenagem, opções de formatação e prévia após validação dos controles exibidos.]</mark>
 

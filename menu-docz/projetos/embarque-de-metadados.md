@@ -83,6 +83,12 @@ Dessa forma, cada conjunto documental pode possuir seus próprios critérios de 
 
 ##### Configuração das Regras de Embarque
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisito de acesso**</mark>
+
+<mark style="color:red;">A configuração é feita por projeto, por usuários autorizados a gerenciar suas configurações. Se o recurso de edição não estiver disponível, verifique a permissão de gerenciamento e a regra Gerenciar no projeto.</mark>
+{% endhint %}
+
 <details>
 
 <summary>Configuração da Regra</summary>
@@ -174,6 +180,22 @@ Todo o processo ocorre automaticamente durante a geração do documento, sem nec
 4. <mark style="color:red;">Confira a composição e salve a regra. Valide os metadados em um PDF gerado segundo essa configuração.</mark>
 
 <mark style="color:red;">Exemplo: se a regra precisa incorporar a informação da pasta do projeto em um campo de metadado PDF, inclua Nome da Pasta na composição da regra em vez de inserir manualmente um nome fixo.</mark>
+
+<details>
+
+<summary>[novo] Por que o nome da pasta pode variar entre PDFs?</summary>
+
+<mark style="color:red;">Ao escolher Nome da Pasta na composição da regra, o DocZ utiliza a informação da pasta associada ao objeto, em vez de repetir um texto fixo. Assim, documentos de pastas diferentes podem receber valores diferentes no mesmo campo do PDF.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Por que o metadado esperado não aparece?</summary>
+
+<mark style="color:red;">Confira se o campo faz parte da regra salva para o projeto, se a regra é aplicável ao documento e se a informação de origem está cadastrada. Gere um PDF de conferência conforme o processo autorizado. Alterar uma regra não equivale a preencher ou corrigir os dados de cadastro dos documentos; verifique a informação de origem.</mark>
+
+</details>
 
 <mark style="color:red;">\[Revisão editorial: conferir a apresentação atual da seção e a pílula Nome da Pasta.]</mark>
 

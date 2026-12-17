@@ -292,8 +292,32 @@ O menu lateral é o ponto de partida para acessar as principais funcionalidades 
 
 ### <mark style="color:red;">Data de referência e atualização dos indicadores do Painel</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisito de acesso**</mark>
+
+<mark style="color:red;">É necessário possuir a permissão Visualizar Painel e ter acesso aos clientes e projetos que deseja consultar.</mark>
+{% endhint %}
+
 <mark style="color:red;">Indicadores de maior processamento são apresentados a partir de informações previamente consolidadas, atualizadas periodicamente.</mark>
 
 <mark style="color:red;">Consulte a data e hora da última atualização no Painel antes de interpretar os indicadores. Quando precisar de informações mais recentes, utilize Atualizar para solicitar novo processamento. O sistema informa que a atualização completa pode levar alguns minutos. Aguarde a conclusão e confira a nova referência.</mark>
+
+<details>
+
+<summary>[novo] Por que o total do Painel pode ser diferente da pesquisa?</summary>
+
+<mark style="color:red;">O Painel apresenta informações consolidadas em determinada data e hora. Um documento cadastrado ou alterado depois dessa referência pode já aparecer na pesquisa, mas ainda não estar refletido nos indicadores.</mark>
+
+<mark style="color:red;">Confira os filtros de cliente e projeto e a data da última atualização. Se precisar de dados mais recentes, solicite Atualizar, confirme e aguarde o processamento antes de comparar novamente.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Atualizar não significa alterar os registros</summary>
+
+<mark style="color:red;">A atualização apenas recalcula os indicadores. Ela não muda o cadastro, a etapa nem o status das caixas ou documentos. Durante o processamento, considere a referência de atualização exibida.</mark>
+
+</details>
 
 <a href="../" class="button secondary" data-icon="circle-left">Voltar</a>

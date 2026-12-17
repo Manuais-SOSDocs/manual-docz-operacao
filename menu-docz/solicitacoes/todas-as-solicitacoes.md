@@ -339,6 +339,30 @@ O identificador do transporte é exibido como um link clicável, permitindo aces
 
 ### <mark style="color:red;">Inclusão de objetos em uma O.S. existente</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+* <mark style="color:red;">Possuir a permissão Guarda ou Realizar Solicitação.</mark>
+* <mark style="color:red;">O cliente deve ter o parâmetro Permitir Inclusão de Objetos em O.S Após Abertura habilitado em Configurações Gerais.</mark>
+* <mark style="color:red;">A solicitação deve ser da modalidade Empréstimo e estar ABERTA ou EM ATENDIMENTO.</mark>
+{% endhint %}
+
 <mark style="color:red;">Para ordens de serviço de empréstimo abertas ou em atendimento, a relação de objetos pode ser ampliada quando a funcionalidade estiver autorizada para o cliente e para o usuário. A inclusão depende da situação do objeto, não permite duplicidade e é registrada no histórico da ordem de serviço. Consulte os procedimentos em Solicitações Abertas e Solicitações em Andamento.</mark>
+
+<details>
+
+<summary>[novo] Consultar uma O.S. não significa poder alterá-la</summary>
+
+<mark style="color:red;">A tela de acompanhamento permite localizar solicitações autorizadas e consultar seu histórico. A permissão Visualizar Solicitação, isoladamente, não autoriza adicionar objetos. Para essa ação, acesse Itens da O.S. e confira os requisitos acima.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Como saber se o objeto foi incluído depois da abertura?</summary>
+
+<mark style="color:red;">Consulte os itens e o histórico da mesma O.S. A inclusão registra o objeto, a pessoa responsável, data/hora e o status da solicitação naquele momento. Ela não cria uma nova O.S. nem altera automaticamente seu número ou seu status.</mark>
+
+</details>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

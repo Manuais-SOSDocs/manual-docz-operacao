@@ -206,16 +206,50 @@ Toda vinculação realizada é registrada automaticamente no **Histórico da O.S
 
 ### <mark style="color:red;">Incluir objetos em O.S. de empréstimo</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+* <mark style="color:red;">Possuir a permissão Guarda ou Realizar Solicitação.</mark>
+* <mark style="color:red;">O cliente deve ter o parâmetro Permitir Inclusão de Objetos em O.S Após Abertura habilitado em Configurações Gerais.</mark>
+* <mark style="color:red;">A solicitação deve ser da modalidade Empréstimo e estar ABERTA ou EM ATENDIMENTO.</mark>
+{% endhint %}
+
 <mark style="color:red;">É possível adicionar um novo objeto a uma ordem de serviço de empréstimo já existente, desde que a solicitação esteja aberta ou em atendimento e a funcionalidade tenha sido habilitada para o cliente e para o perfil autorizado.</mark>
 
 1. <mark style="color:red;">Localize a O.S. de empréstimo e abra a sua visualização.</mark>
-2. <mark style="color:red;">Quando disponível, selecione a ação para adicionar objeto.</mark>
+2. <mark style="color:red;">Na seção Itens da O.S., selecione Adicionar Objeto, quando a opção estiver disponível.</mark>
 3. <mark style="color:red;">Localize e selecione o objeto arquivado que deseja incluir na solicitação.</mark>
 4. <mark style="color:red;">Confirme a inclusão e confira a lista de objetos da O.S.</mark>
 
 <mark style="color:red;">O objeto precisa estar no status ARQUIVADO e não pode já estar vinculado à mesma ordem de serviço. O sistema não permite confirmar sem selecionar um objeto elegível. A inclusão é registrada no histórico da solicitação.</mark>
 
 <mark style="color:red;">Se a ação não estiver disponível, verifique o tipo e a situação da O.S., o parâmetro do cliente e a permissão atribuída ao usuário. Solicitações finalizadas ou canceladas não são elegíveis para esse procedimento.</mark>
+
+<details>
+
+<summary>[novo] O botão Adicionar Objeto não aparece</summary>
+
+<mark style="color:red;">Confira se a O.S. é de empréstimo e está ABERTA ou EM ATENDIMENTO. Se for de outra modalidade ou estiver finalizada/cancelada, esta regra não se aplica. Verifique se o cliente habilitou o parâmetro de inclusão e se você possui Guarda ou Realizar Solicitação.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Por que o sistema não permite incluir o objeto?</summary>
+
+<mark style="color:red;">Selecione um objeto previamente cadastrado no DocZ. Para empréstimo, ele deve possuir status ARQUIVADO e ainda não estar vinculado à mesma O.S. Mesmo que um objeto já incluído esteja arquivado, ele não pode ser incluído novamente.</mark>
+
+<mark style="color:red;">Confira a seleção, o status e os itens já vinculados. Se nenhum objeto elegível for selecionado, a confirmação não poderá ser concluída.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] O que acontece com os itens que já estão na O.S.?</summary>
+
+<mark style="color:red;">Eles permanecem vinculados. A inclusão acrescenta o novo objeto sem mudar automaticamente o número nem o status da solicitação, e registra quem realizou a inclusão, quando e em qual status a O.S. estava.</mark>
+
+</details>
 
 <mark style="color:red;">\[Revisão editorial: confirmar o nome exato da ação e inserir captura atualizada, sem executar uma inclusão em produção.]</mark>
 

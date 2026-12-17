@@ -219,10 +219,40 @@ Por questões de segurança, dados sensíveis, como senhas, tokens, certificados
 
 ### <mark style="color:red;">Rastreabilidade de permissões, acessos e ações administrativas</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+<mark style="color:red;">Possuir Administrador ou Guarda, respeitando os clientes, projetos e registros que o perfil está autorizado a consultar. A exportação da Trilha em PDF é restrita aos administradores, conforme as regras da funcionalidade.</mark>
+{% endhint %}
+
 <mark style="color:red;">Além das operações documentais, a Trilha de Auditoria registra ações administrativas na gestão de usuários, incluindo alterações de dados, permissões, grupos e projetos, bem como tentativas de acesso não autorizado.</mark>
 
 <mark style="color:red;">Para investigar um evento administrativo, aplique os filtros disponíveis, considerando o usuário, período e tipo de ação. Examine o registro retornado e o campo Observações para identificar o contexto da operação, conforme a informação registrada no sistema.</mark>
 
 <mark style="color:red;">A consulta depende das permissões autorizadas. O recurso auxilia na investigação de alterações e acessos e complementa as informações de histórico dos objetos.</mark>
+
+<details>
+
+<summary>[novo] Como identificar quem alterou uma permissão?</summary>
+
+<mark style="color:red;">Pesquise o usuário, o período e o tipo de ação. Confira o responsável, data e hora e o campo Observações. A trilha registra alterações de permissões, grupos, projetos e dados administrativos, incluindo quais autorizações foram alteradas quando essa informação faz parte do registro.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Por que uma tentativa de acesso aparece na Auditoria?</summary>
+
+<mark style="color:red;">O DocZ registra tentativas de acesso não autorizado para permitir a investigação dos eventos. Uma tentativa registrada não significa que o acesso foi concedido ou que os dados foram alterados. A trilha não apresenta senhas nem códigos de autenticação.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Consultar a Trilha permite corrigir permissões?</summary>
+
+<mark style="color:red;">Não. O histórico é uma fonte de consulta e rastreabilidade. Para corrigir uma permissão, utilize a Gestão de Usuários com a autorização correspondente; a nova alteração poderá ser registrada na trilha.</mark>
+
+</details>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

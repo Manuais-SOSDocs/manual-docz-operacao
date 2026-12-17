@@ -103,8 +103,30 @@ O sistema gerará automaticamente o relatório e fará o download no formato esc
 
 ### <mark style="color:red;">Identificação das abas do relatório analítico de arquivos</mark>
 
+{% hint style="info" %}
+<mark style="color:red;">**Requisitos de acesso**</mark>
+
+<mark style="color:red;">Possuir as permissões necessárias ao relatório desejado. Para o Relatório Analítico de Arquivos, confira Emitir Relatórios e Emitir Relatórios de Arquivos. O Storage requer autorização específica, Emitir Relatórios de Storage, ou o perfil administrativo interno autorizado.</mark>
+{% endhint %}
+
 <mark style="color:red;">No Relatório Analítico de Arquivos, os nomes das pastas passam a identificar as abas do Excel em lugar dos identificadores de pasta. Consulte os resultados na aba correspondente à pasta desejada.</mark>
 
 <mark style="color:red;">Para obter indicadores de ocupação e exportações configuráveis de arquivos, metadados e repositório físico, consulte a funcionalidade Dados do Repositório — Storage.</mark>
+
+<details>
+
+<summary>[novo] Por que o relatório está organizado por nome de pasta?</summary>
+
+<mark style="color:red;">O Excel identifica as abas pelo nome da pasta do projeto em vez do identificador. A alteração facilita a localização dos registros, mas não altera os documentos nem o escopo da consulta. Confira projeto, filtros e aba selecionada antes de interpretar os resultados.</mark>
+
+</details>
+
+<details>
+
+<summary>[novo] Por que o relatório ainda não está disponível?</summary>
+
+<mark style="color:red;">Alguns relatórios são gerados em segundo plano. Se essa for a forma de processamento da opção selecionada, aguarde a conclusão e consulte a Central de Downloads. Para consultar ocupação de armazenamento, use Dados do Repositório — Storage, que tem autorização e opções próprias.</mark>
+
+</details>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>
