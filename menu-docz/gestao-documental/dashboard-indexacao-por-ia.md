@@ -10,7 +10,7 @@ O painel possui **finalidade exclusivamente analítica** e não realiza qualquer
 
 <figure><img src="../../.gitbook/assets/docz.sosdocs.com.br_Docz_app_dashboard_validacao_ia(laptop) (1).png" alt=""><figcaption></figcaption></figure>
 
-#### **Acesse: Menu → Gestão Documental → Dashboard Indexação por IA**
+##### **Acesse: Menu → Gestão Documental → Dashboard Indexação por IA**
 
 O painel será exibido considerando automaticamente:
 
@@ -18,7 +18,7 @@ O painel será exibido considerando automaticamente:
 * os projetos aos quais ele possui acesso;
 * o período compreendido entre o primeiro dia do mês atual e a data da consulta.
 
-### Filtros disponíveis
+#### Filtros disponíveis
 
 Antes de analisar os indicadores, é possível restringir os dados exibidos utilizando os filtros do painel.
 
@@ -35,7 +35,7 @@ Após selecionar os filtros desejados:
 * clique em **Aplicar Filtros** para atualizar os indicadores;
 * clique em **Limpar** para restaurar os filtros padrão.
 
-## Indicadores do painel
+### Indicadores do painel
 
 O Dashboard organiza as informações em quatro grupos principais.
 
@@ -107,7 +107,7 @@ Os indicadores disponíveis são:
 {% endcolumn %}
 {% endcolumns %}
 
-## Abas do painel
+### Abas do painel
 
 <figure><img src="../../.gitbook/assets/docz.sosdocs.com.br_Docz_app_dashboard_validacao_ia(laptop) (7).png" alt=""><figcaption></figcaption></figure>
 
@@ -153,15 +153,15 @@ Apresenta os indicadores agrupados por usuário responsável pela indexação ou
 
 <summary><strong>Campos Ausentes</strong></summary>
 
-**Quando utilizar: para localizar documentos com informações obrigatórias não preenchidas e direcionar ações de correção.**
+<mark style="color:red;">Quando utilizar: para identificar metadados que não foram extraídos pela IA, compreender seu preenchimento durante a validação humana e direcionar ações de melhoria.</mark>
 
-Lista os metadados obrigatórios que não foram preenchidos durante a indexação dos documentos. Essa aba auxilia na identificação de informações faltantes, contribuindo para a melhoria da qualidade dos cadastros e para a integridade das informações armazenadas no sistema.
+<mark style="color:red;">Lista os metadados não extraídos pela IA, incluindo campos obrigatórios e opcionais. Distingue os campos preenchidos manualmente dos campos opcionais que permaneceram vazios após a validação. A consulta apresenta obrigatoriedade, taxa de ausência e nível de atenção. Um campo opcional vazio não constitui necessariamente erro de indexação.</mark>
 
 <figure><img src="../../.gitbook/assets/docz.sosdocs.com.br_Docz_app_dashboard_validacao_ia(laptop) (10).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
-## Mais informações:
+### Mais informações:
 
 <details>
 
@@ -193,10 +193,12 @@ Caso não existam registros para os filtros selecionados:
 
 <table data-view="cards"><thead><tr><th>Indicador</th><th>Significado</th></tr></thead><tbody><tr><td><strong>Documentos Validados</strong></td><td>Quantidade de documentos que tiveram sua validação concluída.</td></tr><tr><td><strong>Campos Avaliados</strong></td><td>Total de metadados analisados durante a validação humana.</td></tr><tr><td><strong>Mantidos Conforme IA</strong></td><td>Campos aceitos exatamente como sugeridos pela IA.</td></tr><tr><td><strong>Corrigidos</strong></td><td>Campos cujo valor sugerido pela IA foi alterado pelo usuário.</td></tr><tr><td><strong>Preenchidos Manualmente</strong></td><td>Campos sem sugestão da IA que foram preenchidos pelo usuário.</td></tr><tr><td><strong>Permaneceram Ausentes</strong></td><td>Campos opcionais que permaneceram sem valor após a validação.</td></tr><tr><td><strong>Assertividade</strong></td><td>Percentual de campos aceitos conforme a sugestão da IA.</td></tr><tr><td><strong>Divergência</strong></td><td>Percentual de campos que exigiram intervenção humana.</td></tr></tbody></table>
 
-
-
 </details>
 
+### <mark style="color:red;">Análise por usuário validador</mark>
 
+<mark style="color:red;">Na aba Por Usuário, acompanhe documentos e campos avaliados, valores mantidos conforme a IA, corrigidos ou preenchidos manualmente e divergências identificadas. Utilize o filtro Usuário Validador para direcionar a consulta a um responsável, conforme os clientes, projetos e filtros autorizados.</mark>
+
+<mark style="color:red;">Analise Campos Ausentes em conjunto com a obrigatoriedade do campo. A ausência de sugestão da IA não significa necessariamente ausência de informação no cadastro final: a validação humana pode complementar o dado.</mark>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

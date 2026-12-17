@@ -1,60 +1,34 @@
 # Como cadastrar e editar projetos.
 
-#### Como criar um novo projeto 👇
+### <mark style="color:red;">Como cadastrar um projeto</mark>
 
-{% stepper %}
-{% step %}
-Acesse no menu lateral "Projetos"
-{% endstep %}
+1. <mark style="color:red;">Acesse Projetos no menu lateral.</mark>
+2. <mark style="color:red;">Usuários habilitados podem iniciar o cadastro de um novo projeto pelo formulário de projetos.</mark>
+3. <mark style="color:red;">Preencha os dados e os parâmetros exigidos conforme a implantação e as regras do cliente.</mark>
+4. <mark style="color:red;">Salve e confira a criação do projeto.</mark>
 
-{% step %}
-Na grid abaixo, preencha o [**formulário**](como-cadastrar-e-editar-projetos..md#explorando-o-formulario) com as especificações do projeto.
+### <mark style="color:red;">Como acessar e editar as configurações</mark>
 
-<img src="https://manualsosdocs.gitbook.io/adm-docz/~gitbook/image?url=https%3A%2F%2Fcontent.gitbook.com%2Fcontent%2FH2zBMzYHjbRsfnTeRGr3%2Fblobs%2FjHZzLakV4SO4LaqCnOBO%2Fimage.png&#x26;width=768&#x26;dpr=3&#x26;quality=100&#x26;sign=d0ba499f&#x26;sv=2" alt="" width="563">
-{% endstep %}
+1. <mark style="color:red;">No menu Projetos, selecione o projeto desejado na grade Selecione o Projeto.</mark>
+2. <mark style="color:red;">Na área Projeto, utilize a ação Editar Projeto.</mark>
+3. <mark style="color:red;">Navegue pelas abas e subabas da interface; utilize a pesquisa de parâmetros para localizar configurações.</mark>
+4. <mark style="color:red;">Revise os valores e salve apenas as alterações autorizadas.</mark>
 
-{% step %}
-Na grid abaixo, preencha o formulário com as especificações do projeto.
-{% endstep %}
+<mark style="color:red;">A regra Gerenciar concedida no projeto permite consultar e editar configurações, criar e editar campos e formulários do projeto conforme a autorização atribuída ao usuário. Não equivale à permissão administrativa global.</mark>
 
-{% step %}
-Ao finalizar, clique em&#x20;
-{% endstep %}
-{% endstepper %}
+### <mark style="color:red;">Organização das configurações do projeto</mark>
 
-{% hint style="success" %}
-**Projeto Criado com sucesso!**
-{% endhint %}
+* <mark style="color:red;">Dados do Projeto: informações de identificação e parâmetros gerais do projeto.</mark>
+* <mark style="color:red;">Solicitações (O.S.): parâmetros relacionados à abertura, atendimento, acompanhamento e finalização de solicitações.</mark>
+* <mark style="color:red;">Notificações e E-mails: configurações de envio e destinatários das comunicações.</mark>
+* <mark style="color:red;">Pesquisa e Visualização: recursos e restrições relacionados à pesquisa e visualização de registros.</mark>
+* <mark style="color:red;">Digitalização e Assinatura: funções relacionadas aos arquivos digitalizados e às assinaturas, conforme as funcionalidades autorizadas.</mark>
+* <mark style="color:red;">Permissões Avançadas: parâmetros que controlam ações específicas e condições de acesso.</mark>
+* <mark style="color:red;">Configurar Metadados: configurações relativas aos campos e metadados utilizados no projeto.</mark>
 
-#### **Como editar um projeto** ✏️
+<mark style="color:red;">A aba Prazos e Expurgo da estrutura antiga não é mais apresentada como aba independente. Os parâmetros foram redistribuídos. Localize a configuração pelo nome na pesquisa de parâmetros ou na aba relacionada.</mark>
 
-Nesta seção, o usuário pode ajustar as configurações gerais do projeto, definindo limites operacionais, permissões de uso e parâmetros específicos de funcionamento.
-
-{% stepper %}
-{% step %}
-Acesse no menu lateral "Projetos"
-{% endstep %}
-
-{% step %}
-Na grid “Selecione o Projeto”, escolha o projeto que deseja editar.
-{% endstep %}
-
-{% step %}
-Na grid **“Projeto”**, clique no ícone  para editar o projeto.
-{% endstep %}
-
-{% step %}
-Na grid abaixo, faça as alterações necessárias conforme as especificações desejadas.
-{% endstep %}
-
-{% step %}
-Ao finalizar, clique em  para aplicar as mudanças.
-{% endstep %}
-{% endstepper %}
-
-{% hint style="success" %}
-**Projeto editado com sucesso!**
-{% endhint %}
+<mark style="color:red;">\[Revisão editorial: inserir capturas atualizadas das abas e subabas e validar, individualmente, a localização dos parâmetros da tabela abaixo. Os nomes de campos existentes são referência, não um mapa de sua localização atual.]</mark>
 
 <details>
 
@@ -68,7 +42,9 @@ Ao finalizar, clique em  para aplicar as mudanças.
 
 </details>
 
-#### 📋Explorando o formulário
+##### <mark style="color:red;">Referência de parâmetros: tabela de consulta</mark>
+
+<mark style="color:red;">\[Revisão editorial: a tabela de campos existente foi preservada para conferência. A posição e a nomenclatura de cada parâmetro precisam ser reconciliadas com a nova interface; a imagem abaixo é de uma versão anterior e deve ser substituída.]</mark>
 
 <img src="https://manualsosdocs.gitbook.io/adm-docz/~gitbook/image?url=https%3A%2F%2Fcontent.gitbook.com%2Fcontent%2FH2zBMzYHjbRsfnTeRGr3%2Fblobs%2F5dxhzYWXS51jr1kLKPAj%2Fimage.png&#x26;width=768&#x26;dpr=3&#x26;quality=100&#x26;sign=3913a3d8&#x26;sv=2" alt="" width="375">
 

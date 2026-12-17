@@ -10,14 +10,14 @@ A funcionalidade de avaliação é utilizada para a conferência, validação e 
 Seu principal objetivo é garantir a verificação das imagens digitalizadas e dos metadados indexados antes que os documentos avancem para as próximas etapas do fluxo documental.
 
 {% hint style="info" %}
-#### Campo “Etapa Documental”
+##### Campo “Etapa Documental”
 
 O campo **“Etapa Documental”** é atualizado automaticamente conforme o avanço do lote no fluxo de avaliação.
 
 Ele indica o status atual do lote, auxilia no controle do processo e pode atuar como gatilho para integrações automáticas com sistemas externos.
 {% endhint %}
 
-#### Como funciona a Tela de Avaliação
+##### Como funciona a Tela de Avaliação
 
 Ao acessar a tela de **Avaliação**, o usuário deve seguir os passos abaixo:
 
@@ -27,11 +27,11 @@ Ao acessar a tela de **Avaliação**, o usuário deve seguir os passos abaixo:
 
 <figure><img src="../../.gitbook/assets/image (421).png" alt=""><figcaption></figcaption></figure>
 
-### Fluxo de avalição em lote:
+#### Fluxo de avalição em lote:
 
 {% stepper %}
 {% step %}
-#### Criando o lote
+##### Criando o lote
 
 Os objetos documentais que já passaram pelas etapas de digitalização e indexação, e que estejam com a etapa documental definida como **“Liberado para Avaliação”**, poderão ser selecionados para composição de um lote de avaliação.
 
@@ -45,7 +45,7 @@ O lote criado reunirá os objetos documentais selecionados em uma única estrutu
 {% endstep %}
 
 {% step %}
-#### Primeira etapa de revisão
+##### Primeira etapa de revisão
 
 Na primeira etapa, o revisor da operação SOS realiza a conferência dos documentos digitalizados e dos metadados indexados.
 
@@ -69,7 +69,7 @@ Se todas as informações estiverem corretas, o lote será liberado para a próx
 {% endstep %}
 
 {% step %}
-#### Segunda etapa de revisão
+##### Segunda etapa de revisão
 
 A segunda etapa de revisão pode ser realizada pela operação SOS, por gestores responsáveis ou até mesmo pelo cliente, conforme a configuração do fluxo do projeto.
 
@@ -82,7 +82,7 @@ Nessa fase, o revisor poderá:
 {% endstep %}
 
 {% step %}
-#### Aprovação do lote
+##### Aprovação do lote
 
 Quando o lote é liberado para a aprovação na segunda etapa de revisão, ele segue o fluxo para a etapa final da avaliação.
 
@@ -92,7 +92,7 @@ A aprovação confirma que os documentos e metadados foram validados corretament
 {% endstep %}
 
 {% step %}
-#### Assinatura e envio para sistemas externos
+##### Assinatura e envio para sistemas externos
 
 Após a aprovação do lote, o sistema executa automaticamente a rotina de assinatura dos documentos, conforme as regras e parametrizações definidas no projeto.
 
@@ -115,6 +115,10 @@ O campo **“Etapa Documental”** será atualizado automaticamente conforme o a
 * Enviado para _Sistema Externo/ RDC-arq_.
 {% endhint %}
 
+### <mark style="color:red;">Permissões por pasta na avaliação em lote</mark>
 
+<mark style="color:red;">A avaliação em lote considera as permissões de acesso do usuário nas pastas do projeto. A coluna Pasta identifica a pasta associada aos objetos da avaliação, facilitando a conferência e a seleção.</mark>
+
+<mark style="color:red;">Caso um objeto não esteja disponível para avaliação, confira o acesso concedido à pasta correspondente e solicite a revisão das permissões ao responsável pelo projeto, se necessário.</mark>
 
 <a href="./#acoes-disponiveis-localizadas-acima-da-grade-projeto" class="button secondary" data-icon="circle-left">Voltar</a>

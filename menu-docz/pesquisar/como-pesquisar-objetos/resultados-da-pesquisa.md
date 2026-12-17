@@ -2,13 +2,13 @@
 
 <figure><img src="../../../.gitbook/assets/image (55).png" alt=""><figcaption></figcaption></figure>
 
-### ✨ Funcionalidades da área de ações - parte superior da grade <a href="#funcionalidades-da-area-de-acoes" id="funcionalidades-da-area-de-acoes"></a>
+#### ✨ Funcionalidades da área de ações - parte superior da grade <a href="#funcionalidades-da-area-de-acoes" id="funcionalidades-da-area-de-acoes"></a>
 
 Use os ícones acima da lista de resultados para gerenciar, editar, exportar ou solicitar caixas e documentos com mais agilidade.
 
-<table><thead><tr><th width="167.6363525390625" align="center">Ícones</th><th width="163">Ação</th><th>Descrição</th></tr></thead><tbody><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (37).png" alt=""><figcaption></figcaption></figure></div></td><td>Mostrar campos de configuração</td><td>É a apresentação dos dados na grade de resultados</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (38).png" alt=""><figcaption></figcaption></figure></div></td><td>Mover</td><td>O usuário com a permissão específica poderá mover objetos entre as pastas do repositório do projeto.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (39).png" alt=""><figcaption></figcaption></figure></div></td><td>Excluir</td><td>Torna os documentos inativos na visualização — não são excluídos da base, apenas ocultados da interface.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (40).png" alt=""><figcaption></figcaption></figure></div></td><td>Alterar</td><td>O usuário com a permissão específica poderá alterar metadados em lote, podendo modificar até 10 objetos por vez.<br><mark style="color:$warning;">O campo <strong>Identificador SOS</strong> permanece protegido e não pode ser editado.</mark></td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (41).png" alt=""><figcaption></figcaption></figure></div></td><td>Download</td><td>Faz o download em lote dos documentos selecionados.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (42).png" alt=""><figcaption></figcaption></figure></div></td><td>Exportar XLSX</td><td>Exporta os resultados da pesquisa em formato Excel — útil para análises e relatórios personalizados.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (43).png" alt=""><figcaption></figcaption></figure></div></td><td>Exportar PDF</td><td>Gera um relatório em PDF da grid pesquisada, com os dados visíveis no momento.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (44).png" alt=""><figcaption></figcaption></figure></div></td><td>Criar lote para aprovação</td><td>Cria um lote de documentos que precisam passar por aprovação antes de integração com outros sistemas.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (45).png" alt=""><figcaption></figcaption></figure></div></td><td>Compartilhar arquivos</td><td>Permite o compartilhamento em lote de arquivos com outras pessoas.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (46).png" alt=""><figcaption></figcaption></figure></div></td><td>Adicionar ao carrinho de solicitação</td><td>O usuário pode iniciar uma solicitação que gerará uma Ordem de Serviço (ex.: digitalização, empréstimo, devolução, etc.).<br>Para saber como realizar solicitações no DocZ, <a href="../como-fazer-solicitacoes-de-objeto.md">acesse aqui</a>.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (47).png" alt=""><figcaption></figcaption></figure></div></td><td>Arquivar em lote</td><td>Permite que o usuário arquive os objetos selecionados, alterando o status para <strong>"Arquivado"</strong>. É possível processar <strong>até 10 objetos por vez</strong>.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (48).png" alt=""><figcaption></figcaption></figure></div></td><td>Assinatura em lote</td><td>O usuário poderá assinar os objetos selecionados. Para saber mais sobre como usar, <a href="view-object/aba-arquivos/assinatura-de-documentos/assinatura-em-lote-nos-resultados-de-pesquisa.md">acesse aqui</a>.</td></tr><tr><td align="center"><div><figure><img src="../../../.gitbook/assets/image (49).png" alt=""><figcaption></figcaption></figure></div></td><td>Chancela em lote</td><td>O usuário poderá aplicar a chancela nos objetos selecionados. Para saber mais sobre como usar, <a href="view-object/aba-arquivos/assinatura-de-documentos/assinatura-em-lote-nos-resultados-de-pesquisa.md">acesse aqui</a>.</td></tr></tbody></table>
+<table><thead><tr><th width="167.6363525390625" align="center">Ícones</th><th width="163">Ação</th><th>Descrição</th></tr></thead><tbody><tr><td align="center"><img src="../../../.gitbook/assets/image (37).png" alt="" data-size="original"></td><td>Mostrar campos de configuração</td><td>É a apresentação dos dados na grade de resultados</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (38).png" alt="" data-size="original"></td><td>Mover</td><td>O usuário com a permissão específica poderá mover objetos entre as pastas do repositório do projeto.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (39).png" alt="" data-size="original"></td><td>Excluir</td><td>Torna os documentos inativos na visualização — não são excluídos da base, apenas ocultados da interface.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (40).png" alt="" data-size="original"></td><td>Alterar</td><td>O usuário com a permissão específica poderá alterar metadados em lote, podendo modificar até 10 objetos por vez.<br><mark style="color:$warning;">O campo <strong>Identificador SOS</strong> permanece protegido e não pode ser editado.</mark></td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (41).png" alt="" data-size="original"></td><td>Download</td><td>Faz o download em lote dos documentos selecionados.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (42).png" alt="" data-size="original"></td><td>Exportar XLSX</td><td>Exporta os resultados da pesquisa em formato Excel — útil para análises e relatórios personalizados.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (43).png" alt="" data-size="original"></td><td>Exportar PDF</td><td>Gera um relatório em PDF da grid pesquisada, com os dados visíveis no momento.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (44).png" alt="" data-size="original"></td><td>Criar lote para aprovação</td><td>Cria um lote de documentos que precisam passar por aprovação antes de integração com outros sistemas.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (45).png" alt="" data-size="original"></td><td>Compartilhar arquivos</td><td>Permite o compartilhamento em lote de arquivos com outras pessoas.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (46).png" alt="" data-size="original"></td><td>Adicionar ao carrinho de solicitação</td><td>O usuário pode iniciar uma solicitação que gerará uma Ordem de Serviço (ex.: digitalização, empréstimo, devolução, etc.).<br>Para saber como realizar solicitações no DocZ, <a href="../como-fazer-solicitacoes-de-objeto.md">acesse aqui</a>.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (47).png" alt="" data-size="original"></td><td>Arquivar em lote</td><td>Permite que o usuário arquive os objetos selecionados, alterando o status para <strong>"Arquivado"</strong>. É possível processar <strong>até 10 objetos por vez</strong>.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (48).png" alt="" data-size="original"></td><td>Assinatura em lote</td><td>O usuário poderá assinar os objetos selecionados. Para saber mais sobre como usar, <a href="view-object/aba-arquivos/assinatura-de-documentos/assinatura-em-lote-nos-resultados-de-pesquisa.md">acesse aqui</a>.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (49).png" alt="" data-size="original"></td><td>Chancela em lote</td><td>O usuário poderá aplicar a chancela nos objetos selecionados. Para saber mais sobre como usar, <a href="view-object/aba-arquivos/assinatura-de-documentos/assinatura-em-lote-nos-resultados-de-pesquisa.md">acesse aqui</a>.</td></tr></tbody></table>
 
-### ✨ Número de Documentos e Seleção de Registros por Página
+#### ✨ Número de Documentos e Seleção de Registros por Página
 
 <figure><img src="../../../.gitbook/assets/image (144).png" alt=""><figcaption></figcaption></figure>
 
@@ -18,7 +18,7 @@ Na parte superior direita, há um seletor que permite definir a quantidade de re
 
 As opções disponíveis são: 10, 20, 50, 100 ou 500 registros por vez.
 
-### ✨ Descrição dos campos da grade de resultados <a href="#funcionalidades-da-area-de-acoes" id="funcionalidades-da-area-de-acoes"></a>
+#### ✨ Descrição dos campos da grade de resultados <a href="#funcionalidades-da-area-de-acoes" id="funcionalidades-da-area-de-acoes"></a>
 
 <figure><img src="../../../.gitbook/assets/image (186).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,11 +40,11 @@ Se for do armazem G1 - G9 o padra de etiqueta tera 19 caracteres e a partir do G
 
 <figure><img src="../../../.gitbook/assets/image (433).png" alt="" width="467"><figcaption></figcaption></figure>
 
-#### 📌 Estrutura do ID SOS:
+##### 📌 Estrutura do ID SOS:
 
 <table><thead><tr><th width="131">Segmento</th><th>Significado</th></tr></thead><tbody><tr><td><strong>CB / CX / DC</strong></td><td>Tipo de objeto:<br>• <strong>CB</strong> – Caixa Box<br>• <strong>CX</strong> – Caixa 20kg<br>• <strong>DC</strong> – Documento</td></tr><tr><td><strong>00100</strong></td><td>Código de guarda vinculado ao projeto</td></tr><tr><td><strong>G1 / G2 / G3 / G4 / UN</strong></td><td>Unidade de armazenamento física:<br>• <strong>G1, G2, G3…</strong> – Galpões do armazenamento<br>• <strong>UN</strong> – Unidade externa, quando não há unidade atribuída</td></tr><tr><td><strong>0000001</strong></td><td>Número sequencial do objeto no projeto.</td></tr><tr><td><strong>SOS</strong></td><td>Identificação da empresa responsável pela gestão do objeto.</td></tr></tbody></table>
 
-#### 📏 Quantidade de caracteres
+##### 📏 Quantidade de caracteres
 
 * Se a unidade de armazenamento for **G1 até G9**, o ID terá **19 caracteres**.
 * Se a unidade for **a partir de G10**, o ID terá **20 caracteres** (devido ao acréscimo de um dígito no galpão).
@@ -67,7 +67,7 @@ A funcionalidade para documentos finalizados foi desenvolvida para garantir maio
 
 Quando configurada no projeto, essa funcionalidade permite controlar quem pode realizar alterações em documentos finalizados e exigir o registro de justificativas para cada correção realizada.
 
-#### Como funciona <a href="#como-funciona" id="como-funciona"></a>
+##### Como funciona <a href="#como-funciona" id="como-funciona"></a>
 
 O comportamento da funcionalidade é definido por parâmetros configurados no projeto.
 
@@ -78,7 +78,7 @@ Dependendo da configuração adotada, o sistema poderá:
 * Registrar automaticamente uma nova versão do documento após cada correção;
 * Preservar o histórico completo das versões anteriores.
 
-#### Alteração somente pelo autor <a href="#alteracao-somente-pelo-autor" id="alteracao-somente-pelo-autor"></a>
+##### Alteração somente pelo autor <a href="#alteracao-somente-pelo-autor" id="alteracao-somente-pelo-autor"></a>
 
 Quando o parâmetro Alteração de Objetos somente pelo Autor estiver habilitado, apenas o usuário responsável pela criação do documento poderá realizar alterações em objetos que estejam em uma etapa documental previamente definida no projeto.
 
@@ -86,7 +86,7 @@ Caso outro usuário tente realizar uma alteração, o sistema bloqueará a opera
 
 "A alteração de Documentos somente é permitida apenas ao autor."
 
-#### Justificativa obrigatória <a href="#justificativa-obrigatoria" id="justificativa-obrigatoria"></a>
+##### Justificativa obrigatória <a href="#justificativa-obrigatoria" id="justificativa-obrigatoria"></a>
 
 Quando o parâmetro Exigir Justificativa ao Alterar um Objeto estiver habilitado, toda alteração realizada em documentos enquadrados na etapa documental configurada exigirá o preenchimento de uma justificativa antes da conclusão da operação.
 
@@ -98,7 +98,7 @@ A justificativa:
 
 Caso a justificativa não seja informada, a alteração não será concluída.
 
-#### Controle de versões <a href="#controle-de-versoes" id="controle-de-versoes"></a>
+##### Controle de versões <a href="#controle-de-versoes" id="controle-de-versoes"></a>
 
 Toda alteração realizada em um documento gera automaticamente uma nova versão do objeto.
 
@@ -106,16 +106,16 @@ A versão anterior permanece preservada no histórico, permitindo a consulta das
 
 Dessa forma, o sistema mantém a rastreabilidade completa das alterações realizadas ao longo do ciclo de vida documental.
 
-#### Configuração do projeto <a href="#configuracao-do-projeto" id="configuracao-do-projeto"></a>
+##### Configuração do projeto <a href="#configuracao-do-projeto" id="configuracao-do-projeto"></a>
 
 Os parâmetros são configurados em: Projetos > Editar Projeto
 
 Parâmetros disponíveis:
 
-| Parâmetro                                             | Finalidade                                                               |
-| ----------------------------------------------------- | ------------------------------------------------------------------------ |
-| <p></p><p>Alteração de Objetos somente pelo Autor</p> | Restringe alterações ao usuário responsável pelo documento.              |
-| Exigir Justificativa ao Alterar um Objeto             | Exige o preenchimento de justificativa antes da gravação das alterações. |
+| Parâmetro                                 | Finalidade                                                               |
+| ----------------------------------------- | ------------------------------------------------------------------------ |
+| Alteração de Objetos somente pelo Autor   | Restringe alterações ao usuário responsável pelo documento.              |
+| Exigir Justificativa ao Alterar um Objeto | Exige o preenchimento de justificativa antes da gravação das alterações. |
 
 Quando habilitado o parâmetro Alteração de Objetos somente pelo Autor, deverá ser informada a etapa documental que será utilizada como referência para aplicação da regra.
 
@@ -123,7 +123,7 @@ Quando habilitado o parâmetro Alteração de Objetos somente pelo Autor, dever�
 
 <details>
 
-<summary><strong>⛔ Inativação de Arquivos</strong> </summary>
+<summary><strong>⛔ Inativação de Arquivos</strong></summary>
 
 A funcionalidade de **Inativação de Arquivos** permite invalidar arquivos já finalizados sem removê-los do sistema, preservando integralmente seu conteúdo, histórico e vínculo com o objeto documental.
 
@@ -162,7 +162,7 @@ Os documentos podem ser compartilhados em três modalidades:
 * Pacote de Preservação (AIP)
 
 {% hint style="info" %}
-#### **Requisitos para Compartilhamento DIP e AIP**
+##### **Requisitos para Compartilhamento DIP e AIP**
 
 Para que as opções de compartilhamento DIP e AIP sejam exibidas ao usuário, é necessário que:
 
@@ -219,7 +219,7 @@ Essa modalidade é indicada para auditorias, processos judiciais, comprovação 
 | Compartilhar Pacotes de Difusão – DIP     | Permite compartilhar documentos preservados utilizando Pacotes DIP. |
 | Compartilhar Pacotes de Preservação – AIP | Permite compartilhar documentos preservados utilizando Pacotes AIP. |
 
-#### **Como realizar o compartilhamento** <a href="#como-realizar-o-compartilhamento" id="como-realizar-o-compartilhamento"></a>
+##### **Como realizar o compartilhamento** <a href="#como-realizar-o-compartilhamento" id="como-realizar-o-compartilhamento"></a>
 
 1. Acesse a tela de **Pesquisa** e localize o documento desejado.
 2. Selecione o documento marcando a caixa de seleção (**checkbox**) na grade de resultados.
@@ -257,7 +257,7 @@ Após a conclusão da operação, o destinatário receberá um e-mail contendo:
 O acesso permanecerá disponível apenas durante o período definido no momento do compartilhamento.
 
 {% hint style="info" %}
-#### **Observações**
+##### **Observações**
 
 * O compartilhamento é registrado pelo sistema para fins de rastreabilidade na trilha de auditoria.
 * Após o vencimento do prazo configurado, o link de acesso será automaticamente invalidado.
@@ -266,6 +266,24 @@ O acesso permanecerá disponível apenas durante o período definido no momento 
 
 </details>
 
+### <mark style="color:red;">Download em lote: organização dos arquivos</mark>
 
+<mark style="color:red;">Ao solicitar o Download em Lote, escolha a estrutura de exportação que atende à sua necessidade:</mark>
+
+* <mark style="color:red;">Exportação Completa: o ZIP contém uma pasta individual para cada documento selecionado, organizando os arquivos conforme o documento de origem.</mark>
+* <mark style="color:red;">Exportação Direta: o ZIP contém os arquivos diretamente, sem pastas individuais. Nesse formato, o Identificador SOS do documento (DC) é acrescentado antes do nome original de cada arquivo, facilitando a identificação e evitando conflitos de nomes entre documentos distintos.</mark>
+
+1. <mark style="color:red;">Localize e selecione os documentos na grade de resultados da Pesquisa.</mark>
+2. <mark style="color:red;">Acione Download em Lote.</mark>
+3. <mark style="color:red;">Escolha Exportação Completa ou Exportação Direta.</mark>
+4. <mark style="color:red;">Confirme a solicitação e obtenha o ZIP pelo fluxo de processamento apresentado pelo sistema.</mark>
+
+<mark style="color:red;">As opções e os arquivos disponíveis respeitam as permissões do usuário.</mark>
+
+### <mark style="color:red;">Pesquisa de documentos excluídos e alterações em documentos finalizados</mark>
+
+<mark style="color:red;">A pesquisa na pasta Documentos deve respeitar o filtro correspondente à visualização de objetos excluídos, de modo que esses objetos não apareçam indevidamente na pesquisa regular.</mark>
+
+<mark style="color:red;">Quando a configuração do projeto exigir justificativa para alteração de documento finalizado, preencha a justificativa solicitada antes de confirmar. A razão da alteração deve ficar registrada e vinculada à versão correspondente, permitindo consultar o histórico.</mark>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

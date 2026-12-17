@@ -7,7 +7,7 @@ icon: file-magnifying-glass
 
 A funcionalidade de **Espelhos Personalizados** permite ao usuário gerar impressões de espelhos de caixas de forma rápida e organizada, incluindo a opção de impressão em lote para até 50 caixas. Essa ferramenta é ideal para otimizar a logística de identificação física dos documentos.
 
-#### Acessando a tela
+##### Acessando a tela
 
 1.  No módulo **Pesquisar**, localize o ícone de **Espelhos Personalizados**. Ele está posicionado acima do bloco que apresenta as pastas do repositório do projeto.<br>
 
@@ -16,7 +16,7 @@ A funcionalidade de **Espelhos Personalizados** permite ao usuário gerar impres
 
 <figure><img src="../../.gitbook/assets/image (83).png" alt=""><figcaption></figcaption></figure>
 
-#### Inserindo os dados das caixas
+##### Inserindo os dados das caixas
 
 Na tela, você encontrará dois campos principais:
 
@@ -28,12 +28,12 @@ Após preencher os campos, clique no botão <img src="../../.gitbook/assets/imag
 > ⚠️ Observação: É possível repetir este processo até **50 caixas**, gerando assim uma lista para impressão em lote.
 
 {% hint style="info" %}
-#### **Dica de agilidade**
+##### **Dica de agilidade**
 
 Se você possui uma planilha com vários **ID SOS**, clique no ícone <img src="../../.gitbook/assets/image (81).png" alt="" data-size="line">. Isso permite importar os dados diretamente da planilha (Excel, Word ou texto), criando automaticamente a lista do lote, sem a necessidade de inserir cada caixa manualmente.
 {% endhint %}
 
-#### Impressão em Lote
+##### Impressão em Lote
 
 Após inserir os dados de todas as caixas desejadas:
 
@@ -48,5 +48,19 @@ Após inserir os dados de todas as caixas desejadas:
 * **Limite de impressão em lote**: O sistema permite incluir até **50 caixas** por operação. Caso tente adicionar mais, uma mensagem de alerta será exibida para orientar o uso adequado da funcionalidade.
 * **Novo layout do espelho**: O layout foi ajustado para garantir que todas as informações da caixa sejam exibidas corretamente em **uma única página**.
 {% endhint %}
+
+### <mark style="color:red;">Configurar individualmente os campos dos espelhos</mark>
+
+<mark style="color:red;">A personalização individual permite ajustar as propriedades de exibição e formatação de cada campo do espelho personalizado, quando o usuário possui a permissão Configurar espelho personalizado.</mark>
+
+1. <mark style="color:red;">Abra a configuração do espelho personalizado correspondente ao projeto e à necessidade de impressão.</mark>
+2. <mark style="color:red;">Localize o campo a ser personalizado e clique no ícone de engrenagem.</mark>
+3. <mark style="color:red;">Ajuste as propriedades de exibição e formatação disponíveis para o campo.</mark>
+4. <mark style="color:red;">Confira a prévia dinâmica do espelho e salve a configuração quando estiver correta.</mark>
+5. <mark style="color:red;">Utilize o espelho configurado no procedimento de impressão.</mark>
+
+<mark style="color:red;">As alterações da configuração são registradas na trilha de auditoria. A impressão em lote continua sujeita aos limites e permissões aplicáveis.</mark>
+
+<mark style="color:red;">\[Revisão editorial: inserir capturas da engrenagem, opções de formatação e prévia após validação dos controles exibidos.]</mark>
 
 <a href="./#acoes-disponiveis-localizadas-acima-da-grade-projeto" class="button secondary" data-icon="circle-left">Voltar</a>

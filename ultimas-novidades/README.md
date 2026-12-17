@@ -34,9 +34,13 @@ Este é o seu espaço para acompanhar tudo o que está mudando e melhorando no s
 
 👀 Fique por dentro. Evoluímos o sistema continuamente para evoluir junto com você. 💡
 
-<kbd>#TimeDocZ</kbd>  <kbd>#OrgulhoDeSerSOSDocs</kbd>  <kbd>#TecnologiaProdutos</kbd> <kbd>#GEDs</kbd>
+<kbd>#TimeDocZ</kbd> <kbd>#OrgulhoDeSerSOSDocs</kbd> <kbd>#TecnologiaProdutos</kbd> <kbd>#GEDs</kbd>
 
+### <mark style="color:red;">Release de 15/12/2026</mark>
 
+{% content-ref url="repositorio-release-notes/novidades-da-versao-publicada-em-15-12-2026.md" %}
+[novidades-da-versao-publicada-em-15-12-2026.md](repositorio-release-notes/novidades-da-versao-publicada-em-15-12-2026.md)
+{% endcontent-ref %}
 
 {% content-ref url="repositorio-release-notes/novidades-da-versao-publicada-em-11-11-2026..md" %}
 [novidades-da-versao-publicada-em-11-11-2026..md](repositorio-release-notes/novidades-da-versao-publicada-em-11-11-2026..md)
@@ -53,7 +57,5 @@ Este é o seu espaço para acompanhar tudo o que está mudando e melhorando no s
 {% content-ref url="resumo-2025.md" %}
 [resumo-2025.md](resumo-2025.md)
 {% endcontent-ref %}
-
-
 
 <a href="../" class="button secondary" data-icon="circle-left">Voltar</a>

@@ -8,7 +8,7 @@ A solução foi desenvolvida para atender requisitos de governança documental e
 
 ![](https://manualsosdocs.gitbook.io/adm-docz/~gitbook/image?url=https%3A%2F%2F2165951091-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FH2zBMzYHjbRsfnTeRGr3%252Fuploads%252F6bcezgFIFPHeJFKZeDGW%252Fimage.png%3Falt%3Dmedia%26token%3D12a00674-ebbb-473e-b126-b54ffbc180f7\&width=768\&dpr=3\&quality=100\&sign=8ec87431\&sv=2)
 
-#### Como Funciona? <a href="#como-funciona" id="como-funciona"></a>
+##### Como Funciona? <a href="#como-funciona" id="como-funciona"></a>
 
 O embarque de metadados é baseado em regras configuradas por projeto.
 
@@ -35,7 +35,7 @@ Sem regra específica
 Aplicar Regra Genérica
 ```
 
-#### Regras de Embarque
+##### Regras de Embarque
 
 Toda configuração é baseada em **Regras de Embarque de Metadados**.
 
@@ -81,7 +81,7 @@ Dessa forma, cada conjunto documental pode possuir seus próprios critérios de 
 
 </details>
 
-#### Configuração das Regras de Embarque
+##### Configuração das Regras de Embarque
 
 <details>
 
@@ -129,7 +129,7 @@ Ao clicar em **Adicionar Metadado**, o sistema permite criar uma nova configura�
 
 ***
 
-#### Exemplo Prático
+##### Exemplo Prático
 
 Suponha um projeto que possua os campos:
 
@@ -164,6 +164,17 @@ JOÃO SILVA - 12345 - RECURSOS HUMANOS
 
 Todo o processo ocorre automaticamente durante a geração do documento, sem necessidade de preenchimento manual pelo usuário.
 
+### <mark style="color:red;">Informações de pastas, pesquisa e ordenação dos campos</mark>
 
+<mark style="color:red;">No Embarque Dinâmico de Metadados, a seção Informações de pastas permite utilizar o nome da pasta do projeto como fonte de informação na composição das regras de embarque. Os campos disponíveis também podem ser localizados por pesquisa e são apresentados em ordem alfabética.</mark>
+
+1. <mark style="color:red;">Acesse Projetos e selecione o projeto autorizado.</mark>
+2. <mark style="color:red;">Abra Embarque de Metadados, escolha a regra desejada e configure o metadado que deverá receber a informação.</mark>
+3. <mark style="color:red;">Na lista de informações disponíveis, localize Informações de pastas e selecione Nome da Pasta quando necessário, conforme a regra.</mark>
+4. <mark style="color:red;">Confira a composição e salve a regra. Valide os metadados em um PDF gerado segundo essa configuração.</mark>
+
+<mark style="color:red;">Exemplo: se a regra precisa incorporar a informação da pasta do projeto em um campo de metadado PDF, inclua Nome da Pasta na composição da regra em vez de inserir manualmente um nome fixo.</mark>
+
+<mark style="color:red;">\[Revisão editorial: conferir a apresentação atual da seção e a pílula Nome da Pasta.]</mark>
 
 <a href="/broken/pages/T2lFblRnmenjnUYBbjyM" class="button secondary" data-icon="circle-left">Voltar</a>

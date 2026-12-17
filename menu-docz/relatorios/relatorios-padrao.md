@@ -18,6 +18,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Relatórios Padrão
@@ -28,11 +30,11 @@ A interface apresenta os seguintes campos de preenchimento para geração de rel
 
 <table><thead><tr><th width="152.181884765625">CAMPO</th><th width="549.4544067382812">DESCRIÇÃO</th></tr></thead><tbody><tr><td>Cliente</td><td>Selecione o cliente desejado.</td></tr><tr><td>Projeto</td><td>Lista de projetos vinculados ao cliente selecionado.</td></tr><tr><td>Tipo</td><td>Escolha o tipo de relatório que deseja gerar.</td></tr><tr><td>Gerar Relatórios sem Objetos Não Implantados</td><td>Marque se quiser incluir dados de objetos ainda não implantados.</td></tr><tr><td>Data Pesquisa</td><td>Selecione o campo de data a ser considerado. (ex: criação, atualização)</td></tr><tr><td>Data Inicial e Data Final</td><td>Defina o intervalo de datas que o relatório deve abranger.</td></tr><tr><td>Botão “<mark style="color:green;">Gerar Relatório</mark>”</td><td>Inicia a criação do relatório com base nos filtros aplicados.</td></tr></tbody></table>
 
-## Passo a passo para gerar um relatório
+### Passo a passo para gerar um relatório
 
 {% stepper %}
 {% step %}
-**Acesse no menu lateral a opção  `Relatórios`  >  `Relatórios Padrão`**
+**Acesse no menu lateral a opção `Relatórios` > `Relatórios Padrão`**
 {% endstep %}
 
 {% step %}
@@ -89,7 +91,7 @@ Clique no botão ![](<../../.gitbook/assets/image (296).png>) no canto inferior 
 {% endstep %}
 
 {% step %}
-Após clicar, o sistema solicitará o formato do arquivo:  **`.xlsx`**  (Excel)  **`.csv`**  (planilha simples). E depois clique em  ![](<../../.gitbook/assets/image (299).png>)
+Após clicar, o sistema solicitará o formato do arquivo: **`.xlsx`** (Excel) **`.csv`** (planilha simples). E depois clique em ![](<../../.gitbook/assets/image (299).png>)
 
 <figure><img src="../../.gitbook/assets/image (300).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
@@ -99,6 +101,10 @@ Após clicar, o sistema solicitará o formato do arquivo:  **`.xlsx`**  (Excel) 
 O sistema gerará automaticamente o relatório e fará o download no formato escolhido direto para seu computador.
 {% endhint %}
 
+### <mark style="color:red;">Identificação das abas do relatório analítico de arquivos</mark>
 
+<mark style="color:red;">No Relatório Analítico de Arquivos, os nomes das pastas passam a identificar as abas do Excel em lugar dos identificadores de pasta. Consulte os resultados na aba correspondente à pasta desejada.</mark>
+
+<mark style="color:red;">Para obter indicadores de ocupação e exportações configuráveis de arquivos, metadados e repositório físico, consulte a funcionalidade Dados do Repositório — Storage.</mark>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

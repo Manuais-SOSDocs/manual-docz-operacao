@@ -36,11 +36,12 @@
     * [Novidades da Versão Publicada em 22/09/2026.](ultimas-novidades/repositorio-release-notes/novidades-da-versao-publicada-em-22-09-2026..md)
     * [Novidades da Versão Publicada em 23/10/2026.](ultimas-novidades/repositorio-release-notes/novidades-da-versao-publicada-em-23-10-2026..md)
     * [Novidades da Versão Publicada em 11/11/2026.](ultimas-novidades/repositorio-release-notes/novidades-da-versao-publicada-em-11-11-2026..md)
+    * [\[novo\] Novidades da Versão Publicada em 15/12/2026.](ultimas-novidades/repositorio-release-notes/novidades-da-versao-publicada-em-15-12-2026.md)
   * [Retrospectiva DocZ - 1º S - 2026](ultimas-novidades/retrospectiva-docz-1o-s-2026.md)
   * [Resumo 2025](ultimas-novidades/resumo-2025.md)
 * [Visão Geral do DocZ](visao-geral-do-docz.md)
 
-## Menu DocZ
+## <i class="fa-align-justify">:align-justify:</i> Menu DocZ
 
 * [PAINEL](menu-docz/painel.md)
 * [SmartDocs](menu-docz/smartdocs.md)
@@ -107,6 +108,8 @@
   * [Tipos de Arquivo Documento](menu-docz/gestao-documental/tipos-de-arquivo-documento.md)
   * [Projeto Etapa Indexação](menu-docz/gestao-documental/projeto-etapa-indexacao.md)
   * [Dashboard Indexação por IA](menu-docz/gestao-documental/dashboard-indexacao-por-ia.md)
+  * [\[novo\] Configurações do Módulo Sentinela](menu-docz/gestao-documental/configuracoes-do-modulo-sentinela.md)
+  * [\[novo\] Dashboard do Sentinela](menu-docz/gestao-documental/dashboard-do-sentinela.md)
 * [TRANSPORTE](menu-docz/transporte/README.md)
   * [Gestão de transporte](menu-docz/transporte/gestao-de-transporte.md)
   * [Gerenciar veículos](menu-docz/transporte/gerenciar-veiculos.md)
@@ -134,13 +137,14 @@
   * [Central de Downloads](menu-docz/relatorios/central-de-downloads.md)
   * [Relatórios Indexação por Etapa](menu-docz/relatorios/relatorios-indexacao-por-etapa.md)
   * [Relatórios Cliente](menu-docz/relatorios/relatorios-cliente.md)
+* [\[novo\] Dados do Repositório — Storage](menu-docz/dados-do-repositorio-storage.md)
 
-## Aplicativos
+## <i class="fa-down-from-bracket">:down-from-bracket:</i> Aplicativos
 
 * [App DocZ](aplicativos/app-docz.md)
 * [EtiqPress](aplicativos/etiqpress.md)
 
-## Base de conhecimento
+## <i class="fa-books">:books:</i> Base de conhecimento
 
 * [DocZ Learning](base-de-conhecimento/docz-learning/README.md)
   * [Missão: Guardiões da informação](base-de-conhecimento/docz-learning/missao-guardioes-da-informacao/README.md)

@@ -7,15 +7,15 @@ description: >-
 
 # Assinatura de documentos
 
-#### ℹ️Diferença entre Chancela e Assinatura com Certificado Digital
+##### ℹ️Diferença entre Chancela e Assinatura com Certificado Digital
 
 {% hint style="info" %}
 Ambos os cenários são indicados para assinaturas de pequenos volumes, ou seja, uma funcionalidade voltada ao uso operacional do dia a dia, e não para grandes volumes, uma vez que dependem de ações manuais do usuário.
 {% endhint %}
 
-<table data-card-size="large" data-view="cards" data-full-width="false"><thead><tr><th></th></tr></thead><tbody><tr><td><p><img src="../../../../../../.gitbook/assets/image (29) (1) (1).png" alt="" data-size="line">  <strong>Aplicar a Chancela:</strong></p><p></p><p>A chancela é a assinatura digital da <strong>SOS Docs</strong>, já embarcada no DocZ. Com as permissões de projeto e usuário ativas, qualquer usuário autorizado pode aplicá-la. A assinatura possui <strong>validade jurídica</strong> e pode ser validada diretamente no ITI: <a href="https://validar.iti.gov.br/">https://validar.iti.gov.br/</a>.<br><br><sub>Além disso, o usuário pode definir nos <strong>parâmetros de projeto</strong> se deve ser aplicada uma <strong>marca d’água</strong> nos arquivos assinados. A marca d’água aparecerá apenas se o parâmetro estiver ativo no projeto.</sub></p></td></tr><tr><td><p><img src="../../../../../../.gitbook/assets/image (30) (1) (1).png" alt="" data-size="line"> <strong>Aplicar Assinatura Digital:</strong></p><p></p><p>A assinatura com certificado digital é pessoal e possui validade legal. O usuário deve fazer o upload de um certificado digital válido em <strong>"</strong><a href="https://manualsosdocs.gitbook.io/docz-operacao/painel#undefined-2"><strong>Minha Conta</strong></a><strong>"</strong>.</p><p>Ao assinar, o sistema utilizará o certificado enviado pelo usuário, seguindo os padrões do mesmo. Antes de concluir a assinatura, o sistema solicitará:</p><p></p><ul><li><strong>Senha do certificado</strong>;</li><li>Se deseja aplicar <strong>marca d’água visível</strong> no arquivo assinado.</li></ul></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards" data-full-width="false"><thead><tr><th></th></tr></thead><tbody><tr><td><p><img src="../../../../../../.gitbook/assets/image (29) (1) (1).png" alt="" data-size="line"> <strong>Aplicar a Chancela:</strong></p><p>A chancela é a assinatura digital da <strong>SOS Docs</strong>, já embarcada no DocZ. Com as permissões de projeto e usuário ativas, qualquer usuário autorizado pode aplicá-la. A assinatura possui <strong>validade jurídica</strong> e pode ser validada diretamente no ITI: <a href="https://validar.iti.gov.br/">https://validar.iti.gov.br/</a>.<br><br><sub>Além disso, o usuário pode definir nos <strong>parâmetros de projeto</strong> se deve ser aplicada uma <strong>marca d’água</strong> nos arquivos assinados. A marca d’água aparecerá apenas se o parâmetro estiver ativo no projeto.</sub></p></td></tr><tr><td><p><img src="../../../../../../.gitbook/assets/image (30) (1) (1).png" alt="" data-size="line"> <strong>Aplicar Assinatura Digital:</strong></p><p>A assinatura com certificado digital é pessoal e possui validade legal. O usuário deve fazer o upload de um certificado digital válido em <strong>"</strong><a href="https://manualsosdocs.gitbook.io/docz-operacao/painel#undefined-2"><strong>Minha Conta</strong></a><strong>"</strong>.</p><p>Ao assinar, o sistema utilizará o certificado enviado pelo usuário, seguindo os padrões do mesmo. Antes de concluir a assinatura, o sistema solicitará:</p><ul><li><strong>Senha do certificado</strong>;</li><li>Se deseja aplicar <strong>marca d’água visível</strong> no arquivo assinado.</li></ul></td></tr></tbody></table>
 
-#### ✍️Como assinar documentos no DocZ
+##### ✍️Como assinar documentos no DocZ
 
 {% stepper %}
 {% step %}
@@ -58,7 +58,7 @@ Após definir os parâmetros, clique em **Assinar**.
 **Assinatura concluída com sucesso!**
 {% endhint %}
 
-### ↘️Operações de Assinatura no Sistema:
+#### ↘️Operações de Assinatura no Sistema:
 
 <details>
 
@@ -131,7 +131,7 @@ Durante o processo de validação, são analisados aspectos como:
 * Cadeia de certificação associada à assinatura;
 * Informações de conformidade da assinatura digital.
 
-#### Passo a passo para validar assinaturas digitais
+##### Passo a passo para validar assinaturas digitais
 
 1. Após selecionar o objeto desejado, clique no ícone **Histórico de Assinaturas**.
 2. O sistema abrirá uma janela pop-up contendo o histórico das assinaturas realizadas no arquivo.
@@ -150,7 +150,7 @@ A utilização da solução da Lacuna Software garante a conformidade do process
 
 <figure><img src="../../../../../../.gitbook/assets/image (523).png" alt=""><figcaption></figcaption></figure>
 
-#### Relatório de Conformidade
+##### Relatório de Conformidade
 
 O botão **Relatório de Conformidade** permite visualizar os detalhes técnicos da validação da assinatura digital do documento.
 
@@ -167,7 +167,7 @@ Ao selecionar essa opção, o sistema exibe informações relacionadas à verifi
 
 Quando o relatório estiver aberto, o botão será alterado para **Ocultar Relatório de Conformidade**, permitindo recolher as informações exibidas na tela.
 
-#### Web PKI
+##### Web PKI
 
 Para a validação e utilização do certificado digital no navegador, é necessário instalar a extensão **Web PKI**.\
 \
@@ -191,7 +191,7 @@ O DocZ permite a configuração do certificado digital para assinatura e aplica�
 
 Nesse modelo, é definido um fluxo operacional no qual, ao atingir uma etapa previamente configurada (por exemplo, “Pronto para Assinatura”), o sistema executa automaticamente a assinatura digital e a aplicação do carimbo de tempo nos arquivos, sem necessidade de intervenção manual do usuário.
 
-<mark style="color:$warning;">⚠️</mark> <mark style="color:$warning;"></mark><mark style="color:$warning;">**Observações importantes para este modelo:**</mark>
+<mark style="color:$warning;">⚠️</mark> <mark style="color:$warning;">**Observações importantes para este modelo:**</mark>
 
 * O certificado digital é embarcado diretamente na aplicação.
 * O certificado não é gerenciado por usuários finais ou administradores funcionais.
@@ -200,6 +200,8 @@ Nesse modelo, é definido um fluxo operacional no qual, ao atingir uma etapa pre
 
 </details>
 
+### <mark style="color:red;">Identificação do certificado na mensagem de confirmação</mark>
 
+<mark style="color:red;">Na confirmação de assinatura com certificado digital, a mensagem apresenta a identificação Certificado do usuário. Confira o certificado utilizado e os dados do documento antes de confirmar a assinatura.</mark>
 
 <a href="../../" class="button secondary" data-icon="circle-left">Voltar</a>

@@ -30,7 +30,7 @@ A visualização desta aba está condicionada à permissão de acesso a arquivos
 
 <figure><img src="https://manualsosdocs.gitbook.io/~gitbook/image?url=https%3A%2F%2F4270511437-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FTOkpktW1KcGIR73wpKDq%252Fuploads%252Fu4i1aTbpYHiCYqtXeNBL%252Fimage.png%3Falt%3Dmedia%26token%3D94f7a07b-97e2-4100-8b53-52c259965a96&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=b908180f&#x26;sv=2" alt=""><figcaption></figcaption></figure>
 
-#### **Ações disponíveis:**
+##### **Ações disponíveis:**
 
 <details>
 
@@ -76,6 +76,15 @@ A exibição desses ícones depende das **permissões definidas para o seu o usu
 
 </details>
 
+### <mark style="color:red;">Exportar metadados dos arquivos para Excel</mark>
 
+<mark style="color:red;">A aba Arquivos disponibiliza a opção Exportar para Excel para gerar uma planilha com os metadados dos arquivos vinculados diretamente ao documento ou à caixa selecionada.</mark>
+
+1. <mark style="color:red;">Na Pesquisa, localize o objeto desejado e abra os seus detalhes (View Object).</mark>
+2. <mark style="color:red;">Acesse a aba Arquivos.</mark>
+3. <mark style="color:red;">Selecione Exportar para Excel e obtenha o arquivo gerado.</mark>
+4. <mark style="color:red;">Confira os metadados dos arquivos vinculados ao objeto na planilha.</mark>
+
+<mark style="color:red;">A exportação corresponde aos metadados dos arquivos e não ao download do conteúdo dos arquivos digitais. As opções exibidas dependem das permissões e da configuração de acesso do usuário.</mark>
 
 <a href="../" class="button secondary" data-icon="circle-left">Voltar</a>

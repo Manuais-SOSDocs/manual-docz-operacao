@@ -18,6 +18,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Todas as Solicitações
@@ -26,15 +28,15 @@ Essa tela permite visualizar, filtrar e acompanhar todas as solicitações regis
 
 <figure><img src="../../.gitbook/assets/image (347).png" alt=""><figcaption></figcaption></figure>
 
-### 🧭 **Filtros de Pesquisa (Parte Superior da Tela)**
+#### 🧭 **Filtros de Pesquisa (Parte Superior da Tela)**
 
 <table><thead><tr><th width="238">Filtro</th><th>Descrição</th></tr></thead><tbody><tr><td><strong>Tipo de Solicitação</strong></td><td>Escolha entre empréstimo, digitalização, movimentação etc.</td></tr><tr><td><strong>Prioridade da Solicitação</strong></td><td>Filtra por normal, urgente, etc.</td></tr><tr><td><strong>Status SLA</strong></td><td>Permite consultar solicitações dentro ou fora do prazo.</td></tr><tr><td><strong>Tipo de Solicitante</strong></td><td>Interno ou cliente.</td></tr><tr><td><strong>Período (Data Inicial / Final)</strong></td><td>Delimite a busca por data de criação.</td></tr><tr><td><strong>Nº da Solicitação</strong></td><td>Busque por um número específico (sem o “0” inicial e o ano).</td></tr><tr><td><strong>Nº da Etiqueta SOS</strong></td><td>Consulte pelo código de identificação do item.</td></tr></tbody></table>
 
 {% hint style="success" %}
-Após preencher os filtros, clique em  ![](<../../.gitbook/assets/image (221).png>).
+Após preencher os filtros, clique em ![](<../../.gitbook/assets/image (221).png>).
 {% endhint %}
 
-### 📊 Mais ações - Relatórios de Soliciatções:
+#### 📊 Mais ações - Relatórios de Soliciatções:
 
 <details>
 
@@ -75,13 +77,13 @@ Permite gerar o relatório das solicitações em formato PDF.
 
 ***
 
-### 📥 **Resultados da Pesquisa (Parte Inferior da Tela)**
+#### 📥 **Resultados da Pesquisa (Parte Inferior da Tela)**
 
 A grid exibe as solicitações conforme os critérios definidos, com colunas para:
 
 <figure><img src="../../.gitbook/assets/image (641).png" alt=""><figcaption></figcaption></figure>
 
-#### **Ações Disponíveis por Solicitação (Última Coluna da Tabela)**
+##### **Ações Disponíveis por Solicitação (Última Coluna da Tabela)**
 
 <details>
 
@@ -91,7 +93,7 @@ Permitir o gerenciamento individual dos itens de uma O.S., com ações de atribu
 
 <figure><img src="../../.gitbook/assets/image (648).png" alt=""><figcaption></figcaption></figure>
 
-#### Entenda o que significa cada campo:
+##### Entenda o que significa cada campo:
 
 * **Item:** apresenta o identificador SOS do objeto solicitado.
 * **Descrição:** exibe as informações do metadado indexado.
@@ -106,9 +108,9 @@ Permitir o gerenciamento individual dos itens de uma O.S., com ações de atribu
 
 ***
 
-#### 🟦 **Ações Disponíveis**
+##### 🟦 **Ações Disponíveis**
 
-<table><thead><tr><th width="221">Botão</th><th>Função</th></tr></thead><tbody><tr><td><div><figure><img src="../../.gitbook/assets/image (13) (1) (1) (1).png" alt=""><figcaption></figcaption></figure></div></td><td>Cancelar o objeto da O.S.</td></tr><tr><td><div><figure><img src="../../.gitbook/assets/image (14) (1) (1) (1).png" alt=""><figcaption></figcaption></figure></div></td><td>Para visualizar o objeto da O.S.</td></tr><tr><td><strong>IMPRIMIR LOCALIZAÇÃO GRID</strong></td><td>Gera O.S. digital com a localização do item.</td></tr><tr><td><strong>IMPRIMIR LOCALIZAÇÃO</strong></td><td>Gera O.S. digital com a localização do item.</td></tr><tr><td><strong>ALTERAR ATRIBUIÇÃO DA O.S.</strong></td><td>Permite designar ou redirecionar a O.S. para um usuário interno responsável pelo atendimento.</td></tr><tr><td><strong>IMPRIMIR O.S.</strong></td><td>Faz o download automático da versão digital da O.S.</td></tr><tr><td><strong>DESTINATÁRIOS O.S.</strong></td><td>Adiciona ou consulta os destinatários da O.S. — pessoas que receberão o token e podem acompanhar o andamento da solicitação.</td></tr><tr><td><strong>ACOMPANHAR TRANSPORTE</strong></td><td>Redireciona para a aba de transporte, onde é possível acompanhar a movimentação dos itens.</td></tr><tr><td><strong>EXPORTAR ARQUIVOS DE DESTINAÇÃO</strong></td><td><p>A funcionalidade permite gerar um pacote contendo os arquivos vinculados às Ordens de Serviço de <strong>Expurgo</strong>, <strong>Recolhimento</strong> e <strong>Saída Definitiva</strong>.</p><ul><li><em>O sistema encaminhará a solicitação para processamento na <strong>Central de Downloads</strong>.</em></li></ul></td></tr><tr><td><strong>VOLTAR</strong></td><td>Fecha a janela pop-up e retorna à tela anterior.</td></tr></tbody></table>
+<table><thead><tr><th width="221">Botão</th><th>Função</th></tr></thead><tbody><tr><td><img src="../../.gitbook/assets/image (13) (1) (1) (1).png" alt="" data-size="original"></td><td>Cancelar o objeto da O.S.</td></tr><tr><td><img src="../../.gitbook/assets/image (14) (1) (1) (1).png" alt="" data-size="original"></td><td>Para visualizar o objeto da O.S.</td></tr><tr><td><strong>IMPRIMIR LOCALIZAÇÃO GRID</strong></td><td>Gera O.S. digital com a localização do item.</td></tr><tr><td><strong>IMPRIMIR LOCALIZAÇÃO</strong></td><td>Gera O.S. digital com a localização do item.</td></tr><tr><td><strong>ALTERAR ATRIBUIÇÃO DA O.S.</strong></td><td>Permite designar ou redirecionar a O.S. para um usuário interno responsável pelo atendimento.</td></tr><tr><td><strong>IMPRIMIR O.S.</strong></td><td>Faz o download automático da versão digital da O.S.</td></tr><tr><td><strong>DESTINATÁRIOS O.S.</strong></td><td>Adiciona ou consulta os destinatários da O.S. — pessoas que receberão o token e podem acompanhar o andamento da solicitação.</td></tr><tr><td><strong>ACOMPANHAR TRANSPORTE</strong></td><td>Redireciona para a aba de transporte, onde é possível acompanhar a movimentação dos itens.</td></tr><tr><td><strong>EXPORTAR ARQUIVOS DE DESTINAÇÃO</strong></td><td><p>A funcionalidade permite gerar um pacote contendo os arquivos vinculados às Ordens de Serviço de <strong>Expurgo</strong>, <strong>Recolhimento</strong> e <strong>Saída Definitiva</strong>.</p><ul><li><em>O sistema encaminhará a solicitação para processamento na <strong>Central de Downloads</strong>.</em></li></ul></td></tr><tr><td><strong>VOLTAR</strong></td><td>Fecha a janela pop-up e retorna à tela anterior.</td></tr></tbody></table>
 
 </details>
 
@@ -120,7 +122,7 @@ Exibir o **histórico completo de eventos** relacionados à Ordem de Serviço (O
 
 <figure><img src="../../.gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
 
-#### 🟦 **Ações Disponíveis**
+##### 🟦 **Ações Disponíveis**
 
 <table><thead><tr><th width="190">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>NOVA OCORRÊNCIA</strong></td><td>Adiciona um novo registro sobre acontecimentos durante o atendimento.</td></tr><tr><td><strong>VOLTAR</strong></td><td>Fecha a janela pop-up e retorna à tela anterior.</td></tr></tbody></table>
 
@@ -146,7 +148,7 @@ Permitir que o usuário **registre a finalização da O.S.** após a conclusão 
 
 <figure><img src="../../.gitbook/assets/image (227).png" alt=""><figcaption></figcaption></figure>
 
-#### 🟦 **Ações Disponíveis**
+##### 🟦 **Ações Disponíveis**
 
 <table><thead><tr><th width="190">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>OBSERVAÇÕES</strong></td><td><p>Espaço destinado a registrar informações adicionais relevantes sobre a finalização da solicitação. Pode ser utilizado para indicar:</p><ul><li>Detalhes sobre a entrega;</li><li>Pendências resolvidas;</li><li>Confirmações de recebimento;</li><li>Justificativas de atrasos, entre outros.</li></ul></td></tr><tr><td><strong>CONFIRMAR</strong></td><td>Clique em <strong>Confirmar</strong> para concluir oficialmente a solicitação no sistema.<br><sup><sub>Essa ação atualiza o status da O.S. para</sub><sub> </sub><sub><strong>“Finalizada”</strong></sub><sub>, encerrando o fluxo de atendimento.</sub></sup></td></tr></tbody></table>
 
@@ -160,9 +162,9 @@ Permitir que o usuário **cancele uma O.S. que não será mais executada.**
 
 <figure><img src="../../.gitbook/assets/image (218).png" alt=""><figcaption></figcaption></figure>
 
-#### 🟦 **Ações Disponíveis**
+##### 🟦 **Ações Disponíveis**
 
-<table><thead><tr><th width="190">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>OBSERVAÇÕES</strong></td><td>Espaço destinado a registrar informações relevantes sobre o cancelamento da solicitação. </td></tr><tr><td><strong>CONFIRMAR</strong></td><td>Clique em <strong>Confirmar</strong> para cancelar oficialmente a solicitação no sistema.</td></tr></tbody></table>
+<table><thead><tr><th width="190">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>OBSERVAÇÕES</strong></td><td>Espaço destinado a registrar informações relevantes sobre o cancelamento da solicitação.</td></tr><tr><td><strong>CONFIRMAR</strong></td><td>Clique em <strong>Confirmar</strong> para cancelar oficialmente a solicitação no sistema.</td></tr></tbody></table>
 
 {% hint style="info" %}
 [Acesse aqui a gestão de O.S. canceladas](solicitacoes-canceladas.md)
@@ -184,7 +186,7 @@ O recurso está disponível nas telas:
 
 > **Dica:** ao acessar **Todas as Solicitações**, recomenda-se utilizar os filtros disponíveis para localizar as O.S. de acordo com o status ou outras informações desejadas antes de iniciar a impressão em lote.
 
-#### Como realizar a impressão em lote
+##### Como realizar a impressão em lote
 
 1. Acesse uma das telas de solicitações disponíveis;
 2. Localize as Ordens de Serviço que deseja incluir na impressão;
@@ -335,6 +337,8 @@ O identificador do transporte é exibido como um link clicável, permitindo aces
 
 </details>
 
+### <mark style="color:red;">Inclusão de objetos em uma O.S. existente</mark>
 
+<mark style="color:red;">Para ordens de serviço de empréstimo abertas ou em atendimento, a relação de objetos pode ser ampliada quando a funcionalidade estiver autorizada para o cliente e para o usuário. A inclusão depende da situação do objeto, não permite duplicidade e é registrada no histórico da ordem de serviço. Consulte os procedimentos em Solicitações Abertas e Solicitações em Andamento.</mark>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

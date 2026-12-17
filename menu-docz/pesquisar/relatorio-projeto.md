@@ -17,4 +17,10 @@ Na tela **Relatório de Projeto**, o usuário pode gerar relatórios a partir da
 
 <figure><img src="../../.gitbook/assets/image (429).png" alt=""><figcaption></figcaption></figure>
 
+### <mark style="color:red;">Relatório analítico de arquivos — abas do Excel</mark>
+
+<mark style="color:red;">Ao gerar o Relatório Analítico de Arquivos, a identificação das abas do Excel utiliza o nome de cada pasta do repositório em vez de seu identificador. Essa mudança facilita a identificação das pastas representadas nas planilhas.</mark>
+
+<mark style="color:red;">O conteúdo permanece associado à pasta correspondente. Confira as abas do arquivo gerado ao analisar os resultados.</mark>
+
 <a href="./#acoes-disponiveis-localizadas-acima-da-grade-projeto" class="button secondary" data-icon="circle-left">Voltar</a>

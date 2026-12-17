@@ -38,7 +38,7 @@ Já ao **substituir**, apenas o arquivo mais recente permanece disponível na in
 
 ***
 
-#### **Comparação entre versões**
+##### **Comparação entre versões**
 
 Ao clicar no ícone de **lupa**, o sistema exibe um comparativo detalhado entre a versão selecionada e a versão atual do objeto.
 
@@ -56,6 +56,10 @@ O histórico de versões é utilizado para registrar alterações realizadas man
 
 > Importante: o versionamento preserva o histórico das informações do objeto, permitindo consultar alterações realizadas ao longo do tempo e garantindo conformidade com requisitos de auditoria e rastreabilidade documental.
 
+### <mark style="color:red;">Histórico de mudanças da Etapa Documental</mark>
 
+<mark style="color:red;">O metadado Etapa Documental é apresentado no histórico da aba Versões, junto aos demais campos alterados. Ao consultar ou comparar versões de um objeto, verifique a alteração da etapa e as demais informações registradas na versão correspondente, como data e usuário, quando disponíveis.</mark>
+
+<mark style="color:red;">A aba Versões permite rastrear alterações de metadados do objeto; o Dashboard do Sentinela oferece uma visão complementar das movimentações operacionais das esteiras monitoradas.</mark>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

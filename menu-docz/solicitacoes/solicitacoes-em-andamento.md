@@ -18,6 +18,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Solicitações em Andamento
@@ -26,21 +28,21 @@ Essa tela permite visualizar, filtrar e acompanhar as solicitações em andament
 
 <figure><img src="../../.gitbook/assets/image (350).png" alt=""><figcaption></figcaption></figure>
 
-### 🧭 **Filtros de Pesquisa (Parte Superior da Tela)**
+#### 🧭 **Filtros de Pesquisa (Parte Superior da Tela)**
 
 <table><thead><tr><th width="238">Filtro</th><th>Descrição</th></tr></thead><tbody><tr><td><strong>Tipo de Solicitação</strong></td><td>Escolha entre empréstimo, digitalização, movimentação etc.</td></tr><tr><td><strong>Prioridade da Solicitação</strong></td><td>Filtra por normal, urgente, etc.</td></tr><tr><td><strong>Status SLA</strong></td><td>Permite consultar solicitações dentro ou fora do prazo.</td></tr><tr><td><strong>Tipo de Solicitante</strong></td><td>Interno ou cliente.</td></tr><tr><td><strong>Período (Data Inicial / Final)</strong></td><td>Delimite a busca por data de criação.</td></tr><tr><td><strong>Nº da Solicitação</strong></td><td>Busque por um número específico (sem o “0” inicial e o ano).</td></tr><tr><td><strong>Nº da Etiqueta SOS</strong></td><td>Consulte pelo código de identificação do item.</td></tr></tbody></table>
 
 {% hint style="success" %}
-Após preencher os filtros, clique em  ![](<../../.gitbook/assets/image (221).png>).
+Após preencher os filtros, clique em ![](<../../.gitbook/assets/image (221).png>).
 {% endhint %}
 
-### 📥 **Resultados da Pesquisa (Parte Inferior da Tela)**
+#### 📥 **Resultados da Pesquisa (Parte Inferior da Tela)**
 
 A grid exibe as solicitações conforme os critérios definidos, com colunas para:
 
 <figure><img src="../../.gitbook/assets/image (222).png" alt=""><figcaption></figcaption></figure>
 
-#### **Ações Disponíveis por Solicitação (Última Coluna da Tabela)**
+##### **Ações Disponíveis por Solicitação (Última Coluna da Tabela)**
 
 <details>
 
@@ -50,7 +52,7 @@ Permitir o gerenciamento individual dos itens de uma O.S., com ações de atribu
 
 <figure><img src="../../.gitbook/assets/image (224).png" alt=""><figcaption></figcaption></figure>
 
-#### 🟦 **Ações Disponíveis**
+##### 🟦 **Ações Disponíveis**
 
 <table><thead><tr><th width="221">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>DESTINATÁRIOS O.S.</strong></td><td>Adiciona ou consulta os destinatários da O.S. — pessoas que receberão o token e podem acompanhar o andamento da solicitação.</td></tr><tr><td><strong>IMPRIMIR LOCALIZAÇÃO GRID</strong></td><td>Gera O.S. digital com a localização do item.</td></tr><tr><td><strong>IMPRIMIR LOCALIZAÇÃO</strong></td><td>Gera O.S. digital com a localização do item.</td></tr><tr><td><strong>ALTERAR ATRIBUIÇÃO DA O.S.</strong></td><td>Permite designar ou redirecionar a O.S. para um usuário interno responsável pelo atendimento.</td></tr><tr><td><strong>IMPRIMIR O.S.</strong></td><td>Faz o download automático da versão digital da O.S.</td></tr><tr><td><strong>ACOMPANHAR TRANSPORTE</strong></td><td>Redireciona para a aba de transporte, onde é possível acompanhar a movimentação dos itens.</td></tr><tr><td><strong>VOLTAR</strong></td><td>Fecha a janela pop-up e retorna à tela anterior.</td></tr></tbody></table>
 
@@ -64,7 +66,7 @@ Exibir o **histórico completo de eventos** relacionados à Ordem de Serviço (O
 
 <figure><img src="../../.gitbook/assets/image (226).png" alt=""><figcaption></figcaption></figure>
 
-#### 🟦 **Ações Disponíveis**
+##### 🟦 **Ações Disponíveis**
 
 <table><thead><tr><th width="190">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>NOVA OCORRÊNCIA</strong></td><td>Adiciona um novo registro sobre acontecimentos durante o atendimento.</td></tr><tr><td><strong>VOLTAR</strong></td><td>Fecha a janela pop-up e retorna à tela anterior.</td></tr></tbody></table>
 
@@ -78,7 +80,7 @@ Permitir que o usuário **registre a finalização da O.S.** após a conclusão 
 
 <figure><img src="../../.gitbook/assets/image (227).png" alt=""><figcaption></figcaption></figure>
 
-#### 🟦 **Ações Disponíveis**
+##### 🟦 **Ações Disponíveis**
 
 <table><thead><tr><th width="190">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>OBSERVAÇÕES</strong></td><td><p>Espaço destinado a registrar informações adicionais relevantes sobre a finalização da solicitação. Pode ser utilizado para indicar:</p><ul><li>Detalhes sobre a entrega;</li><li>Pendências resolvidas;</li><li>Confirmações de recebimento;</li><li>Justificativas de atrasos, entre outros.</li></ul></td></tr><tr><td><strong>CONFIRMAR</strong></td><td>Clique em <strong>Confirmar</strong> para concluir oficialmente a solicitação no sistema.<br><sup><sub>Essa ação atualiza o status da O.S. para</sub><sub> </sub><sub><strong>“Finalizada”</strong></sub><sub>, encerrando o fluxo de atendimento.</sub></sup></td></tr></tbody></table>
 
@@ -92,9 +94,9 @@ Permitir que o usuário **cancele uma O.S. que não será mais executada.**
 
 <figure><img src="../../.gitbook/assets/image (218).png" alt=""><figcaption></figcaption></figure>
 
-#### 🟦 **Ações Disponíveis**
+##### 🟦 **Ações Disponíveis**
 
-<table><thead><tr><th width="190">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>OBSERVAÇÕES</strong></td><td>Espaço destinado a registrar informações relevantes sobre o cancelamento da solicitação. </td></tr><tr><td><strong>CONFIRMAR</strong></td><td>Clique em <strong>Confirmar</strong> para cancelar oficialmente a solicitação no sistema.</td></tr></tbody></table>
+<table><thead><tr><th width="190">Botão</th><th>Função</th></tr></thead><tbody><tr><td><strong>OBSERVAÇÕES</strong></td><td>Espaço destinado a registrar informações relevantes sobre o cancelamento da solicitação.</td></tr><tr><td><strong>CONFIRMAR</strong></td><td>Clique em <strong>Confirmar</strong> para cancelar oficialmente a solicitação no sistema.</td></tr></tbody></table>
 
 </details>
 
@@ -132,7 +134,7 @@ Toda vinculação realizada é registrada automaticamente no **Histórico da O.S
 **Caminho no sistema:**\
 **Solicitações → Todas as Solicitações →** <img src="../../.gitbook/assets/image (225).png" alt="" data-size="original"> **Andamento O.S. → Nova Ocorrência**
 
-### 📝 Como vincular um lote de avaliação à O.S.
+#### 📝 Como vincular um lote de avaliação à O.S.
 
 1.  Acesse a **Ordem de Serviço** que esteja em andamento.<br>
 
@@ -155,7 +157,7 @@ Toda vinculação realizada é registrada automaticamente no **Histórico da O.S
     <div align="left"><figure><img src="../../.gitbook/assets/image (490).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
 {% hint style="info" %}
-#### O que o usuário precisa saber sobre a vinculação de lotes
+##### O que o usuário precisa saber sobre a vinculação de lotes
 
 * Cada vínculo gera uma nova ocorrência na O.S.
 * Cada ocorrência permite vincular apenas **um lote**.
@@ -191,7 +193,7 @@ Toda vinculação realizada é registrada automaticamente no **Histórico da O.S
     <div align="left"><figure><img src="../../.gitbook/assets/image (490).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
 {% hint style="info" %}
-#### O que o usuário precisa saber sobre a vinculação de lotes
+##### O que o usuário precisa saber sobre a vinculação de lotes
 
 * Cada vínculo gera uma nova ocorrência na O.S.
 * Cada ocorrência permite vincular apenas **um lote**.
@@ -202,6 +204,19 @@ Toda vinculação realizada é registrada automaticamente no **Histórico da O.S
 
 </details>
 
+### <mark style="color:red;">Incluir objetos em O.S. de empréstimo</mark>
 
+<mark style="color:red;">É possível adicionar um novo objeto a uma ordem de serviço de empréstimo já existente, desde que a solicitação esteja aberta ou em atendimento e a funcionalidade tenha sido habilitada para o cliente e para o perfil autorizado.</mark>
+
+1. <mark style="color:red;">Localize a O.S. de empréstimo e abra a sua visualização.</mark>
+2. <mark style="color:red;">Quando disponível, selecione a ação para adicionar objeto.</mark>
+3. <mark style="color:red;">Localize e selecione o objeto arquivado que deseja incluir na solicitação.</mark>
+4. <mark style="color:red;">Confirme a inclusão e confira a lista de objetos da O.S.</mark>
+
+<mark style="color:red;">O objeto precisa estar no status ARQUIVADO e não pode já estar vinculado à mesma ordem de serviço. O sistema não permite confirmar sem selecionar um objeto elegível. A inclusão é registrada no histórico da solicitação.</mark>
+
+<mark style="color:red;">Se a ação não estiver disponível, verifique o tipo e a situação da O.S., o parâmetro do cliente e a permissão atribuída ao usuário. Solicitações finalizadas ou canceladas não são elegíveis para esse procedimento.</mark>
+
+<mark style="color:red;">\[Revisão editorial: confirmar o nome exato da ação e inserir captura atualizada, sem executar uma inclusão em produção.]</mark>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

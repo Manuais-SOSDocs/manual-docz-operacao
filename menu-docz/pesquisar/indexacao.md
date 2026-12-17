@@ -32,7 +32,7 @@ A funcionalidade de Indexação é utilizada para associar informações (metada
 * Os **campos do formulário** a serem preenchidos podem variar de acordo com as **configurações definidas em cada projeto**.
 {% endhint %}
 
-### 🤖 Indexação por IA (Docfy + DocZ)
+#### 🤖 Indexação por IA (Docfy + DocZ)
 
 A funcionalidade de **Indexação por Inteligência Artificial (IA)** permite automatizar o preenchimento de metadados dos documentos por meio da integração entre o DocZ e o DocFy.
 
@@ -42,7 +42,7 @@ Em seguida, um usuário com permissão de **Indexador** acessa a tela de indexa�
 
 Essa abordagem combina automação e validação humana, reduzindo o esforço operacional e aumentando a produtividade sem comprometer a qualidade dos dados indexados.
 
-#### Como Funciona para o Usuário <a href="#como-funciona-para-o-usuario" id="como-funciona-para-o-usuario"></a>
+##### Como Funciona para o Usuário <a href="#como-funciona-para-o-usuario" id="como-funciona-para-o-usuario"></a>
 
 Após a configuração da funcionalidade no projeto, os usuários com permissão de **Indexador/Validador** passam a visualizar a opção:
 
@@ -60,8 +60,22 @@ Durante a validação, o usuário poderá:
 
 Após selecionar **Validar Indexação**, o sistema salva as informações e disponibiliza automaticamente um novo documento para validação, quando houver itens pendentes.
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><h4><strong>Distribuição Automática dos Documentos</strong></h4><p>A validação da extração por IA não utiliza filas visíveis ao usuário.</p><p>Os documentos são disponibilizados automaticamente pelo sistema conforme a configuração do formulário, utilizando o mecanismo de <strong>Distribuição Aleatória</strong>. A cada validação concluída, o DocZ busca um novo documento elegível para conferência.</p><p>Para garantir a integridade do processo, um mesmo documento não pode ser disponibilizado simultaneamente para mais de um usuário. Enquanto estiver em validação, o documento permanece reservado ao usuário responsável pela atividade.</p></td></tr><tr><td><h4><strong>Histórico de Validações</strong></h4><p>Os documentos já validados são exibidos na grade inferior da tela, permitindo consultas e revisões posteriores.</p><p>Quando necessário, o usuário poderá utilizar a ação <strong>Editar</strong> para reabrir um documento validado e realizar ajustes nos metadados, mantendo a flexibilidade operacional do processo.</p></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><h5><strong>Distribuição Automática dos Documentos</strong></h5><p>A validação da extração por IA não utiliza filas visíveis ao usuário.</p><p>Os documentos são disponibilizados automaticamente pelo sistema conforme a configuração do formulário, utilizando o mecanismo de <strong>Distribuição Aleatória</strong>. A cada validação concluída, o DocZ busca um novo documento elegível para conferência.</p><p>Para garantir a integridade do processo, um mesmo documento não pode ser disponibilizado simultaneamente para mais de um usuário. Enquanto estiver em validação, o documento permanece reservado ao usuário responsável pela atividade.</p></td></tr><tr><td><h5><strong>Histórico de Validações</strong></h5><p>Os documentos já validados são exibidos na grade inferior da tela, permitindo consultas e revisões posteriores.</p><p>Quando necessário, o usuário poderá utilizar a ação <strong>Editar</strong> para reabrir um documento validado e realizar ajustes nos metadados, mantendo a flexibilidade operacional do processo.</p></td></tr></tbody></table>
 
+### <mark style="color:red;">Preenchimento automático da origem do documento</mark>
 
+<mark style="color:red;">O campo Origem do documento pode ser preenchido automaticamente com a origem cadastrada na caixa durante a indexação.</mark>
+
+<mark style="color:red;">Para utilizar o recurso, o campo Origem precisa estar habilitado e a opção Preencher origem do documento com a origem da caixa deve estar ativa nas configurações do projeto.</mark>
+
+1. <mark style="color:red;">Inicie a indexação do documento.</mark>
+2. <mark style="color:red;">Faça a bipagem do código da caixa no fluxo de indexação.</mark>
+3. <mark style="color:red;">Confira a informação de origem recuperada da caixa e exibida no campo do documento antes de finalizar.</mark>
+
+<mark style="color:red;">Quando a configuração não estiver habilitada, siga o procedimento de preenchimento previsto pelo projeto.</mark>
+
+<mark style="color:red;">A interface de indexação também recebeu melhorias na tradução dos controles de pesquisa e paginação, na apresentação das imagens e no avanço automático para o próximo documento pendente da caixa. Confira o objeto apresentado antes de prosseguir com a próxima indexação.</mark>
+
+<mark style="color:red;">\[Revisão editorial: atualizar capturas do formulário e controles de navegação, validando o comportamento de avanço automático no projeto.]</mark>
 
 <a href="./#acoes-disponiveis-localizadas-acima-da-grade-projeto" class="button secondary" data-icon="circle-left">Voltar</a>

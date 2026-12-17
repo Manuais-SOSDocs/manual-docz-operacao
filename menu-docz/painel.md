@@ -5,7 +5,7 @@ icon: house
 
 # PAINEL
 
-## <img src="../.gitbook/assets/barra superior.png" alt="" data-size="line"> Barra superior
+### <img src="../.gitbook/assets/barra superior.png" alt="" data-size="line"> Barra superior
 
 Antes de explorarmos o painel principal, observe a barra superior — ela está sempre visível no topo da tela.\
 Nela, você confere o nome do projeto ativo, acessa o menu de usuário, notificações e opções adicionais.
@@ -87,7 +87,7 @@ A Central de Notificações do DocZ permite que os usuários acompanhem avisos, 
 
 A funcionalidade disponibiliza um ícone de notificações na barra superior do sistema, indicando a existência de novos eventos ou notificações pendentes de visualização.
 
-#### Recursos disponíveis
+##### Recursos disponíveis
 
 * Ícone de notificações com indicação visual de novos avisos;
 * Centralização de comunicados e eventos importantes do sistema, conforme as permissões do usuário autenticado;
@@ -111,7 +111,7 @@ Os links abaixo permitem baixar os aplicativos utilizados pelo Grupo SOSDocs:
 
 </details>
 
-### <img src="../.gitbook/assets/Notificação.png" alt="" data-size="line"> Notificações ao acessar
+#### <img src="../.gitbook/assets/Notificação.png" alt="" data-size="line"> Notificações ao acessar
 
 <details>
 
@@ -144,7 +144,7 @@ A notificação é exibida automaticamente e oferece um **atalho direto** para a
 
 </details>
 
-### <img src="../.gitbook/assets/filtros.png" alt="" data-size="line"> **Área de Filtros (topo da tela)**
+#### <img src="../.gitbook/assets/filtros.png" alt="" data-size="line"> **Área de Filtros (topo da tela)**
 
 <figure><img src="https://manualsosdocs.gitbook.io/~gitbook/image?url=https%3A%2F%2F4270511437-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FTOkpktW1KcGIR73wpKDq%252Fuploads%252FuipGl8Lm4pbbn2OjpgWD%252Fimage.png%3Falt%3Dmedia%26token%3De38a0ef5-f5ca-48c2-a209-ac874cc02c8d&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=d6b69d87&#x26;sv=2" alt=""><figcaption></figcaption></figure>
 
@@ -158,14 +158,14 @@ Utilize os filtros para visualizar estatísticas de solicitações com base em:
 **Importante**: Os filtros de data afetam apenas as estatísticas de solicitações, como indicado na tela.
 {% endhint %}
 
-## <img src="../.gitbook/assets/Gráficos.png" alt="" data-size="line"> Gráficos do Painel Inicial
+### <img src="../.gitbook/assets/Gráficos.png" alt="" data-size="line"> Gráficos do Painel Inicial
 
 Assim que você acessa o sistema, é direcionado ao Painel Inicial do DocZ.\
 Ele apresenta um **resumo visual** das atividades, permitindo acompanhar o desempenho do contrato de forma simples e intuitiva.
 
 <figure><img src="https://manualsosdocs.gitbook.io/~gitbook/image?url=https%3A%2F%2F4270511437-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FTOkpktW1KcGIR73wpKDq%252Fuploads%252FVrtCB9xVfgvfO5UhcQJW%252Fimage.png%3Falt%3Dmedia%26token%3D8cf54fcd-3d67-4d0b-a808-251c7eb47d8f&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=cde23df2&#x26;sv=2" alt=""><figcaption></figcaption></figure>
 
-### Tipos de Gráficos Disponíveis
+#### Tipos de Gráficos Disponíveis
 
 Os dados são exibidos em dois formatos principais de visualização:
 
@@ -207,7 +207,7 @@ Exibe o andamento das solicitações — _Em andamento_, _Em atendimento_, _Fina
 <summary>🚦<strong>Prioridade da Solicitação</strong></summary>
 
 Apresenta a quantidade de solicitações de acordo com o nível de prioridade — Normal ou Urgente.\
-&#x20;<sub>_<mark style="color:blue;">Use essa informação para acompanhar o volume e a criticidade das demandas.</mark>_</sub>
+<sub>_<mark style="color:blue;">Use essa informação para acompanhar o volume e a criticidade das demandas.</mark>_</sub>
 
 <figure><img src="https://manualsosdocs.gitbook.io/~gitbook/image?url=https%3A%2F%2F4270511437-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FTOkpktW1KcGIR73wpKDq%252Fuploads%252FG37KFU8Md9RIIpTHTW8J%252Fimage.png%3Falt%3Dmedia%26token%3D927c50a0-54d1-41e2-906c-fa0d94e8d06e&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=22df8922&#x26;sv=2" alt=""><figcaption></figcaption></figure>
 
@@ -273,75 +273,27 @@ _Os gráficos são atualizados conforme os dados inseridos e os filtros aplicado
 
 </details>
 
-## <img src="../.gitbook/assets/Menu lateral.png" alt="" data-size="line"> Menu lateral esquerdo <a href="#menu-lateral-esquerdo" id="menu-lateral-esquerdo"></a>
+### <img src="../.gitbook/assets/Menu lateral.png" alt="" data-size="line"> Menu lateral esquerdo <a href="#menu-lateral-esquerdo" id="menu-lateral-esquerdo"></a>
 
 O menu lateral é o ponto de partida para acessar as principais funcionalidades do DocZ. Cada item leva você a uma área específica do sistema, como Painel, Projetos, Pesquisar, Solicitações e muito mais.
 
-<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><p><img src="../.gitbook/assets/image (175).png" alt=""><br></p><p>Permite localizar caixas ou documentos pelos metadados.</p><p><sub><mark style="color:$warning;">🛈 Os campos buscáveis podem ser configurados, adaptando a busca às necessidades do cliente.</mark></sub></p></td><td></td></tr><tr><td><p><img src="../.gitbook/assets/image (160).png" alt=""><br></p><p>Fornece visão geral do sistema, incluindo indicadores, gráficos e atalhos para atividades frequentes.<br></p></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (161).png" alt=""><br><br>Redireciona o usuário logado diretamente para o ambiente SmartDocs sem novo login.<br><sub><mark style="color:$warning;">🛈 Requer permissão específica e acesso aos dois sistemas.</mark></sub> </td><td></td></tr><tr><td><img src="../.gitbook/assets/image (162).png" alt=""><br><br>Exibe os projetos do cliente, permitindo selecionar, criar, editar, definir parâmetros de acesso, SLA e outras configurações.<br><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (163).png" alt=""><br><br>Pesquisa objetos, gerencia filtros e metadados, formulários de busca, relatórios e o banco de dados.<br><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (165).png" alt=""><br><br>Controle do espaço ocupado por cliente e projeto. Permite emissão de relatórios detalhados de governança.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (164).png" alt=""><br><br>Gerencia e controla as ordens de serviço (O.S.), permitindo visualizar e atender solicitações.<br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (166).png" alt=""><br><br>Área administrativa para ajustes e personalizações do sistema.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (167).png" alt=""><br><br>Permite importar metadados em massa sobre os objetos do projeto.<br><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (168).png" alt=""><br><br>Criação, edição e gerenciamento de usuários e grupos do sistema.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (169).png" alt=""><br><br>Cadastro e gerenciamento de clientes e contratos.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (170).png" alt=""><br><br>Permite gerenciar o tratamento documental, distribuir atividades, cadastrar instrumentos arquivísticos e gerenciar digitalizações.</td><td></td></tr><tr><td><img src="../.gitbook/assets/image (171).png" alt=""><br><br>Gerencia informações de transporte, incluindo cadastro e acompanhamento de veículos e serviços.</td><td></td></tr><tr><td><img src="../.gitbook/assets/image (174).png" alt=""><br><br>Gerencia armazéns e o armazenamento dos objetos dos clientes, incluindo recursos para arquivamento e localização.</td><td></td></tr><tr><td><img src="../.gitbook/assets/image (173).png" alt=""><br><br>Permite realizar trilhas de auditoria e gerenciar reimpressões de etiquetas pelo EtiqPress.<br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (172).png" alt=""><br><br>Geração e exportação de relatórios e indicadores para análise ou prestação de contas.</td><td></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><p><img src="../.gitbook/assets/image (175).png" alt=""><br></p><p>Permite localizar caixas ou documentos pelos metadados.</p><p><sub><mark style="color:$warning;">🛈 Os campos buscáveis podem ser configurados, adaptando a busca às necessidades do cliente.</mark></sub></p></td><td></td></tr><tr><td><p><img src="../.gitbook/assets/image (160).png" alt=""><br></p><p>Fornece visão geral do sistema, incluindo indicadores, gráficos e atalhos para atividades frequentes.<br></p></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (161).png" alt=""><br><br>Redireciona o usuário logado diretamente para o ambiente SmartDocs sem novo login.<br><sub><mark style="color:$warning;">🛈 Requer permissão específica e acesso aos dois sistemas.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (162).png" alt=""><br><br>Exibe os projetos do cliente, permitindo selecionar, criar, editar, definir parâmetros de acesso, SLA e outras configurações.<br><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (163).png" alt=""><br><br>Pesquisa objetos, gerencia filtros e metadados, formulários de busca, relatórios e o banco de dados.<br><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (165).png" alt=""><br><br>Controle do espaço ocupado por cliente e projeto. Permite emissão de relatórios detalhados de governança.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (164).png" alt=""><br><br>Gerencia e controla as ordens de serviço (O.S.), permitindo visualizar e atender solicitações.<br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (166).png" alt=""><br><br>Área administrativa para ajustes e personalizações do sistema.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (167).png" alt=""><br><br>Permite importar metadados em massa sobre os objetos do projeto.<br><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (168).png" alt=""><br><br>Criação, edição e gerenciamento de usuários e grupos do sistema.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (169).png" alt=""><br><br>Cadastro e gerenciamento de clientes e contratos.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (170).png" alt=""><br><br>Permite gerenciar o tratamento documental, distribuir atividades, cadastrar instrumentos arquivísticos e gerenciar digitalizações.</td><td></td></tr><tr><td><img src="../.gitbook/assets/image (171).png" alt=""><br><br>Gerencia informações de transporte, incluindo cadastro e acompanhamento de veículos e serviços.</td><td></td></tr><tr><td><img src="../.gitbook/assets/image (174).png" alt=""><br><br>Gerencia armazéns e o armazenamento dos objetos dos clientes, incluindo recursos para arquivamento e localização.</td><td></td></tr><tr><td><img src="../.gitbook/assets/image (173).png" alt=""><br><br>Permite realizar trilhas de auditoria e gerenciar reimpressões de etiquetas pelo EtiqPress.<br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (172).png" alt=""><br><br>Geração e exportação de relatórios e indicadores para análise ou prestação de contas.</td><td></td></tr></tbody></table>
 
-## <img src="../.gitbook/assets/Suporte.png" alt="" data-size="line"> **Suporte** <a href="#menu-lateral-esquerdo" id="menu-lateral-esquerdo"></a>
+### <mark style="color:red;">Suporte</mark>
 
-O botão **SUPORTE** está disponível em todas as páginas do sistema, localizado no canto inferior direito da tela. Por meio dele, é possível registrar dúvidas, incidentes ou solicitações relacionadas à utilização do DocZ, como localização de caixas, alteração de status, dificuldades operacionais, entre outros atendimentos.
+<mark style="color:red;">O botão SUPORTE, localizado na interface do DocZ, permite acessar o canal de suporte do produto. Na versão de dezembro de 2026, esse acesso passa a direcionar para o Yuupe.</mark>
 
-<figure><img src="../.gitbook/assets/image (501).png" alt=""><figcaption></figcaption></figure>
+1. <mark style="color:red;">Clique no botão Suporte no sistema.</mark>
+2. <mark style="color:red;">Acesse o canal exibido e siga as instruções de abertura do chamado.</mark>
+3. <mark style="color:red;">Descreva a situação de forma objetiva, informando cliente e projeto relacionados, número da O.S. quando aplicável e evidências necessárias. Evite incluir informações pessoais ou documentos desnecessários.</mark>
+4. <mark style="color:red;">Acompanhe o atendimento pelo canal disponibilizado.</mark>
 
-### Como solicitar suporte?
+<mark style="color:red;">\[Revisão editorial: substituir a captura do atendimento antigo e confirmar o fluxo e o endereço atual do Yuupe. O formulário antigo e seu link foram retirados para não direcionar o usuário a um canal desatualizado.]</mark>
 
-{% hint style="warning" %}
-Para garantir maior agilidade, organização e rastreabilidade no atendimento, recomenda-se utilizar sempre o botão **SUPORTE** disponível dentro do sistema. Esse é o canal oficial para registro e acompanhamento de chamados.
+### <mark style="color:red;">Data de referência e atualização dos indicadores do Painel</mark>
 
-Solicitações enviadas diretamente por e-mail podem dificultar o controle e o acompanhamento das demandas. Por isso, o uso da central de suporte permite um atendimento mais eficiente, seguro e estruturado.
-{% endhint %}
+<mark style="color:red;">Indicadores de maior processamento são apresentados a partir de informações previamente consolidadas, atualizadas periodicamente.</mark>
 
-{% stepper %}
-{% step %}
-Clique no botão <img src="../.gitbook/assets/image (502).png" alt="" data-size="line"> disponível na tela;
-{% endstep %}
-
-{% step %}
-Será exibida uma janela de atendimento;
-
-<div align="left"><figure><img src="../.gitbook/assets/image (503).png" alt="" width="267"><figcaption></figcaption></figure></div>
-{% endstep %}
-
-{% step %}
-Informe palavras-chave relacionadas à sua solicitação, como “caixa”, “status”, “movimentação” etc.;
-
-<div align="left"><figure><img src="../.gitbook/assets/image (504).png" alt="" width="266"><figcaption></figcaption></figure></div>
-{% endstep %}
-
-{% step %}
-Selecione a opção correspondente para registrar o chamado;
-{% endstep %}
-
-{% step %}
-Ao selecionar a opção desejada, o usuário será direcionado para o formulário de solicitação de suporte, onde deverão ser preenchidas as informações necessárias para abertura do chamado.
-
-**Campos do formulário:**
-
-* **Nome do cliente:** informar o nome da instituição ou cliente relacionado à solicitação;
-* **Resumo:** preencher com um título breve que identifique de forma objetiva a demanda;
-* **Descrição:** detalhar o ocorrido, informando a situação encontrada e a solicitação desejada;
-* **Nº da Ordem de Serviço (opcional):** campo destinado ao registro do número da OS vinculada ao chamado, quando aplicável;
-* **Anexos (opcional):** permite inserir evidências complementares, como capturas de tela, documentos ou imagens que auxiliem na análise do atendimento;
-* **E-mail de contato:** campo obrigatório utilizado para envio das atualizações e acompanhamento do status do chamado.
-
-<div align="left"><figure><img src="../.gitbook/assets/image (505).png" alt="" width="347"><figcaption></figcaption></figure></div>
-{% endstep %}
-
-{% step %}
-Após o preenchimento de todos os campos obrigatórios, o usuário deverá clicar no botão  <img src="../.gitbook/assets/image (506).png" alt="" data-size="line"> , responsável pelo envio da solicitação de suporte.
-{% endstep %}
-{% endstepper %}
-
-{% hint style="success" %}
-Você receberá no e-mail cadastrado o **número do chamado** e poderá acompanhar o andamento.
-{% endhint %}
-
-### Clique aqui para solicitar suporte. 👇 <a href="#clique-aqui-para-solicitar-suporte" id="clique-aqui-para-solicitar-suporte"></a>
-
-{% embed url="https://sosdocs.atlassian.net/servicedesk/customer/portal/16" fullWidth="false" %}
-
-
+<mark style="color:red;">Consulte a data e hora da última atualização no Painel antes de interpretar os indicadores. Quando precisar de informações mais recentes, utilize Atualizar para solicitar novo processamento. O sistema informa que a atualização completa pode levar alguns minutos. Aguarde a conclusão e confira a nova referência.</mark>
 
 <a href="../" class="button secondary" data-icon="circle-left">Voltar</a>
