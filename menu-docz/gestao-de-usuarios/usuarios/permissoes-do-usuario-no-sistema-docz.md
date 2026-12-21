@@ -9,7 +9,7 @@ Cada permissão define as funcionalidades e ações que o usuário pode executar
 
 <mark style="color:red;">A habilitação de uma permissão não amplia automaticamente o acesso a clientes, projetos, pastas ou objetos. Considere também o tipo de usuário, as regras atribuídas ao projeto, os parâmetros do cliente e do projeto e as demais condições aplicáveis à ação. As permissões de usuário e as regras de projeto são controles distintos.</mark>
 
-<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 <mark style="color:red;">**Antes de solicitar ou alterar uma permissão**</mark>
@@ -529,7 +529,7 @@ No menu lateral, acesse **Gestão de guarda** > **Gerenciar Arquivamento**, info
 
 <mark style="color:$info;">Também disponível no aplicativo.</mark>
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 

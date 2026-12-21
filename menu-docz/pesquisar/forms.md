@@ -7,9 +7,9 @@ icon: window
 # Forms
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos para configurar Forms**</mark>
+**Requisitos para configurar Forms**
 
-<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Criar Formulários dos Projetos**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a configuração dos formulários de indexação. Para a criação e edição de Campos e Forms, observar a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar**</mark> <mark style="color:red;"></mark><mark style="color:red;">do projeto autorizado, quando aplicável ao perfil.</mark>
+A permissão **Criar Formulários dos Projetos** habilita a configuração dos formulários de indexação. Para a criação e edição de Campos e Forms, observar a regra **Gerenciar** do projeto autorizado, quando aplicável ao perfil.
 {% endhint %}
 
 A funcionalidade **Forms** é responsável por **definir e gerenciar os campos de metadados** que serão utilizados nos objetos (caixas e documentos) dentro de um projeto.

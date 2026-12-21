@@ -5,11 +5,11 @@ description: Acessando a tela pop-up de documentos
 # View Object
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos para abrir os detalhes do objeto**</mark>
+**Requisitos para abrir os detalhes do objeto**
 
-* <mark style="color:red;">**Visualizar Digitalização**</mark><mark style="color:red;">: permite consultar os arquivos na aba Arquivos.</mark>
-* <mark style="color:red;">**Realizar Upload**</mark><mark style="color:red;">: permite adicionar arquivos na aba Adicionar.</mark>
-* <mark style="color:red;">**Indexador**</mark><mark style="color:red;">: permite editar os metadados do objeto na aba Detalhes.</mark>
+* **Visualizar Digitalização**: permite consultar os arquivos na aba Arquivos.
+* **Realizar Upload**: permite adicionar arquivos na aba Adicionar.
+* **Indexador**: permite editar os metadados do objeto na aba Detalhes.
 {% endhint %}
 
 **Como abrir os detalhes:**

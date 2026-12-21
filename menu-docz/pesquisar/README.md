@@ -26,10 +26,10 @@ layout:
 # PESQUISAR
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso à pesquisa**</mark>
+**Requisitos de acesso à pesquisa**
 
-* <mark style="color:red;">O acesso à pesquisa e à visualização dos registros respeita os vínculos com os projetos e as regras de visualização atribuídas pelo responsável.</mark>
-* [<mark style="color:red;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md)<mark style="color:red;">.</mark>
+* O acesso à pesquisa e à visualização dos registros respeita os vínculos com os projetos e as regras de visualização atribuídas pelo responsável.
+* [Consulte a relação de permissões](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md).
 {% endhint %}
 
 Essa tela permite realizar **consultas avançadas** sobre os documentos armazenados no projeto selecionado.

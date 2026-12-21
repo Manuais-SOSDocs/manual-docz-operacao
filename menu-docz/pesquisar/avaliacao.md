@@ -6,10 +6,10 @@ icon: folder-check
 # Avaliação
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões para cada etapa da avaliação**</mark>
+**Permissões para cada etapa da avaliação**
 
-* <mark style="color:red;">**Avaliar Lotes**</mark><mark style="color:red;">: permite acessar a funcionalidade Avaliação para revisar e validar lotes.</mark>
-* <mark style="color:red;">**Aprovar Transferência**</mark><mark style="color:red;">: permite aprovar ou reprovar registros e controlar a liberação para composição de lotes, conforme as regras do projeto.</mark>
+* **Avaliar Lotes**: permite acessar a funcionalidade Avaliação para revisar e validar lotes.
+* **Aprovar Transferência**: permite aprovar ou reprovar registros e controlar a liberação para composição de lotes, conforme as regras do projeto.
 {% endhint %}
 
 A funcionalidade de avaliação é utilizada para a conferência, validação e aprovação dos objetos documentais carregados no sistema.
@@ -122,32 +122,38 @@ O campo **“Etapa Documental”** será atualizado automaticamente conforme o a
 * Enviado para _Sistema Externo/ RDC-arq_.
 {% endhint %}
 
-### <mark style="color:red;">Permissões por pasta na avaliação em lote</mark>
-
-{% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
-
-* <mark style="color:red;">Possuir Avaliar Lotes e ter autorização para acessar a pasta e os objetos envolvidos.</mark>
-* <mark style="color:red;">Para aprovar o lote, possuir a permissão correspondente à etapa de aprovação. A permissão de avaliação não substitui a de aprovação.</mark>
-{% endhint %}
-
-<mark style="color:red;">A avaliação em lote considera as permissões de acesso do usuário nas pastas do projeto. A coluna Pasta identifica a pasta associada aos objetos da avaliação, facilitando a conferência e a seleção.</mark>
-
-<mark style="color:red;">Caso um objeto não esteja disponível para avaliação, confira o acesso concedido à pasta correspondente e solicite a revisão das permissões ao responsável pelo projeto, se necessário.</mark>
+##### Mais informações:
 
 <details>
 
-<summary>[novo] Por que nem todos os objetos aparecem no lote?</summary>
+<summary>Permissões por pasta na avaliação em lote</summary>
 
-<mark style="color:red;">A lista de objetos considera o acesso do usuário à pasta de cada registro. Dois usuários com a mesma permissão Avaliar Lotes podem visualizar conjuntos diferentes se seus acessos às pastas forem diferentes. Use a coluna Pasta para localizar a origem do objeto e solicite ao responsável a conferência do acesso, se necessário.</mark>
+{% hint style="info" %}
+**Requisitos de acesso**
+
+* Possuir Avaliar Lotes e ter autorização para acessar a pasta e os objetos envolvidos.
+* Para aprovar o lote, possuir a permissão correspondente à etapa de aprovação. A permissão de avaliação não substitui a de aprovação.
+{% endhint %}
+
+A avaliação em lote considera as permissões de acesso do usuário nas pastas do projeto. A coluna Pasta identifica a pasta associada aos objetos da avaliação, facilitando a conferência e a seleção.
+
+Caso um objeto não esteja disponível para avaliação, confira o acesso concedido à pasta correspondente e solicite a revisão das permissões ao responsável pelo projeto, se necessário.
 
 </details>
 
 <details>
 
-<summary>[novo] Posso aprovar um lote apenas por ter avaliado?</summary>
+<summary>Por que nem todos os objetos aparecem no lote?</summary>
 
-<mark style="color:red;">Não necessariamente. Avaliar, revisar e aprovar são ações de etapas diferentes. Respeite o fluxo de avaliação configurado e as permissões de cada fase. Se a ação não estiver disponível, confira em qual etapa o lote se encontra e se você é autorizado a executá-la.</mark>
+A lista de objetos considera o acesso do usuário à pasta de cada registro. Dois usuários com a mesma permissão Avaliar Lotes podem visualizar conjuntos diferentes se seus acessos às pastas forem diferentes. Use a coluna Pasta para localizar a origem do objeto e solicite ao responsável a conferência do acesso, se necessário.
+
+</details>
+
+<details>
+
+<summary>Posso aprovar um lote apenas por ter avaliado?</summary>
+
+Não necessariamente. Avaliar, revisar e aprovar são ações de etapas diferentes. Respeite o fluxo de avaliação configurado e as permissões de cada fase. Se a ação não estiver disponível, confira em qual etapa o lote se encontra e se você é autorizado a executá-la.
 
 </details>
 

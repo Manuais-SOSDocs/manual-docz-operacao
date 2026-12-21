@@ -1,9 +1,9 @@
 # Descubra como aplicar filtros de pesquisa no DocZ
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso aos dados**</mark>
+**Requisitos de acesso aos dados**
 
-<mark style="color:red;">O acesso a metadados ocultados pela LGPD exige a permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Dados Ocultados pela LGPD**</mark><mark style="color:red;">, quando se tratar de campo protegido.</mark>
+O acesso a metadados ocultados pela LGPD exige a permissão **Visualizar Dados Ocultados pela LGPD**, quando se tratar de campo protegido.
 {% endhint %}
 
 No **bloco direito** da tela de pesquisa, você encontra os filtros que permitem refinar suas buscas e localizar objetos de forma mais precisa.
@@ -144,14 +144,6 @@ Assim, sempre que precisar repetir a mesma busca, o usuário poderá encontrá-l
 
 <details>
 
-<summary><strong>✅ Liberados (Indexação)</strong></summary>
-
-<figure><img src="../../../.gitbook/assets/Estamos trabalhando para disponibilizar esse conteúdo o quanto antes. Volte em breve ou entre em contato caso precise de ajuda! (3).png" alt="" width="563"><figcaption></figcaption></figure>
-
-</details>
-
-<details>
-
 <summary><strong>🗑️ Visualizar Documentos Excluídos</strong></summary>
 
 Ao ativar essa opção, o sistema também exibirá **itens que foram excluídos** do repositório.
@@ -181,7 +173,7 @@ O filtro **“Mostrar Caixas Não Implantadas”** vem **ativado por padrão**, 
 
 ### **Indexação**
 
-<figure><img src="../../../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (7) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Este filtro permite que o usuário escolha procurar objetos **indexados** ou **não indexados**. As opções são:
 
@@ -213,10 +205,10 @@ No campo **Metadados**, você pode aplicar diversos filtros para refinar ainda m
 
 Nos campos de metadados (como **Identificador SOS**, **Localização** ou **Identificador Cliente**), o ícone de **engrenagem** permite definir **como o sistema deve interpretar o valor digitado** na pesquisa.
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Ao clicar no ícone, são exibidas as seguintes opções:
 
-<table><thead><tr><th width="86">Ícone</th><th width="94">Opção</th><th width="357">Descrição</th><th>Exemplo de Uso</th></tr></thead><tbody><tr><td><img src="../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1).png" alt="" data-size="original"></td><td><strong>Contém</strong></td><td>Ao inserir uma palavra no campo de busca, o sistema localizará todos os registros que <strong>contenham</strong> aquela palavra no metadado informado. Realiza uma busca do tipo <em>full text</em>.</td><td>Pesquisar por <code>123</code> trará resultados como <code>A1234</code>, <code>123XYZ</code>, etc.</td></tr><tr><td><img src="../../../.gitbook/assets/image (5) (1) (1) (1) (1) (1).png" alt="" data-size="original"></td><td><strong>Igual</strong></td><td>Ao selecionar “Igual”, o sistema filtrará apenas os registros cujo valor no metadado seja <strong>exatamente igual</strong> ao informado na pesquisa.</td><td>Pesquisar por <code>123</code> retornará somente o registro <code>123</code>.</td></tr><tr><td><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1).png" alt="" data-size="original"></td><td><strong>Diferente</strong></td><td>Retorna todos os registros que possuam um valor <strong>diferente</strong> da palavra informada no campo de busca.</td><td>Pesquisar por <code>123</code> mostrará todos os resultados exceto o <code>123</code>.</td></tr><tr><td><img src="../../../.gitbook/assets/image (4) (1) (1) (1) (1) (1) (1).png" alt="" data-size="original"></td><td><strong>Vazio</strong></td><td>Localiza os registros em que o campo (metadado) está <strong>sem valor preenchido</strong>.</td><td>Exibe documentos onde o campo está em branco.</td></tr></tbody></table>
+<table><thead><tr><th width="86">Ícone</th><th width="94">Opção</th><th width="357">Descrição</th><th>Exemplo de Uso</th></tr></thead><tbody><tr><td><img src="../../../.gitbook/assets/image (6) (1) (1) (1) (1) (1) (1).png" alt="" data-size="original"></td><td><strong>Contém</strong></td><td>Ao inserir uma palavra no campo de busca, o sistema localizará todos os registros que <strong>contenham</strong> aquela palavra no metadado informado. Realiza uma busca do tipo <em>full text</em>.</td><td>Pesquisar por <code>123</code> trará resultados como <code>A1234</code>, <code>123XYZ</code>, etc.</td></tr><tr><td><img src="../../../.gitbook/assets/image (5) (1) (1) (1) (1) (1) (1).png" alt="" data-size="original"></td><td><strong>Igual</strong></td><td>Ao selecionar “Igual”, o sistema filtrará apenas os registros cujo valor no metadado seja <strong>exatamente igual</strong> ao informado na pesquisa.</td><td>Pesquisar por <code>123</code> retornará somente o registro <code>123</code>.</td></tr><tr><td><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1) (1) (1) (1).png" alt="" data-size="original"></td><td><strong>Diferente</strong></td><td>Retorna todos os registros que possuam um valor <strong>diferente</strong> da palavra informada no campo de busca.</td><td>Pesquisar por <code>123</code> mostrará todos os resultados exceto o <code>123</code>.</td></tr><tr><td><img src="../../../.gitbook/assets/image (4) (1) (1) (1) (1) (1) (1) (1).png" alt="" data-size="original"></td><td><strong>Vazio</strong></td><td>Localiza os registros em que o campo (metadado) está <strong>sem valor preenchido</strong>.</td><td>Exibe documentos onde o campo está em branco.</td></tr></tbody></table>
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

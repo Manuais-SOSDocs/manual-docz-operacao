@@ -7,13 +7,13 @@
 Use os ícones acima da lista de resultados para gerenciar, editar, exportar ou solicitar caixas e documentos com mais agilidade.
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões das ações na grade**</mark>
+**Permissões das ações na grade**
 
-* <mark style="color:red;">**Alterar Documentos em Lote**</mark><mark style="color:red;">: para alterações em lote de metadados dos objetos selecionados.</mark>
-* <mark style="color:red;">**Excluir Documentos**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Excluir Caixas**</mark><mark style="color:red;">: conforme o tipo do objeto e as condições de exclusão; caixas devem estar vazias e com status Não Implantado.</mark>
-* <mark style="color:red;">**Realizar Download**</mark> <mark style="color:red;"></mark><mark style="color:red;">e</mark> <mark style="color:red;"></mark><mark style="color:red;">**Compartilhar Arquivos**</mark><mark style="color:red;">: autorizações distintas para baixar ou compartilhar conteúdo.</mark>
-* <mark style="color:red;">**Realizar Solicitação**</mark><mark style="color:red;">: permite adicionar objetos ao carrinho e abrir solicitações.</mark>
-* <mark style="color:red;">**Realizar Chancela em Documentos em Lote**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Lote**</mark><mark style="color:red;">: conforme a modalidade de assinatura autorizada.</mark>
+* **Alterar Documentos em Lote**: para alterações em lote de metadados dos objetos selecionados.
+* **Excluir Documentos** ou **Excluir Caixas**: conforme o tipo do objeto e as condições de exclusão; caixas devem estar vazias e com status Não Implantado.
+* **Realizar Download** e **Compartilhar Arquivos**: autorizações distintas para baixar ou compartilhar conteúdo.
+* **Realizar Solicitação**: permite adicionar objetos ao carrinho e abrir solicitações.
+* **Realizar Chancela em Documentos em Lote** ou **Realizar Assinatura com Certificado de Usuário em Lote**: conforme a modalidade de assinatura autorizada.
 {% endhint %}
 
 <table><thead><tr><th width="167.6363525390625" align="center">Ícones</th><th width="163">Ação</th><th>Descrição</th></tr></thead><tbody><tr><td align="center"><img src="../../../.gitbook/assets/image (37).png" alt="" data-size="original"></td><td>Mostrar campos de configuração</td><td>É a apresentação dos dados na grade de resultados</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (38).png" alt="" data-size="original"></td><td>Mover</td><td>O usuário com a permissão específica poderá mover objetos entre as pastas do repositório do projeto.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (39).png" alt="" data-size="original"></td><td>Excluir</td><td>Torna os documentos inativos na visualização — não são excluídos da base, apenas ocultados da interface.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (40).png" alt="" data-size="original"></td><td>Alterar</td><td>O usuário com a permissão específica poderá alterar metadados em lote, podendo modificar até 10 objetos por vez.<br><mark style="color:$warning;">O campo <strong>Identificador SOS</strong> permanece protegido e não pode ser editado.</mark></td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (41).png" alt="" data-size="original"></td><td>Download</td><td>Faz o download em lote dos documentos selecionados.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (42).png" alt="" data-size="original"></td><td>Exportar XLSX</td><td>Exporta os resultados da pesquisa em formato Excel — útil para análises e relatórios personalizados.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (43).png" alt="" data-size="original"></td><td>Exportar PDF</td><td>Gera um relatório em PDF da grid pesquisada, com os dados visíveis no momento.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (44).png" alt="" data-size="original"></td><td>Criar lote para aprovação</td><td>Cria um lote de documentos que precisam passar por aprovação antes de integração com outros sistemas.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (45).png" alt="" data-size="original"></td><td>Compartilhar arquivos</td><td>Permite o compartilhamento em lote de arquivos com outras pessoas.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (46).png" alt="" data-size="original"></td><td>Adicionar ao carrinho de solicitação</td><td>O usuário pode iniciar uma solicitação que gerará uma Ordem de Serviço (ex.: digitalização, empréstimo, devolução, etc.).<br>Para saber como realizar solicitações no DocZ, <a href="../como-fazer-solicitacoes-de-objeto.md">acesse aqui</a>.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (47).png" alt="" data-size="original"></td><td>Arquivar em lote</td><td>Permite que o usuário arquive os objetos selecionados, alterando o status para <strong>"Arquivado"</strong>. É possível processar <strong>até 10 objetos por vez</strong>.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (48).png" alt="" data-size="original"></td><td>Assinatura em lote</td><td>O usuário poderá assinar os objetos selecionados. Para saber mais sobre como usar, <a href="view-object/aba-arquivos/assinatura-de-documentos/assinatura-em-lote-nos-resultados-de-pesquisa.md">acesse aqui</a>.</td></tr><tr><td align="center"><img src="../../../.gitbook/assets/image (49).png" alt="" data-size="original"></td><td>Chancela em lote</td><td>O usuário poderá aplicar a chancela nos objetos selecionados. Para saber mais sobre como usar, <a href="view-object/aba-arquivos/assinatura-de-documentos/assinatura-em-lote-nos-resultados-de-pesquisa.md">acesse aqui</a>.</td></tr></tbody></table>
@@ -276,61 +276,61 @@ O acesso permanecerá disponível apenas durante o período definido no momento 
 
 </details>
 
-### <mark style="color:red;">Download em lote: organização dos arquivos</mark>
+### Download em lote: organização dos arquivos
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisito de acesso**</mark>
+**Requisito de acesso**
 
-<mark style="color:red;">Possuir a permissão Realizar Download e acesso aos objetos e arquivos selecionados. Selecionar documentos na pesquisa não concede automaticamente o direito de baixar seus arquivos.</mark>
+Possuir a permissão Realizar Download e acesso aos objetos e arquivos selecionados. Selecionar documentos na pesquisa não concede automaticamente o direito de baixar seus arquivos.
 {% endhint %}
 
-<mark style="color:red;">Ao solicitar o Download em Lote, escolha a estrutura de exportação que atende à sua necessidade:</mark>
+Ao solicitar o Download em Lote, escolha a estrutura de exportação que atende à sua necessidade:
 
-* <mark style="color:red;">Exportação Completa: o ZIP contém uma pasta individual para cada documento selecionado, organizando os arquivos conforme o documento de origem.</mark>
-* <mark style="color:red;">Exportação Direta: o ZIP contém os arquivos diretamente, sem pastas individuais. Nesse formato, o Identificador SOS do documento (DC) é acrescentado antes do nome original de cada arquivo, facilitando a identificação e evitando conflitos de nomes entre documentos distintos.</mark>
+* Exportação Completa: o ZIP contém uma pasta individual para cada documento selecionado, organizando os arquivos conforme o documento de origem.
+* Exportação Direta: o ZIP contém os arquivos diretamente, sem pastas individuais. Nesse formato, o Identificador SOS do documento (DC) é acrescentado antes do nome original de cada arquivo, facilitando a identificação e evitando conflitos de nomes entre documentos distintos.
 
-1. <mark style="color:red;">Localize e selecione os documentos na grade de resultados da Pesquisa.</mark>
-2. <mark style="color:red;">Acione Download em Lote.</mark>
-3. <mark style="color:red;">Escolha Exportação Completa ou Exportação Direta.</mark>
-4. <mark style="color:red;">Confirme a solicitação e obtenha o ZIP pelo fluxo de processamento apresentado pelo sistema.</mark>
+1. Localize e selecione os documentos na grade de resultados da Pesquisa.
+2. Acione Download em Lote.
+3. Escolha Exportação Completa ou Exportação Direta.
+4. Confirme a solicitação e obtenha o ZIP pelo fluxo de processamento apresentado pelo sistema.
 
-<mark style="color:red;">As opções e os arquivos disponíveis respeitam as permissões do usuário.</mark>
+As opções e os arquivos disponíveis respeitam as permissões do usuário.
 
 <details>
 
-<summary>[novo] Qual modalidade de exportação devo escolher?</summary>
+<summary>Qual modalidade de exportação devo escolher?</summary>
 
-<mark style="color:red;">Escolha apenas uma opção. Exportação Completa separa os documentos em pastas, facilitando a organização por documento. Exportação Direta reúne os arquivos no mesmo local, com o Identificador SOS do documento antes do nome original e mantendo a extensão. Assim é possível reconhecer a origem do arquivo mesmo sem pasta individual.</mark>
+Escolha apenas uma opção. Exportação Completa separa os documentos em pastas, facilitando a organização por documento. Exportação Direta reúne os arquivos no mesmo local, com o Identificador SOS do documento antes do nome original e mantendo a extensão. Assim é possível reconhecer a origem do arquivo mesmo sem pasta individual.
 
 </details>
 
 <details>
 
-<summary>[novo] Por que não consigo baixar todos os arquivos?</summary>
+<summary>Por que não consigo baixar todos os arquivos?</summary>
 
-<mark style="color:red;">O sistema respeita as permissões de download e de acesso aos registros. Confira os documentos selecionados e a disponibilidade dos arquivos; a escolha do formato do ZIP não altera essas autorizações.</mark>
-
-</details>
-
-### <mark style="color:red;">Pesquisa de documentos excluídos e alterações em documentos finalizados</mark>
-
-<mark style="color:red;">A pesquisa na pasta Documentos deve respeitar o filtro correspondente à visualização de objetos excluídos, de modo que esses objetos não apareçam indevidamente na pesquisa regular.</mark>
-
-<mark style="color:red;">Quando a configuração do projeto exigir justificativa para alteração de documento finalizado, preencha a justificativa solicitada antes de confirmar. A razão da alteração deve ficar registrada e vinculada à versão correspondente, permitindo consultar o histórico.</mark>
-
-<details>
-
-<summary>[novo] Por que preciso informar uma justificativa para editar?</summary>
-
-<mark style="color:red;">Em projetos que exigem justificativa ao alterar um documento finalizado, informe a razão antes de confirmar. Essa informação acompanha a versão correspondente para que a alteração possa ser consultada posteriormente. Se o projeto limitar alterações ao autor, a justificativa não elimina essa restrição.</mark>
+O sistema respeita as permissões de download e de acesso aos registros. Confira os documentos selecionados e a disponibilidade dos arquivos; a escolha do formato do ZIP não altera essas autorizações.
 
 </details>
 
+### Pesquisa de documentos excluídos e alterações em documentos finalizados
+
+A pesquisa na pasta Documentos deve respeitar o filtro correspondente à visualização de objetos excluídos, de modo que esses objetos não apareçam indevidamente na pesquisa regular.
+
+Quando a configuração do projeto exigir justificativa para alteração de documento finalizado, preencha a justificativa solicitada antes de confirmar. A razão da alteração deve ficar registrada e vinculada à versão correspondente, permitindo consultar o histórico.
+
 <details>
 
-<summary>[novo] Por que um objeto excluído não aparece na pesquisa comum?</summary>
+<summary>Por que preciso informar uma justificativa para editar?</summary>
 
-<mark style="color:red;">A pesquisa regular e a consulta de objetos excluídos têm finalidades diferentes. Para localizar registros excluídos, utilize o filtro correspondente e confira se possui o acesso necessário. Não confunda um objeto ausente dos resultados com a inexistência do registro.</mark>
+Em projetos que exigem justificativa ao alterar um documento finalizado, informe a razão antes de confirmar. Essa informação acompanha a versão correspondente para que a alteração possa ser consultada posteriormente. Se o projeto limitar alterações ao autor, a justificativa não elimina essa restrição.
+
+</details>
+
+<details>
+
+<summary>Por que um objeto excluído não aparece na pesquisa comum?</summary>
+
+A pesquisa regular e a consulta de objetos excluídos têm finalidades diferentes. Para localizar registros excluídos, utilize o filtro correspondente e confira se possui o acesso necessário. Não confunda um objeto ausente dos resultados com a inexistência do registro.
 
 </details>
 

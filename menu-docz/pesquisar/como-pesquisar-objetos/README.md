@@ -24,9 +24,9 @@ layout:
 # Como pesquisar objetos?
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso à pesquisa**</mark>
+**Requisitos de acesso à pesquisa**
 
-<mark style="color:red;">Ter acesso ao projeto e à pasta selecionada, observando a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar**</mark> <mark style="color:red;"></mark><mark style="color:red;">atribuída no projeto/pasta quando aplicável.</mark>
+Ter acesso ao projeto e à pasta selecionada, observando a regra **Visualizar** atribuída no projeto/pasta quando aplicável.
 {% endhint %}
 
 ### Para localizar caixas ou documentos no sistema DocZ, siga os passos abaixo:

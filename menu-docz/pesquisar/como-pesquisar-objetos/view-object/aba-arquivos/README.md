@@ -17,12 +17,11 @@ Dependendo das permissões atribuídas ao usuário, também é possível executa
 A visualização desta aba está condicionada à permissão de acesso a arquivos. Usuários que não possuírem essa permissão não terão acesso ao conteúdo da aba nem às ações relacionadas aos arquivos vinculados ao objeto.
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões das ações na aba Arquivos**</mark>
+**Permissões das ações na aba Arquivos**
 
-* <mark style="color:red;">**Visualizar Digitalização**</mark><mark style="color:red;">: consultar os arquivos e exportar seus metadados para Excel, respeitando o objeto autorizado.</mark>
-* <mark style="color:red;">**Realizar Download**</mark><mark style="color:red;">: baixar arquivos;</mark> <mark style="color:red;"></mark><mark style="color:red;">**Excluir Arquivos**</mark><mark style="color:red;">: remover arquivos do objeto.</mark>
-* <mark style="color:red;">**Indexar Arquivos**</mark><mark style="color:red;">: editar metadados dos arquivos;</mark> <mark style="color:red;"></mark><mark style="color:red;">**Versionar Arquivo**</mark><mark style="color:red;">: substituir arquivo, preservando o histórico de versões.</mark>
-* <mark style="color:red;">**Realizar Chancela no Arquivo**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Arquivos**</mark><mark style="color:red;">: conforme a modalidade de assinatura autorizada.</mark>
+* **Visualizar Digitalização**: consultar os arquivos e exportar seus metadados para Excel, respeitando o objeto autorizado.
+* **Realizar Download**: baixar arquivos; **Excluir Arquivos**: remover arquivos do objeto.
+* **Realizar Chancela no Arquivo** ou **Realizar Assinatura com Certificado de Usuário em Arquivos**: conforme a modalidade de assinatura autorizada.
 {% endhint %}
 
 **Como visualizar:**
@@ -81,40 +80,40 @@ A exibição desses ícones depende das **permissões definidas para o seu o usu
 
 ⚙️ **Ações no Documento:**
 
-<table><thead><tr><th width="90.44442749023438">Ícone</th><th width="180.111083984375">Ação</th><th>Descrição</th></tr></thead><tbody><tr><td><img src="../../../../../.gitbook/assets/image (552).png" alt="" data-size="original"></td><td><strong>Editar Atributos do Arquivo</strong></td><td>Permite modificar informações como nome, tipo documental, data, entre outros metadados do arquivo.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (553).png" alt="" data-size="original"></td><td><strong>Visualizar Arquivo</strong></td><td>Abre a visualização do arquivo na tela. Disponível apenas para PDFs ou imagens.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (554).png" alt="" data-size="original"></td><td><strong>Substituir Arquivo</strong></td><td>Permite trocar o arquivo atual por uma nova versão, preservando o histórico do documento.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (555).png" alt="" data-size="original"></td><td><strong>Aplicar Chancela</strong></td><td><p>Adiciona uma assinatura digital da SOS Docs ao documento, garantindo sua autenticidade. A validade pode ser verificada diretamente no ITI.</p><p>➡️<a href="assinatura-de-documentos/">Para saber como aplicar a chancela, acesse aqui.</a></p></td></tr><tr><td><img src="../../../../../.gitbook/assets/image (556).png" alt="" data-size="original"></td><td><strong>Assinar com Certificado Pessoal</strong></td><td><p>Assina o arquivo digitalmente com o certificado próprio do usuário.</p><p>➡️<a href="assinatura-de-documentos/#assinatura-com-certificado-digital">Para saber como assinar, acesse aqui.</a></p></td></tr><tr><td><img src="../../../../../.gitbook/assets/image (557).png" alt="" data-size="original"></td><td><strong>Histórico de assinaturas</strong></td><td>Indica que o documento foi assinado digitalmente e exibe o histórico completo de todas as assinaturas realizadas no documento.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (558).png" alt="" data-size="original"></td><td><strong>Carimbo de Tempo</strong></td><td>Indica que foi aplicada uma marca temporal ao arquivo, registrando a data e hora exatas em que a assinatura digital foi realizada.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (559).png" alt="" data-size="original"></td><td><strong>Assinatura Feita</strong></td><td>Indica visualmente que o arquivo já foi assinado. É apenas informativo e automático.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (560).png" alt="" data-size="original"></td><td><strong>Remover Arquivo</strong></td><td>Exclui o arquivo do sistema, quando permitido pelas configurações do perfil do usuário.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (561).png" alt="" data-size="original"></td><td><strong>Download</strong></td><td>Salva o arquivo localmente no seu computador.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (6).png" alt="" data-size="original"></td><td><strong>Inativar arquivo</strong></td><td>Esta funcionalidade serve para invalidar um registro sem apagá-lo, mantendo rastreabilidade, visualização e exportação</td></tr></tbody></table>
+<table><thead><tr><th width="90.44442749023438">Ícone</th><th width="180.111083984375">Ação</th><th>Descrição</th></tr></thead><tbody><tr><td><img src="../../../../../.gitbook/assets/image (552).png" alt="" data-size="original"></td><td><strong>Editar Atributos do Arquivo</strong></td><td>Permite modificar informações como nome, tipo documental, data, entre outros metadados do arquivo.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (553).png" alt="" data-size="original"></td><td><strong>Visualizar Arquivo</strong></td><td>Abre a visualização do arquivo na tela. Disponível apenas para PDFs ou imagens.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (554).png" alt="" data-size="original"></td><td><strong>Substituir Arquivo</strong></td><td>Permite trocar o arquivo atual por uma nova versão, preservando o histórico do documento.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (555).png" alt="" data-size="original"></td><td><strong>Aplicar Chancela</strong></td><td><p>Adiciona uma assinatura digital da SOS Docs ao documento, garantindo sua autenticidade. A validade pode ser verificada diretamente no ITI.</p><p>➡️<a href="assinatura-de-documentos/">Para saber como aplicar a chancela, acesse aqui.</a></p></td></tr><tr><td><img src="../../../../../.gitbook/assets/image (556).png" alt="" data-size="original"></td><td><strong>Assinar com Certificado Pessoal</strong></td><td><p>Assina o arquivo digitalmente com o certificado próprio do usuário.</p><p>➡️<a href="assinatura-de-documentos/#assinatura-com-certificado-digital">Para saber como assinar, acesse aqui.</a></p></td></tr><tr><td><img src="../../../../../.gitbook/assets/image (557).png" alt="" data-size="original"></td><td><strong>Histórico de assinaturas</strong></td><td>Indica que o documento foi assinado digitalmente e exibe o histórico completo de todas as assinaturas realizadas no documento.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (558).png" alt="" data-size="original"></td><td><strong>Carimbo de Tempo</strong></td><td>Indica que foi aplicada uma marca temporal ao arquivo, registrando a data e hora exatas em que a assinatura digital foi realizada.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (559).png" alt="" data-size="original"></td><td><strong>Assinatura Feita</strong></td><td>Indica visualmente que o arquivo já foi assinado. É apenas informativo e automático.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (560).png" alt="" data-size="original"></td><td><strong>Remover Arquivo</strong></td><td>Exclui o arquivo do sistema, quando permitido pelas configurações do perfil do usuário.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (561).png" alt="" data-size="original"></td><td><strong>Download</strong></td><td>Salva o arquivo localmente no seu computador.</td></tr><tr><td><img src="../../../../../.gitbook/assets/image (6) (1).png" alt="" data-size="original"></td><td><strong>Inativar arquivo</strong></td><td>Esta funcionalidade serve para invalidar um registro sem apagá-lo, mantendo rastreabilidade, visualização e exportação</td></tr></tbody></table>
 
 </details>
 
-### <mark style="color:red;">Exportar metadados dos arquivos para Excel</mark>
+### Exportar metadados dos arquivos para Excel
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisito de acesso**</mark>
+**Requisito de acesso**
 
-<mark style="color:red;">Possuir a permissão Visualizar Digitalização e acesso ao documento ou caixa. A opção Exportar para Excel não concede permissão para baixar, substituir ou excluir arquivos.</mark>
+Possuir a permissão Visualizar Digitalização e acesso ao documento ou caixa. A opção Exportar para Excel não concede permissão para baixar, substituir ou excluir arquivos.
 {% endhint %}
 
-<mark style="color:red;">A aba Arquivos disponibiliza a opção Exportar para Excel para gerar uma planilha com os metadados dos arquivos vinculados diretamente ao documento ou à caixa selecionada.</mark>
+A aba Arquivos disponibiliza a opção Exportar para Excel para gerar uma planilha com os metadados dos arquivos vinculados diretamente ao documento ou à caixa selecionada.
 
-1. <mark style="color:red;">Na Pesquisa, localize o objeto desejado e abra os seus detalhes (View Object).</mark>
-2. <mark style="color:red;">Acesse a aba Arquivos.</mark>
-3. <mark style="color:red;">Selecione Exportar para Excel e obtenha o arquivo gerado.</mark>
-4. <mark style="color:red;">Confira os metadados dos arquivos vinculados ao objeto na planilha.</mark>
+1. Na Pesquisa, localize o objeto desejado e abra os seus detalhes (View Object).
+2. Acesse a aba Arquivos.
+3. Selecione Exportar para Excel e obtenha o arquivo gerado.
+4. Confira os metadados dos arquivos vinculados ao objeto na planilha.
 
-<mark style="color:red;">A exportação corresponde aos metadados dos arquivos e não ao download do conteúdo dos arquivos digitais. As opções exibidas dependem das permissões e da configuração de acesso do usuário.</mark>
+A exportação corresponde aos metadados dos arquivos e não ao download do conteúdo dos arquivos digitais. As opções exibidas dependem das permissões e da configuração de acesso do usuário.
 
 <details>
 
-<summary>[novo] Por que o Excel não é gerado na hora?</summary>
+<summary>Por que o Excel não é gerado na hora?</summary>
 
-<mark style="color:red;">A exportação é processada em segundo plano. Aguarde a conclusão e consulte a Central de Downloads; o DocZ envia aviso por e-mail quando o arquivo estiver disponível.</mark>
+A exportação é processada em segundo plano. Aguarde a conclusão e consulte a Central de Downloads; o DocZ envia aviso por e-mail quando o arquivo estiver disponível.
 
 </details>
 
 <details>
 
-<summary>[novo] O que será incluído na planilha?</summary>
+<summary>O que será incluído na planilha?</summary>
 
-<mark style="color:red;">A planilha lista informações dos arquivos diretamente vinculados ao objeto selecionado, como os metadados exibidos na aba Arquivos. Se não houver arquivos vinculados, não há uma listagem a exportar. Para baixar o conteúdo dos arquivos digitais, use a ação de download, quando autorizada.</mark>
+A planilha lista informações dos arquivos diretamente vinculados ao objeto selecionado, como os metadados exibidos na aba Arquivos. Se não houver arquivos vinculados, não há uma listagem a exportar. Para baixar o conteúdo dos arquivos digitais, use a ação de download, quando autorizada.
 
 </details>
 

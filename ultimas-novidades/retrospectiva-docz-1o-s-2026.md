@@ -19,6 +19,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Retrospectiva DocZ - 1º S - 2026
@@ -251,7 +253,7 @@ As integrações do DocZ foram aprimoradas para oferecer maior confiabilidade, f
 
 As evoluções implementadas fortaleceram o gerenciamento das Ordens de Serviço, ampliando a visibilidade das operações, reduzindo atividades manuais e oferecendo informações mais precisas para acompanhamento e tomada de decisão.
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
 
 **Principais avanços:**
 
@@ -283,7 +285,7 @@ O módulo de Pesquisar recebeu aprimoramentos voltados à organização do acerv
 
 {% columns %}
 {% column %}
-<figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
 
 * Exportação organizada de arquivos em ZIP
 * Melhor organização documental
@@ -296,7 +298,7 @@ O módulo de Pesquisar recebeu aprimoramentos voltados à organização do acerv
 [aba-arquivos](../menu-docz/pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/)
 {% endcontent-ref %}
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 * Indexação com seleção dinâmica de pastas
 
@@ -306,7 +308,7 @@ O módulo de Pesquisar recebeu aprimoramentos voltados à organização do acerv
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 * Espelhos de visualização aprimorados
 * Personalização de espelhos para caixas
@@ -315,7 +317,7 @@ O módulo de Pesquisar recebeu aprimoramentos voltados à organização do acerv
 [espelho-de-caixa.md](../menu-docz/projetos/espelho-de-caixa.md)
 {% endcontent-ref %}
 
-<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 
 * Controle de inativação de arquivos
 

@@ -3,7 +3,7 @@
 No repositório de pastas, você pode gerenciar caixas e documentos de forma prática.\
 Basta clicar com o **botão direito** sobre uma pasta para ver as opções disponíveis, como:
 
-<figure><img src="../../../.gitbook/assets/image (5) (1) (1) (1) (1) (1) (1).png" alt="" width="350"><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (5) (1) (1) (1) (1) (1) (1) (1).png" alt="" width="350"><figcaption></figcaption></figure>
 
 <details>
 
@@ -56,9 +56,9 @@ A funcionalidade **Nova Pasta** permite que o usuário **crie uma nova pasta ou 
 A funcionalidade **Navegar por Fotolabel** permite que o usuário visualize **todas as fotolabels das caixas de um projeto ao mesmo tempo**, facilitando o controle de qualidade sem a necessidade de abrir caixa por caixa no repositório de documentos.
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissão para navegar por Fotolabel**</mark>
+**Permissão para navegar por Fotolabel**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Navegar por Fotolabel**</mark> <mark style="color:red;"></mark><mark style="color:red;">e acesso ao projeto/pasta cujas imagens serão consultadas.</mark>
+Possuir **Navegar por Fotolabel** e acesso ao projeto/pasta cujas imagens serão consultadas.
 {% endhint %}
 
 #### 🚀 Como acessar

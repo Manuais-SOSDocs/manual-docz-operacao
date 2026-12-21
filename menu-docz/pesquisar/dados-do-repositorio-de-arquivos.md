@@ -6,9 +6,9 @@ icon: database
 # Dados do repositório de arquivos
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">Possuir a permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir Relatório de Arquivos**</mark> <mark style="color:red;"></mark><mark style="color:red;">e acesso aos projetos cujos dados serão consultados.</mark>
+Possuir a permissão **Emitir Relatório de Arquivos** e acesso aos projetos cujos dados serão consultados.
 {% endhint %}
 
 A funcionalidade **Repositório DocZ File Service** permite acompanhar e analisar os arquivos digitais armazenados no ambiente DocZ, fornecendo informações sobre ocupação do repositório, volume de arquivos, quantidade de imagens e utilização de espaço por projeto.

@@ -1,11 +1,12 @@
 # Assinatura em lote nos Detalhes do Objeto
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">Para assinatura com certificado do usuário:</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Lote**</mark><mark style="color:red;">.</mark>
-* <mark style="color:red;">Para chancela:</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Chancela em Documentos em Lote**</mark><mark style="color:red;">.</mark>
-* <mark style="color:red;">Ter acesso aos objetos e arquivos selecionados; as opções dependem da modalidade autorizada. Para usar o certificado, confira as condições de assinatura do projeto e a disponibilidade do certificado.</mark>
+* Para assinatura com certificado do usuário: **Realizar Assinatura com Certificado de Usuário em Lote**.
+* Para chancela: **Realizar Chancela em Documentos em Lote**.
+* Ter acesso aos objetos e arquivos selecionados; as opções dependem da modalidade autorizada. Para usar o certificado, confira as condições de assinatura do projeto e a disponibilidade do certificado.
+* O parâmetro em projeto deverá estar configurado.
 {% endhint %}
 
 {% stepper %}

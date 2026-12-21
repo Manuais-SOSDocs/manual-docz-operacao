@@ -1,11 +1,11 @@
 # Aba - Detalhes
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões para consulta e edição**</mark>
+**Permissões para consulta e edição**
 
-* <mark style="color:red;">**Indexador**</mark><mark style="color:red;">: permite editar os metadados do objeto e, quando disponível, criar volume.</mark>
-* <mark style="color:red;">**Indexar Arquivos**</mark><mark style="color:red;">: permite editar metadados de arquivos digitais na aba Arquivos.</mark>
-* <mark style="color:red;">**Visualizar Dados Ocultados pela LGPD**</mark><mark style="color:red;">: permite visualizar metadados protegidos pela configuração de privacidade. Restrições de edição do documento finalizado continuam válidas.</mark>
+* **Indexador**: permite editar os metadados do objeto e, quando disponível, criar volume.
+* **Indexar Arquivos**: permite editar metadados de arquivos digitais na aba Arquivos.
+* **Visualizar Dados Ocultados pela LGPD**: permite visualizar metadados protegidos pela configuração de privacidade. Restrições de edição do documento finalizado continuam válidas.
 {% endhint %}
 
 A aba **Detalhes** permite consultar os metadados associados ao objeto. Essas informações podem ter sido preenchidas manualmente durante a indexação ou obtidas automaticamente por meio da leitura de documentos utilizando tecnologias de reconhecimento de caracteres (OCR).
@@ -34,7 +34,7 @@ Nesta aba, no **canto superior esquerdo**, estão disponíveis as seguintes aç�
 
 clique no ícone de disquete para salvar alterações realizadas nos metadados do documento.
 
-<mark style="color:red;">Para editar os metadados do objeto, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Indexador**</mark><mark style="color:red;">. Para editar os metadados dos arquivos vinculados, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Indexar Arquivos**</mark><mark style="color:red;">.</mark>
+Para editar os metadados do objeto, possuir **Indexador**. Para editar os metadados dos arquivos vinculados, possuir **Indexar Arquivos**.
 
 <figure><img src="../../../../.gitbook/assets/image (548).png" alt=""><figcaption></figcaption></figure>
 

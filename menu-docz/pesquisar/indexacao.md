@@ -6,9 +6,9 @@ icon: file-lines
 # Indexação
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso à indexação**</mark>
+**Requisitos de acesso à indexação**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Indexador**</mark> <mark style="color:red;"></mark><mark style="color:red;">para editar os metadados dos objetos dentro do projeto autorizado. Para visualizar arquivos digitais na operação, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Digitalização**</mark><mark style="color:red;">.</mark>
+Possuir **Indexador** para editar os metadados dos objetos dentro do projeto autorizado. Para visualizar arquivos digitais na operação, possuir **Visualizar Digitalização**.
 {% endhint %}
 
 A funcionalidade de Indexação é utilizada para associar informações (metadados) aos documentos digitais ou físicos armazenados no sistema.
@@ -68,31 +68,37 @@ Após selecionar **Validar Indexação**, o sistema salva as informações e dis
 
 <table data-card-size="large" data-view="cards"><thead><tr><th></th></tr></thead><tbody><tr><td><h5><strong>Distribuição Automática dos Documentos</strong></h5><p>A validação da extração por IA não utiliza filas visíveis ao usuário.</p><p>Os documentos são disponibilizados automaticamente pelo sistema conforme a configuração do formulário, utilizando o mecanismo de <strong>Distribuição Aleatória</strong>. A cada validação concluída, o DocZ busca um novo documento elegível para conferência.</p><p>Para garantir a integridade do processo, um mesmo documento não pode ser disponibilizado simultaneamente para mais de um usuário. Enquanto estiver em validação, o documento permanece reservado ao usuário responsável pela atividade.</p></td></tr><tr><td><h5><strong>Histórico de Validações</strong></h5><p>Os documentos já validados são exibidos na grade inferior da tela, permitindo consultas e revisões posteriores.</p><p>Quando necessário, o usuário poderá utilizar a ação <strong>Editar</strong> para reabrir um documento validado e realizar ajustes nos metadados, mantendo a flexibilidade operacional do processo.</p></td></tr></tbody></table>
 
-### <mark style="color:red;">Preenchimento automático da origem do documento</mark>
-
-{% hint style="info" %}
-<mark style="color:red;">**Requisitos para preenchimento automático**</mark>
-
-* <mark style="color:red;">O usuário precisa ter autorização para indexar documentos no projeto.</mark>
-* <mark style="color:red;">O campo de origem deve estar habilitado e configurado no formulário de indexação para utilizar a origem da caixa.</mark>
-* <mark style="color:red;">O valor de origem deve estar cadastrado na caixa correspondente ao código informado.</mark>
-{% endhint %}
-
-<mark style="color:red;">O campo Origem do documento pode ser preenchido automaticamente com a origem cadastrada na caixa durante a indexação.</mark>
-
-<mark style="color:red;">Para utilizar o recurso, o campo Origem precisa estar habilitado e a opção Preencher origem do documento com a origem da caixa deve estar ativa nas configurações do projeto.</mark>
-
-1. <mark style="color:red;">Inicie a indexação do documento.</mark>
-2. <mark style="color:red;">Faça a bipagem do código da caixa no fluxo de indexação.</mark>
-3. <mark style="color:red;">Confira a informação de origem recuperada da caixa e exibida no campo do documento antes de finalizar.</mark>
-
-<mark style="color:red;">Quando a configuração não estiver habilitada, siga o procedimento de preenchimento previsto pelo projeto.</mark>
-
-<mark style="color:red;">A interface de indexação também recebeu melhorias na tradução dos controles de pesquisa e paginação, na apresentação das imagens e no avanço automático para o próximo documento pendente da caixa. Confira o objeto apresentado antes de prosseguir com a próxima indexação.</mark>
+### Mais informações:
 
 <details>
 
-<summary>[novo] Por que o campo Origem não foi preenchido?</summary>
+<summary>Preenchimento automático da origem do documento</summary>
+
+{% hint style="info" %}
+**Requisitos para preenchimento automático**
+
+* O usuário precisa ter autorização para indexar documentos no projeto.
+* O campo de origem deve estar habilitado e configurado no formulário de indexação para utilizar a origem da caixa.
+* O valor de origem deve estar cadastrado na caixa correspondente ao código informado.
+{% endhint %}
+
+O campo Origem do documento pode ser preenchido automaticamente com a origem cadastrada na caixa durante a indexação.
+
+Para utilizar o recurso, o campo Origem precisa estar habilitado e a opção Preencher origem do documento com a origem da caixa deve estar ativa nas configurações do projeto.
+
+1. Inicie a indexação do documento.
+2. Faça a bipagem do código da caixa no fluxo de indexação.
+3. Confira a informação de origem recuperada da caixa e exibida no campo do documento antes de finalizar.
+
+Quando a configuração não estiver habilitada, siga o procedimento de preenchimento previsto pelo projeto.
+
+A interface de indexação também recebeu melhorias na tradução dos controles de pesquisa e paginação, na apresentação das imagens e no avanço automático para o próximo documento pendente da caixa. Confira o objeto apresentado antes de prosseguir com a próxima indexação.
+
+</details>
+
+<details>
+
+<summary>Por que o campo Origem não foi preenchido?</summary>
 
 <mark style="color:red;">Confira se o código da caixa corresponde ao documento que está sendo indexado, se a caixa possui a informação Origem e se o formulário está configurado para recuperar esse valor. Se não estiver, siga o preenchimento previsto no projeto e solicite a conferência da configuração ao responsável.</mark>
 
@@ -100,7 +106,7 @@ Após selecionar **Validar Indexação**, o sistema salva as informações e dis
 
 <details>
 
-<summary>[novo] O preenchimento automático dispensa a conferência?</summary>
+<summary>O preenchimento automático dispensa a conferência?</summary>
 
 <mark style="color:red;">Não. O valor recuperado da caixa deve ser conferido antes de salvar, assim como os demais metadados do formulário. Campos obrigatórios continuam sujeitos às regras de preenchimento e validação do projeto.</mark>
 
@@ -108,12 +114,12 @@ Após selecionar **Validar Indexação**, o sistema salva as informações e dis
 
 <details>
 
-<summary>[novo] Por que apareceu outro documento após concluir?</summary>
+<summary>Por que apareceu outro documento após concluir?</summary>
 
 <mark style="color:red;">Quando o avanço automático se aplicar, o sistema apresenta o próximo documento pendente da caixa. Confirme o identificador do objeto e a imagem exibida antes de iniciar a nova indexação, para evitar preencher dados no registro errado.</mark>
 
 </details>
 
-<mark style="color:red;">\[Revisão editorial: atualizar capturas do formulário e controles de navegação, validando o comportamento de avanço automático no projeto.]</mark>
+&#x20;
 
 <a href="./#acoes-disponiveis-localizadas-acima-da-grade-projeto" class="button secondary" data-icon="circle-left">Voltar</a>

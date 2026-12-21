@@ -31,17 +31,17 @@ Os filtros disponíveis são:
 * **Usuário**: filtra as importações realizadas por um usuário específico.
 * **Status da Importação**: filtra as importações conforme o status (Processando, Concluída ou Erro).
 
-<figure><img src="../../.gitbook/assets/image (5) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (5) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
-Após preencher os filtros desejados, clique no botão <img src="../../.gitbook/assets/image (6) (1) (1) (1) (1).png" alt="" data-size="line">.
+Após preencher os filtros desejados, clique no botão <img src="../../.gitbook/assets/image (6) (1) (1) (1) (1) (1).png" alt="" data-size="line">.
 {% endstep %}
 
 {% step %}
 Abaixo dos filtros, será exibida a **listagem com o histórico completo das importações realizadas**, conforme os critérios informados.
 
-<figure><img src="../../.gitbook/assets/image (7) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (7) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

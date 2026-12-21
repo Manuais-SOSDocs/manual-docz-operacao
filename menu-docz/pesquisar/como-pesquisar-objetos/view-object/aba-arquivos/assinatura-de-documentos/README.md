@@ -8,12 +8,13 @@ description: >-
 # Assinatura de documentos
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões conforme o tipo de assinatura**</mark>
+**Permissões conforme o tipo de assinatura**
 
-* <mark style="color:red;">**Realizar Assinatura em Arquivos**</mark><mark style="color:red;">: autorização de assinatura, respeitando as modalidades concedidas.</mark>
-* <mark style="color:red;">**Realizar Chancela no Arquivo**</mark><mark style="color:red;">: aplicar chancela;</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Arquivos**</mark><mark style="color:red;">: assinar com certificado do usuário.</mark>
-* <mark style="color:red;">Para operações em lote, use a autorização correspondente:</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Chancela em Documentos em Lote**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Assinatura com Certificado de Usuário em Lote**</mark><mark style="color:red;">.</mark>
-* <mark style="color:red;">Ter acesso aos arquivos; quando utilizar certificado pessoal, ele deve estar válido e disponível no perfil.</mark>
+* **Realizar Assinatura em Arquivos**: autorização de assinatura, respeitando as modalidades concedidas.
+* **Realizar Chancela no Arquivo**: aplicar chancela; **Realizar Assinatura com Certificado de Usuário em Arquivos**: assinar com certificado do usuário.
+* Para operações em lote, use a autorização correspondente: **Realizar Chancela em Documentos em Lote** ou **Realizar Assinatura com Certificado de Usuário em Lote**.
+* Ter acesso aos arquivos; quando utilizar certificado pessoal, ele deve estar válido e disponível no perfil.
+* O parâmetro em projeto deverá estar configurado.
 {% endhint %}
 
 ##### ℹ️Diferença entre Chancela e Assinatura com Certificado Digital
@@ -209,29 +210,29 @@ Nesse modelo, é definido um fluxo operacional no qual, ao atingir uma etapa pre
 
 </details>
 
-### <mark style="color:red;">Identificação do certificado na mensagem de confirmação</mark>
+### Identificação do certificado na mensagem de confirmação
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisito de acesso**</mark>
+**Requisito de acesso**
 
-<mark style="color:red;">A permissão para realizar assinatura em arquivos e as autorizações específicas da modalidade escolhida devem estar concedidas. O acesso a uma modalidade não habilita automaticamente as demais.</mark>
+A permissão para realizar assinatura em arquivos e as autorizações específicas da modalidade escolhida devem estar concedidas. O acesso a uma modalidade não habilita automaticamente as demais.
 {% endhint %}
 
-<mark style="color:red;">Na confirmação de assinatura com certificado digital, a mensagem apresenta a identificação Certificado do usuário. Confira o certificado utilizado e os dados do documento antes de confirmar a assinatura.</mark>
+Na confirmação de assinatura com certificado digital, a mensagem apresenta a identificação Certificado do usuário. Confira o certificado utilizado e os dados do documento antes de confirmar a assinatura.
 
 <details>
 
-<summary>[novo] Por que a opção de assinatura não aparece?</summary>
+<summary>Por que a opção de assinatura não aparece?</summary>
 
-<mark style="color:red;">Confira a autorização para assinar arquivos e, se for o caso, a permissão específica de assinatura em lote. Também é necessário ter acesso ao arquivo que será assinado.</mark>
+Confira a autorização para assinar arquivos e, se for o caso, a permissão específica de assinatura em lote. Também é necessário ter acesso ao arquivo que será assinado.
 
 </details>
 
 <details>
 
-<summary>[novo] O que significa Certificado do usuário?</summary>
+<summary>O que significa Certificado do usuário?</summary>
 
-<mark style="color:red;">É a identificação apresentada na confirmação da assinatura com certificado digital. Verifique o certificado que será utilizado e o documento selecionado antes de concluir. Se o certificado exigido pela modalidade não estiver disponível ou não for possível validá-lo, não prossiga até conferir o recurso e a autorização. A assinatura automatizada segue uma configuração própria.</mark>
+É a identificação apresentada na confirmação da assinatura com certificado digital. Verifique o certificado que será utilizado e o documento selecionado antes de concluir. Se o certificado exigido pela modalidade não estiver disponível ou não for possível validá-lo, não prossiga até conferir o recurso e a autorização. A assinatura automatizada segue uma configuração própria.
 
 </details>
 
