@@ -1,20 +1,21 @@
 # Espelho de caixa
 
+{% hint style="info" %}
+**Requisitos de acesso**
+
+* Possuir **Administrador** ou **Configurar Espelho Personalizado**.
+* Ter autorização no projeto em que o espelho será criado ou editado.
+{% endhint %}
+
 A funcionalidade **Espelhos de Caixa** permite criar modelos personalizados para visualização e impressão das informações das caixas arquivadas no DocZ.
 
 Por meio dessa funcionalidade, o administrador pode definir quais campos serão exibidos no espelho, como as informações serão organizadas e quais elementos visuais farão parte da impressão, sem necessidade de desenvolvimento ou customizações técnicas.
 
 Cada projeto pode possuir seus próprios espelhos, adaptados às necessidades operacionais e aos padrões exigidos pelo cliente.
 
-{% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+<details>
 
-* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Configurar Espelho Personalizado**</mark><mark style="color:red;">.</mark>
-* <mark style="color:red;">Ter autorização no projeto em que o espelho será criado ou editado.</mark>
-{% endhint %}
-
-{% hint style="info" %}
-**O que é um Espelho de Caixa?**
+<summary><strong>O que é um Espelho de Caixa?</strong></summary>
 
 O espelho é um modelo visual utilizado para apresentar informações de identificação e classificação de uma caixa arquivística.
 
@@ -28,9 +29,10 @@ Ele pode conter informações como:
 * Ano inicial e final;
 * Campos personalizados do projeto;
 * Logo da instituição.
-{% endhint %}
 
-![](https://manualsosdocs.gitbook.io/adm-docz/~gitbook/image?url=https%3A%2F%2F2165951091-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FH2zBMzYHjbRsfnTeRGr3%252Fuploads%252Fffgm93kzghFiJ41ha8yZ%252Fimage.png%3Falt%3Dmedia%26token%3Dfbaac583-7249-4774-9534-5eac5dda6842\&width=768\&dpr=3\&quality=100\&sign=e2cb8a24\&sv=2)
+</details>
+
+<figure><img src="../../.gitbook/assets/image (690).png" alt=""><figcaption></figcaption></figure>
 
 #### Como Criar um Espelho de Caixa
 
@@ -41,22 +43,18 @@ Acesse:
 **Projetos → Selecione o Projeto → Espelhos de Caixa**
 
 A tela exibirá os espelhos já cadastrados para o projeto.
-
-![](https://manualsosdocs.gitbook.io/adm-docz/~gitbook/image?url=https%3A%2F%2F2165951091-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FH2zBMzYHjbRsfnTeRGr3%252Fuploads%252FSSLDA779a4AWFXYS5pgJ%252Fimage.png%3Falt%3Dmedia%26token%3Db265e88d-1a06-4429-89d0-9dc3ea687afd\&width=768\&dpr=3\&quality=100\&sign=acddf3cc\&sv=2)
 {% endstep %}
 
 {% step %}
 Clique em **Novo**.
 
 O sistema abrirá a tela de configuração do espelho.
-
-![](https://manualsosdocs.gitbook.io/adm-docz/~gitbook/image?url=https%3A%2F%2F2165951091-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FH2zBMzYHjbRsfnTeRGr3%252Fuploads%252Fr8uU0Zik9WVPmF9uuQwP%252Fimage.png%3Falt%3Dmedia%26token%3D57c7aafc-9825-4e56-828e-c4d903a4dce4\&width=768\&dpr=3\&quality=100\&sign=642f9626\&sv=2)
 {% endstep %}
 
 {% step %}
 No bloco **Bloco Superior**, informe:
 
-![](https://manualsosdocs.gitbook.io/adm-docz/~gitbook/image?url=https%3A%2F%2F2165951091-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FH2zBMzYHjbRsfnTeRGr3%252Fuploads%252FXBMuXfVjmlQPScjzFva6%252Fimage.png%3Falt%3Dmedia%26token%3Deef9ff8d-73be-4cc9-a42e-3164af0b6b1c\&width=768\&dpr=3\&quality=100\&sign=4d7cb2d7\&sv=2)
+<figure><img src="../../.gitbook/assets/image (691).png" alt=""><figcaption></figcaption></figure>
 
 **Nome do Espelho**
 
@@ -124,12 +122,6 @@ Após concluir as configurações:
 O espelho ficará disponível para utilização nas impressões e consultas do projeto.
 {% endhint %}
 
-> **Dica:** Antes de disponibilizar um novo espelho para uso operacional, gere uma impressão de teste para validar:
->
-> * Posicionamento dos campos;
-> * Legibilidade das informações;
-> * Exibição da logo;
-> * Código de barras;
-> * Informações de temporalidade.
+> A impressão dos espelhos personalizados pode ser realizada no DocZ, acessando o seguinte caminho: **Menu → Pesquisar →** [**Espelhos Personalizados**](../pesquisar/espelho-personalizado.md).
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

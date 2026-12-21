@@ -103,10 +103,10 @@ A funcionalidade disponibiliza um ícone de notificações na barra superior do 
 <summary><img src="../.gitbook/assets/image (498).png" alt=""> <strong>Componentes</strong></summary>
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de uso dos componentes**</mark>
+**Requisitos de uso dos componentes**
 
-* <mark style="color:red;">**Acesso via Aplicativo Android**</mark><mark style="color:red;">: permite utilizar o aplicativo oficial DocZ em um dispositivo Android.</mark>
-* <mark style="color:red;">**Imprimir Etiqueta de Usuário**</mark><mark style="color:red;">: permite gerar e imprimir etiquetas vinculadas ao usuário.</mark>
+* **Acesso via Aplicativo Android**: permite utilizar o aplicativo oficial DocZ em um dispositivo Android.
+* **Imprimir Etiqueta de Usuário**: permite gerar e imprimir etiquetas vinculadas ao usuário.
 {% endhint %}
 
 Os links abaixo permitem baixar os aplicativos utilizados pelo Grupo SOSDocs:
@@ -141,9 +141,9 @@ Essa funcionalidade mantém o usuário **informado sobre as mudanças recentes**
 <summary><img src="../.gitbook/assets/image (500).png" alt="" data-size="line"> <strong>Lotes Pendentes de Aprovação</strong></summary>
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos para o alerta**</mark>
+**Requisitos para o alerta**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Avaliar Lotes**</mark><mark style="color:red;">. O alerta depende da configuração de aprovação do projeto e da existência de lotes aguardando aprovação.</mark>
+Possuir **Avaliar Lotes**. O alerta depende da configuração de aprovação do projeto e da existência de lotes aguardando aprovação.
 {% endhint %}
 
 Usuários que possuem a permissão <mark style="color:red;">**Avaliar Lotes**</mark> agora recebem um **alerta em pop-up** ao acessar o sistema, sempre que existirem lotes com o status **“Aguardando Aprovação”**.
@@ -174,9 +174,9 @@ Utilize os filtros para visualizar estatísticas de solicitações com base em:
 ### <img src="../.gitbook/assets/Gráficos.png" alt="" data-size="line"> Gráficos do Painel Inicial
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisito de acesso ao Painel Inicial**</mark>
+**Requisito de acesso ao Painel Inicial**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Painel**</mark> <mark style="color:red;"></mark><mark style="color:red;">para acessar os indicadores e gráficos do Painel Inicial.</mark>
+Possuir **Visualizar Painel** para acessar os indicadores e gráficos do Painel Inicial.
 {% endhint %}
 
 Assim que você acessa o sistema, é direcionado ao Painel Inicial do DocZ.\

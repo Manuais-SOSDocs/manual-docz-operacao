@@ -7,10 +7,10 @@ tags:
 # Formulários
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos para configurar formulários**</mark>
+**Requisitos para configurar formulários**
 
-* <mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Criar Formulários dos Projetos**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a configuração de formulários de indexação. Para a manutenção de Campos e Forms, é necessário observar a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar**</mark> <mark style="color:red;"></mark><mark style="color:red;">no projeto autorizado, quando aplicável ao perfil.</mark>
-* <mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Indexador**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite editar os metadados dos objetos, e não alterar a configuração dos formulários.</mark>
+* A permissão **Criar Formulários dos Projetos** habilita a configuração de formulários de indexação. Para a manutenção de Campos e Forms, é necessário observar a regra **Gerenciar** no projeto autorizado, quando aplicável ao perfil.
+* A permissão **Indexador** permite editar os metadados dos objetos, e não alterar a configuração dos formulários.
 {% endhint %}
 
 O botão **“Formulários”** direciona o usuário para a página de **Formulários de Indexação**, onde são definidos os metadados do projeto.
@@ -19,14 +19,12 @@ Nesta seção, é possível **criar, editar e gerenciar formulários** utilizado
 
 Cada formulário representa um **modelo de informações estruturadas**, que auxilia o sistema na **localização, classificação e recuperação eficiente** dos documentos, garantindo **organização e rastreabilidade** no processo de gestão.
 
-{% hint style="info" %}
-**⚙️ Indexação de Arquivos com Campos Fixos**
-
-Agora é possível **configurar metadados fixos por projeto**, permitindo que determinados campos sejam **preenchidos diretamente na configuração do projeto**.\
-Esses metadados permanecem padronizados para todos os formulários vinculados, garantindo **uniformidade e rastreabilidade** nas indexações.
-
-Além disso, os dados configurados como fixos passam a integrar o **relatório analítico de arquivos**, ampliando a **visão gerencial** sobre o acervo e facilitando o controle das informações indexadas.
-{% endhint %}
+> **⚙️ Indexação de Arquivos com Campos Fixos**
+>
+> Agora é possível **configurar metadados fixos por projeto**, permitindo que determinados campos sejam **preenchidos diretamente na configuração do projeto**.\
+> Esses metadados permanecem padronizados para todos os formulários vinculados, garantindo **uniformidade e rastreabilidade** nas indexações.
+>
+> Além disso, os dados configurados como fixos passam a integrar o **relatório analítico de arquivos**, ampliando a **visão gerencial** sobre o acervo e facilitando o controle das informações indexadas.
 
 <figure><img src="../../.gitbook/assets/image (3).avif" alt=""><figcaption></figcaption></figure>
 

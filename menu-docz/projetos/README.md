@@ -6,9 +6,9 @@ icon: folder-open
 # PROJETOS
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso aos projetos**</mark>
+**Requisitos de acesso aos projetos**
 
-<mark style="color:red;">Para gerenciar as configurações do projeto, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Pode Gerenciar Projetos dos Clientes**</mark><mark style="color:red;">. Para usuários não administradores, a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar**</mark> <mark style="color:red;"></mark><mark style="color:red;">deve estar concedida no próprio projeto.</mark>
+Para gerenciar as configurações do projeto, o usuário deverá possuir as permissões **Administrador** ou **Pode Gerenciar Projetos dos Clientes**. Para usuários não administradores, a regra **Gerenciar** deve estar concedida no próprio projeto.
 {% endhint %}
 
 A interface está dividida em **duas seções principais:**
@@ -76,9 +76,9 @@ Também estão disponíveis ações para **inativar** regras conforme a necessid
 <summary><img src="../../.gitbook/assets/image (281).png" alt="" data-size="line"> <strong>Permissão de Acesso</strong></summary>
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões necessárias**</mark>
+**Permissões necessárias**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Pode Gerenciar Projetos dos Clientes**</mark><mark style="color:red;">. Para usuários não administradores, a regra</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar**</mark> <mark style="color:red;"></mark><mark style="color:red;">deve estar concedida no próprio projeto.</mark>
+Possuir **Administrador** ou **Pode Gerenciar Projetos dos Clientes**. Para usuários não administradores, a regra **Gerenciar** deve estar concedida no próprio projeto.
 {% endhint %}
 
 A tela **“Demonstração”** permite gerenciar quais usuários têm permissão para acessar e visualizar um projeto específico. A interface é dividida em **duas seções interativas principais**:
@@ -149,7 +149,7 @@ Exibe todos os grupos e usuários adicionados, permitindo **visualização e con
 Esta tela permite que usuários com as devidas permissões **visualizem e editem projetos existentes**.
 
 {% hint style="info" %}
-Para aprender como cadastrar e editar um projeto, [**clique aqui**](/broken/pages/T2lFblRnmenjnUYBbjyM).
+Para aprender como cadastrar e editar um projeto, [**clique aqui**](como-cadastrar-e-editar-projetos..md).
 {% endhint %}
 
 <figure><img src="../../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
@@ -161,9 +161,9 @@ Para aprender como cadastrar e editar um projeto, [**clique aqui**](/broken/page
 <summary><img src="../../.gitbook/assets/image (287).png" alt="" data-size="line"> <strong>Excluir Projeto</strong></summary>
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissão necessária para exclusão**</mark>
+**Permissão necessária para exclusão**
 
-<mark style="color:red;">Somente o</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">pode concluir a exclusão do projeto. O envio do pedido de autorização não significa que o projeto já foi excluído.</mark>
+Somente o **Administrador** pode concluir a exclusão do projeto. O envio do pedido de autorização não significa que o projeto já foi excluído.
 {% endhint %}
 
 Ao clicar no ícone **“X”** para excluir um projeto, o sistema **não realiza a exclusão imediata**.\

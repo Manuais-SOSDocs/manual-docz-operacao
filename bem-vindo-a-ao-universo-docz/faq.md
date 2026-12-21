@@ -142,6 +142,28 @@ Antes de realizar alterações em campos utilizados pelo acervo documental, reco
 
 </details>
 
+<details>
+
+<summary>Por que consigo editar um projeto, mas não outro?</summary>
+
+As autorizações são definidas por projeto. A regra Gerenciar de um projeto não permite alterar automaticamente os demais. Sem a autorização correspondente, o usuário pode consultar informações disponíveis, mas não editar parâmetros, campos ou formulários.
+
+{% hint style="info" %}
+Para mais informações acione o suporte do grupo SOSDOCS
+{% endhint %}
+
+</details>
+
+<details>
+
+<summary>O que acontece ao alterar um parâmetro?</summary>
+
+Parâmetros determinam como determinadas ações funcionam naquele projeto.
+
+_Por exemplo, exigir justificativa ao alterar objetos faz com que o usuário precise informar a razão da mudança quando a regra se aplicar. Confirme com o responsável antes de salvar, pois a alteração pode afetar a operação de outros usuários._
+
+</details>
+
 #### **📂 Pesquisa e Consulta**
 
 <details>
