@@ -5,10 +5,9 @@ A aba **Adicionar** é utilizada para incluir novos arquivos no objeto. Por meio
 Os arquivos podem ser adicionados selecionando-os manualmente no computador ou por meio do recurso de arrastar e soltar (drag and drop). Após a conclusão do upload, os arquivos passam a ficar disponíveis na aba **Arquivos**, onde poderão ser visualizados e gerenciados conforme as permissões do usuário.
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">Possuir a permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Upload**</mark><mark style="color:red;">, que permite adicionar arquivos ao objeto, e ter acesso ao documento ou caixa de destino.</mark>
-* <mark style="color:red;">O botão Adicionar Arquivos é a ação de inclusão; o cadastro da permissão é apresentado como Realizar Upload na página de permissões.</mark>
+* Possuir a permissão **Realizar Upload**, que permite adicionar arquivos ao objeto.
 {% endhint %}
 
 <figure><img src="../../../../.gitbook/assets/image (562).png" alt=""><figcaption></figcaption></figure>

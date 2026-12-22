@@ -25,10 +25,10 @@ layout:
 # Todas as Solicitações
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões de consulta e atendimento**</mark>
+**Permissões de consulta e atendimento**
 
-* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">para consultar as solicitações autorizadas. Essa permissão também habilita o cancelamento, quando cabível.</mark>
-* <mark style="color:red;">Para atender uma O.S., possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Guarda**</mark> <mark style="color:red;"></mark><mark style="color:red;">e estar atribuído como responsável pelo atendimento.</mark>
+* Possuir **Visualizar Solicitação** para consultar as solicitações autorizadas. Essa permissão também habilita o cancelamento, quando cabível.
+* Para atender uma O.S., possuir **Guarda** e estar atribuído como responsável pelo atendimento.
 {% endhint %}
 
 Essa tela permite visualizar, filtrar e acompanhar todas as solicitações registradas no sistema, com informações detalhadas sobre tipo, status, solicitante, SLA e tempo decorrido.
@@ -113,11 +113,11 @@ Permitir o gerenciamento individual dos itens de uma O.S., com ações de atribu
 
 * **Doc. Principal:** identifica se o item é o **documento principal** dentro do conjunto de objetos solicitados.
 
-***
-
 ##### 🟦 **Ações Disponíveis**
 
-<table><thead><tr><th width="221">Botão</th><th>Função</th></tr></thead><tbody><tr><td><img src="../../.gitbook/assets/image (13) (1) (1) (1).png" alt="" data-size="original"></td><td>Cancelar o objeto da O.S.</td></tr><tr><td><img src="../../.gitbook/assets/image (14) (1) (1) (1).png" alt="" data-size="original"></td><td>Para visualizar o objeto da O.S.</td></tr><tr><td><strong>IMPRIMIR LOCALIZAÇÃO GRID</strong></td><td>Gera O.S. digital com a localização do item.</td></tr><tr><td><strong>IMPRIMIR LOCALIZAÇÃO</strong></td><td>Gera O.S. digital com a localização do item.</td></tr><tr><td><strong>ALTERAR ATRIBUIÇÃO DA O.S.</strong></td><td>Permite designar ou redirecionar a O.S. para um usuário interno responsável pelo atendimento.</td></tr><tr><td><strong>IMPRIMIR O.S.</strong></td><td>Faz o download automático da versão digital da O.S.</td></tr><tr><td><strong>DESTINATÁRIOS O.S.</strong></td><td>Adiciona ou consulta os destinatários da O.S. — pessoas que receberão o token e podem acompanhar o andamento da solicitação.</td></tr><tr><td><strong>ACOMPANHAR TRANSPORTE</strong></td><td>Redireciona para a aba de transporte, onde é possível acompanhar a movimentação dos itens.</td></tr><tr><td><strong>EXPORTAR ARQUIVOS DE DESTINAÇÃO</strong></td><td><p>A funcionalidade permite gerar um pacote contendo os arquivos vinculados às Ordens de Serviço de <strong>Expurgo</strong>, <strong>Recolhimento</strong> e <strong>Saída Definitiva</strong>.</p><ul><li><em>O sistema encaminhará a solicitação para processamento na <strong>Central de Downloads</strong>.</em></li></ul></td></tr><tr><td><strong>VOLTAR</strong></td><td>Fecha a janela pop-up e retorna à tela anterior.</td></tr></tbody></table>
+<table><thead><tr><th width="221">Botão</th><th>Função</th></tr></thead><tbody><tr><td><img src="../../.gitbook/assets/image (13) (1) (1) (1).png" alt="" data-size="original"></td><td>Cancelar o objeto da O.S.</td></tr><tr><td><img src="../../.gitbook/assets/image (14) (1) (1) (1).png" alt="" data-size="original"></td><td>Para visualizar o objeto da O.S.</td></tr><tr><td><img src="../../.gitbook/assets/image (706).png" alt="" data-size="original"></td><td>Fecha a janela pop-up e retorna à tela anterior.</td></tr></tbody></table>
+
+#### Para consultar a descrição e as orientações de uso das demais ações disponíveis, [**clique aqui**](todas-as-solicitacoes.md#mais-informacoes-sobre-solicitacoes).
 
 </details>
 
@@ -238,9 +238,94 @@ O cliente (ou destinatário final) recebe um **código de validação por e-mail
 
 </details>
 
+#### Mais informações sobre Solicitações:
+
+<figure><img src="../../.gitbook/assets/image (695).png" alt=""><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+**Disponibilidade das ações**
+
+A disponibilidade dos botões pode variar conforme a modalidade da solicitação, seu status, as configurações do cliente e as permissões concedidas ao usuário.
+{% endhint %}
+
 <details>
 
-<summary>Exportação de Arquivos de Destinação</summary>
+<summary><strong>Inclusão de objetos em uma O.S. de empréstimo "ABERTA" -</strong> <img src="../../.gitbook/assets/image (696).png" alt=""></summary>
+
+{% hint style="info" %}
+**Requisitos de acesso**
+
+* O usuário possuir a permissão Guarda ou Realizar Solicitação.
+* O cliente deve ter o parâmetro Permitir Inclusão de Objetos em O.S Após Abertura habilitado em configurações no Projeto.
+* A solicitação deve ser da modalidade Empréstimo e estar ABERTA ou EM ATENDIMENTO.
+{% endhint %}
+
+<figure><img src="../../.gitbook/assets/image (694).png" alt=""><figcaption></figcaption></figure>
+
+É possível adicionar um novo objeto a uma ordem de serviço de empréstimo já existente, desde que a solicitação esteja aberta ou em atendimento e a funcionalidade tenha sido habilitada para o cliente e para o perfil autorizado.
+
+1. Localize a O.S. de empréstimo e abra a sua visualização.
+2. Na seção Itens da O.S., selecione Adicionar Objeto, quando a opção estiver disponível.
+3. Localize e selecione o objeto arquivado que deseja incluir na solicitação.
+4. Confirme a inclusão e confira a lista de objetos da O.S.
+
+O objeto precisa estar no status ARQUIVADO e não pode já estar vinculado à mesma ordem de serviço. O sistema não permite confirmar sem selecionar um objeto elegível. A inclusão é registrada no histórico da solicitação.
+
+Se a ação não estiver disponível, verifique o tipo e a situação da O.S., o parâmetro do cliente e a permissão atribuída ao usuário. Solicitações finalizadas ou canceladas não são elegíveis para esse procedimento.
+
+</details>
+
+<details>
+
+<summary><strong>Inclusão de Destinatários após O.S aberta e/ou em atendimento -</strong> <img src="../../.gitbook/assets/image (697).png" alt=""></summary>
+
+Permite consultar, incluir ou gerenciar os destinatários associados à Ordem de Serviço, responsáveis pelo recebimento das comunicações e do token, quando aplicável.
+
+<figure><img src="../../.gitbook/assets/image (699).png" alt=""><figcaption></figcaption></figure>
+
+</details>
+
+<details>
+
+<summary><strong>Impressão de Localização -</strong> <img src="../../.gitbook/assets/image (700).png" alt=""></summary>
+
+Gera um documento para impressão contendo as informações de localização física dos objetos vinculados à O.S.
+
+<figure><img src="../../.gitbook/assets/image (701).png" alt=""><figcaption></figcaption></figure>
+
+</details>
+
+<details>
+
+<summary><strong>Alterar atribuição de colaborador no atendimento -</strong> <img src="../../.gitbook/assets/image (702).png" alt="" data-size="original"></summary>
+
+Permite atribuir ou redirecionar a Ordem de Serviço para outro usuário interno responsável pelo atendimento da solicitação.
+
+</details>
+
+<details>
+
+<summary><strong>Para imprimir a O.S. -</strong> <img src="../../.gitbook/assets/image (703).png" alt=""></summary>
+
+Realiza o download da Ordem de Serviço em formato PDF, permitindo sua consulta ou impressão.
+
+</details>
+
+<details>
+
+<summary><strong>Para consegir acompanhar o transporte -</strong> <img src="../../.gitbook/assets/image (704).png" alt="" data-size="original"></summary>
+
+Permite acompanhar a movimentação e a localização do transporte vinculado à Ordem de Serviço, podendo compartilhar o link de rastreamento, quando disponível.
+
+{% hint style="info" %}
+Para acessar a tela de acompanhamento, é necessário que a Ordem de Serviço esteja vinculada a um transporte do Grupo SOS DOCS. Caso não exista esse vínculo, não será possível acompanhar o transporte pelo sistema.
+{% endhint %}
+
+</details>
+
+<details>
+
+<summary><strong>Exportação de Arquivos de Destinação -</strong> <img src="../../.gitbook/assets/image (705).png" alt=""></summary>
 
 A funcionalidade **Exportação de Arquivos de Destinação** permite gerar um pacote contendo os arquivos vinculados às Ordens de Serviço de **Expurgo**, **Recolhimento** e **Saída Definitiva**.
 
@@ -344,31 +429,19 @@ O identificador do transporte é exibido como um link clicável, permitindo aces
 
 </details>
 
-### <mark style="color:red;">Inclusão de objetos em uma O.S. existente</mark>
-
-{% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
-
-* <mark style="color:red;">Possuir a permissão Guarda ou Realizar Solicitação.</mark>
-* <mark style="color:red;">O cliente deve ter o parâmetro Permitir Inclusão de Objetos em O.S Após Abertura habilitado em Configurações Gerais.</mark>
-* <mark style="color:red;">A solicitação deve ser da modalidade Empréstimo e estar ABERTA ou EM ATENDIMENTO.</mark>
-{% endhint %}
-
-<mark style="color:red;">Para ordens de serviço de empréstimo abertas ou em atendimento, a relação de objetos pode ser ampliada quando a funcionalidade estiver autorizada para o cliente e para o usuário. A inclusão depende da situação do objeto, não permite duplicidade e é registrada no histórico da ordem de serviço. Consulte os procedimentos em Solicitações Abertas e Solicitações em Andamento.</mark>
-
 <details>
 
-<summary>[novo] Consultar uma O.S. não significa poder alterá-la</summary>
+<summary>Consultar uma O.S. não significa poder alterá-la</summary>
 
-<mark style="color:red;">A tela de acompanhamento permite localizar solicitações autorizadas e consultar seu histórico. A permissão Visualizar Solicitação, isoladamente, não autoriza adicionar objetos. Para essa ação, acesse Itens da O.S. e confira os requisitos acima.</mark>
+A tela de acompanhamento permite localizar solicitações autorizadas e consultar seu histórico. A permissão Visualizar Solicitação, isoladamente, não autoriza adicionar objetos. Para essa ação, acesse Itens da O.S. e confira os requisitos acima.
 
 </details>
 
 <details>
 
-<summary>[novo] Como saber se o objeto foi incluído depois da abertura?</summary>
+<summary>Como saber se o objeto foi incluído depois da abertura?</summary>
 
-<mark style="color:red;">Consulte os itens e o histórico da mesma O.S. A inclusão registra o objeto, a pessoa responsável, data/hora e o status da solicitação naquele momento. Ela não cria uma nova O.S. nem altera automaticamente seu número ou seu status.</mark>
+Consulte os itens e o histórico da mesma O.S. A inclusão registra o objeto, a pessoa responsável, data/hora e o status da solicitação naquele momento. Ela não cria uma nova O.S. nem altera automaticamente seu número ou seu status.
 
 </details>
 

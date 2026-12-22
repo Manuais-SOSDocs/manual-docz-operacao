@@ -25,10 +25,10 @@ layout:
 # Solicitar O.S. Avulsa
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir O.S Avulsa**</mark> <mark style="color:red;"></mark><mark style="color:red;">e estar autorizado no cliente/projeto correspondente.</mark>
-* <mark style="color:red;">A O.S. avulsa é uma modalidade específica; a permissão geral de abrir solicitações não comprova acesso a essa ação.</mark>
+* Possuir **Emitir O.S Avulsa** e estar autorizado no cliente/projeto correspondente.
+* A O.S. avulsa é uma modalidade específica; a permissão geral de abrir solicitações não comprova acesso a essa ação.
 {% endhint %}
 
 Os usuários podem **gerar uma Ordem de Serviço fora do fluxo padrão**, utilizada quando **um objeto (caixa ou documento) não é localizado via pesquisa no sistema**.

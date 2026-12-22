@@ -25,9 +25,9 @@ layout:
 # Usuários
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">**Administrar Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite cadastrar, editar perfis e atribuir usuários a grupos.</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar Projetos Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite administrar os vínculos de acesso a projetos.</mark>
+**Administrar Usuários** permite cadastrar, editar perfis e atribuir usuários a grupos. **Gerenciar Projetos Usuários** permite administrar os vínculos de acesso a projetos.
 {% endhint %}
 
 Essa tela é usada para **visualizar, filtrar, editar e cadastrar usuários** do sistema.

@@ -25,9 +25,9 @@ layout:
 # Solicitar Implantação
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Solicitação de Implantação**</mark> <mark style="color:red;"></mark><mark style="color:red;">para criar a solicitação de implantação. Para consultar o andamento do pedido no menu Solicitações, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Solicitação**</mark><mark style="color:red;">.</mark>
+Possuir **Realizar Solicitação de Implantação** para criar a solicitação de implantação. Para consultar o andamento do pedido no menu Solicitações, possuir **Visualizar Solicitação**.
 {% endhint %}
 
 {% stepper %}

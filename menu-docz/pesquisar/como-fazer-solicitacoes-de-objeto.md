@@ -24,11 +24,11 @@ layout:
 # Como fazer solicitações de objeto?
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos para abrir uma solicitação**</mark>
+**Requisitos para abrir uma solicitação**
 
-* <mark style="color:red;">**Realizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite abrir pedidos pelo carrinho, como empréstimos e digitalizações.</mark>
-* <mark style="color:red;">**Realizar Solicitação de Implantação**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite criar solicitações de implantação pela opção própria.</mark>
-* <mark style="color:red;">**Visualizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite acompanhar solicitações.</mark>
+* **Realizar Solicitação** permite abrir pedidos pelo carrinho, como empréstimos e digitalizações.
+* **Realizar Solicitação de Implantação** permite criar solicitações de implantação pela opção própria.
+* **Visualizar Solicitação** permite acompanhar solicitações.
 {% endhint %}
 
 Por meio do painel de pesquisa de objetos, o usuário pode selecionar caixas ou documentos e abrir uma Ordem de Serviço (OS) conforme a ação desejada — como digitalização, empréstimos, devolução ou guarda.

@@ -5,11 +5,10 @@ icon: user-group
 # GESTÃO DE USUÁRIOS
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">**Administrar Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita o acesso à Gestão de Usuários.</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar Projetos Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite atribuir acesso aos projetos a usuários específicos.</mark>
-* <mark style="color:red;">Somente um</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">pode atribuir a permissão Administrador a outro usuário.</mark>
-* [<mark style="color:red;">Consulte a relação de permissões</mark>](usuarios/permissoes-do-usuario-no-sistema-docz.md)<mark style="color:red;">.</mark>
+* **Administrar Usuários** habilita o acesso à Gestão de Usuários. **Gerenciar Projetos Usuários** permite atribuir acesso aos projetos a usuários específicos.
+* Somente um **Administrador** pode atribuir a permissão Administrador a outro usuário.
 {% endhint %}
 
 O módulo **Gestão de Usuários** é responsável pelo controle de acesso ao DocZ, permitindo administrar usuários, grupos e permissões de forma centralizada.

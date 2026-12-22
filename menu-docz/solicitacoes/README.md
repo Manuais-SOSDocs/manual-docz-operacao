@@ -25,11 +25,11 @@ layout:
 # SOLICITAÇÕES
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">**Visualizar Solicitação**</mark><mark style="color:red;">: permite acessar o menu Solicitações e consultar os pedidos.</mark>
-* <mark style="color:red;">**Realizar Solicitação**</mark><mark style="color:red;">: permite abrir pedidos pelo carrinho;</mark> <mark style="color:red;"></mark><mark style="color:red;">**Guarda**</mark><mark style="color:red;">: habilita as atividades de atendimento operacional.</mark>
-* [<mark style="color:red;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md)<mark style="color:red;">.</mark>
+* **Visualizar Solicitação**: permite acessar o menu Solicitações e consultar os pedidos.
+* **Realizar Solicitação**: permite abrir pedidos pelo carrinho; **Guarda**: habilita as atividades de atendimento operacional.
+* [Consulte a relação de permissões](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md).
 {% endhint %}
 
 O módulo **Solicitações** é utilizado principalmente para acompanhamento, gerenciamento e controle das Ordens de Serviço (OS), além das funcionalidades específicas de **Solicitação de Implantação** e **Solicitação de Suprimentos**.

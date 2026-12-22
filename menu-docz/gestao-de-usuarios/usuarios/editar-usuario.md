@@ -7,10 +7,10 @@ icon: pen-field
 # Editar usuário
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos para editar usuários**</mark>
+**Requisitos para editar usuários**
 
-* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrar Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">para editar perfis existentes e atribuir usuários a grupos.</mark>
-* <mark style="color:red;">**Gerenciar Projetos Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite administrar vínculos de projetos. Somente um</mark> <mark style="color:red;"></mark><mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">pode conceder a permissão Administrador.</mark>
+* Possuir **Administrar Usuários** para editar perfis existentes e atribuir usuários a grupos.
+* **Gerenciar Projetos Usuários** permite administrar vínculos de projetos. Somente um **Administrador** pode conceder a permissão Administrador.
 {% endhint %}
 
 {% stepper %}
@@ -27,11 +27,7 @@ Na aba **Dados**, ajuste nome, e-mail ou clique em **Gerar nova senha** para env
 {% step %}
 Na aba **Permissões**, selecione os privilégios desejados. Você também pode inativar o usuário ou gerar uma nova senha provisória. Por fim, clique em **Salvar**.
 
-<figure><img src="../../../.gitbook/assets/image (474).png" alt=""><figcaption></figcaption></figure>
-
-<p align="center"><strong>--------------------------------— AÇÕES DISPONIVEIS —---------------------------------</strong></p>
-
-<figure><img src="../../../.gitbook/assets/image (362).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (693).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -59,5 +55,13 @@ Habilite a **integração SmartDocs ↔ DocZ** para que o usuário participe do 
 {% hint style="success" %}
 **Pronto!** O usuário está atualizado para acessar o sistema conforme as especificações definidos.
 {% endhint %}
+
+<p align="center"><strong>--------------------------------— AÇÕES DISPONIVEIS —---------------------------------</strong></p>
+
+<figure><img src="../../../.gitbook/assets/image (362).png" alt=""><figcaption></figcaption></figure>
+
+
+
+
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

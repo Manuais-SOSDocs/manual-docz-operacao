@@ -1,5 +1,11 @@
 # Aba - Versões
 
+{% hint style="info" %}
+**Requisitos de acesso**
+
+Possuir acesso ao objeto e autorização para visualizar seu histórico. O parâmetro Visualizar Versões deve estar habilitado no projeto. A consulta não concede automaticamente permissão para restaurar uma versão.
+{% endhint %}
+
 A aba **Versões** permite acompanhar todo o histórico de alterações realizadas no objeto, garantindo rastreabilidade, transparência e controle sobre as modificações efetuadas ao longo do seu ciclo de vida.
 
 Cada alteração registrada gera uma nova versão, permitindo consultar quando a modificação ocorreu, quem a realizou e quais informações foram alteradas.
@@ -56,31 +62,25 @@ O histórico de versões é utilizado para registrar alterações realizadas man
 
 > Importante: o versionamento preserva o histórico das informações do objeto, permitindo consultar alterações realizadas ao longo do tempo e garantindo conformidade com requisitos de auditoria e rastreabilidade documental.
 
-### <mark style="color:red;">Histórico de mudanças da Etapa Documental</mark>
+### Histórico de mudanças da Etapa Documental
 
-{% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+O metadado Etapa Documental é apresentado no histórico da aba Versões, junto aos demais campos alterados. Ao consultar ou comparar versões de um objeto, verifique a alteração da etapa e as demais informações registradas na versão correspondente, como data e usuário, quando disponíveis.
 
-<mark style="color:red;">Possuir acesso ao objeto e autorização para visualizar seu histórico. O parâmetro Visualizar Versões deve estar habilitado no projeto. A consulta não concede automaticamente permissão para restaurar uma versão.</mark>
-{% endhint %}
-
-<mark style="color:red;">O metadado Etapa Documental é apresentado no histórico da aba Versões, junto aos demais campos alterados. Ao consultar ou comparar versões de um objeto, verifique a alteração da etapa e as demais informações registradas na versão correspondente, como data e usuário, quando disponíveis.</mark>
-
-<mark style="color:red;">A aba Versões permite rastrear alterações de metadados do objeto; o Dashboard do Sentinela oferece uma visão complementar das movimentações operacionais das esteiras monitoradas.</mark>
+A aba Versões permite rastrear alterações de metadados do objeto; o Dashboard do Sentinela oferece uma visão complementar das movimentações operacionais das esteiras monitoradas.
 
 <details>
 
-<summary>[novo] Por que a mudança de etapa aparece nas versões?</summary>
+<summary>Por que a mudança de etapa aparece nas versões?</summary>
 
-<mark style="color:red;">A etapa documental também é uma informação do objeto. Quando a alteração é registrada no histórico, é possível comparar os valores e conferir quando e por quem ocorreu a mudança. O histórico ajuda a compreender a situação anterior sem modificar o registro.</mark>
+A etapa documental também é uma informação do objeto. Quando a alteração é registrada no histórico, é possível comparar os valores e conferir quando e por quem ocorreu a mudança. O histórico ajuda a compreender a situação anterior sem modificar o registro.
 
 </details>
 
 <details>
 
-<summary>[novo] Versão do objeto ou versão do arquivo?</summary>
+<summary>Versão do objeto ou versão do arquivo?</summary>
 
-<mark style="color:red;">A aba Versões registra alterações das informações do objeto, como a etapa documental. As versões de arquivos digitais dizem respeito ao conteúdo dos arquivos. Para uma dúvida sobre movimentações de etapas e status monitorados, consulte também o Sentinela; uma consulta não substitui a outra.</mark>
+A aba Versões registra alterações das informações do objeto, como a etapa documental. As versões de arquivos digitais dizem respeito ao conteúdo dos arquivos.
 
 </details>
 

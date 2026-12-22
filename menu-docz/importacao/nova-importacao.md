@@ -8,9 +8,9 @@ description: >-
 # Nova importação
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Importar Objetos**</mark> <mark style="color:red;"></mark><mark style="color:red;">para executar a importação em massa de objetos documentais.</mark>
+Possuir **Importar Objetos** para executar a importação em massa de objetos documentais.
 {% endhint %}
 
 Esta tela permite realizar a importação em massa de metadados no DocZ, com a opção de aplicar automaticamente a classificação dos registros conforme regras previamente configuradas.

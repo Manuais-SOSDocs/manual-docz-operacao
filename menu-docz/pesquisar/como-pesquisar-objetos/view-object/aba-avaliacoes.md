@@ -1,5 +1,14 @@
 # Aba - Avaliações
 
+{% hint style="info" %}
+**Requisitos de acesso**
+
+**Permisssões:**
+
+* **Avaliar Lotes** habilita a funcionalidade Avaliação para revisão e validação de lotes.
+* **Aprovar Transferência** permite aprovar, reprovar ou liberar registros conforme o fluxo do projeto.
+{% endhint %}
+
 A aba **Avaliações** é utilizada para gerenciar e acompanhar o processo de avaliação documental realizado por meio da funcionalidade **Avaliação em Lote**.
 
 É por meio desta aba que o usuário pode **liberar o objeto para avaliação**, permitindo que ele seja incluído em um lote e siga para as etapas de conferência e controle de qualidade. Dessa forma, o processo de avaliação tem início a partir desta funcionalidade.
@@ -19,11 +28,5 @@ Entre as informações que podem ser consultadas estão:
 As informações apresentadas auxiliam no acompanhamento do fluxo de Avaliação em Lote, permitindo identificar não conformidades relacionadas à indexação, classificação documental, qualidade das imagens, preenchimento de metadados e demais critérios definidos pela operação.
 
 > Importante: somente objetos liberados para avaliação poderão ser incluídos em lotes de avaliação. A aprovação desta etapa contribui para garantir a qualidade e a consistência das informações antes da conclusão do processamento documental.
-
-{% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
-
-<mark style="color:red;">**Avaliar Lotes**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a funcionalidade Avaliação para revisão e validação de lotes.</mark> <mark style="color:red;"></mark><mark style="color:red;">**Aprovar Transferência**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite aprovar, reprovar ou liberar registros conforme o fluxo do projeto.</mark>
-{% endhint %}
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

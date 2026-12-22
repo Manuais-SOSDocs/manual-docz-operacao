@@ -25,9 +25,9 @@ layout:
 # Solicitações Finalizadas
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisito para consulta**</mark>
+**Requisito para consulta**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Solicitação**</mark> <mark style="color:red;"></mark><mark style="color:red;">para consultar as solicitações autorizadas.</mark>
+Possuir **Visualizar Solicitação** para consultar as solicitações autorizadas.
 {% endhint %}
 
 Essa tela permite visualizar e filtrar as solicitações finalizadas no sistema, com informações detalhadas sobre tipo, status, solicitante, SLA e tempo decorrido.

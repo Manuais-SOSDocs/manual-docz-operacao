@@ -1,10 +1,13 @@
 # Aba - Relacionamentos
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">Ter acesso à View Object, possuir as regras</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar**</mark> <mark style="color:red;"></mark><mark style="color:red;">e</mark> <mark style="color:red;"></mark><mark style="color:red;">**Editar**</mark> <mark style="color:red;"></mark><mark style="color:red;">na pasta do documento e ter o parâmetro</mark> <mark style="color:red;"></mark><mark style="color:red;">**Permitir Relacionamentos**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilitado no projeto.</mark>
-* <mark style="color:red;">Para remover vínculos existentes, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Desfazer Relacionamentos**</mark><mark style="color:red;">. Abrir um documento relacionado depende do acesso a esse documento.</mark>
+A funcionalidade estará disponível somente quando:
+
+* O parâmetro **Permitir Relacionamentos** estiver habilitado no projeto;
+* O usuário possuir permissão de **Visualização** e **Edição** na pasta do documento;
+* O usuário possuir acesso à View Object.
 {% endhint %}
 
 A aba **Relacionamentos** permite criar vínculos entre documentos relacionados, facilitando a organização, rastreabilidade e controle das informações armazenadas no sistema.
@@ -31,18 +34,6 @@ A grade apresenta informações como:
 Um documento pode possuir múltiplos relacionamentos ativos simultaneamente.
 
 #### **Ações e eventos disponíveis:**
-
-<details>
-
-<summary>Requisitos de acesso</summary>
-
-A funcionalidade estará disponível somente quando:
-
-* O parâmetro **Permitir Relacionamentos** estiver habilitado no projeto;
-* O usuário possuir permissão de **Visualização** e **Edição** na pasta do documento;
-* O usuário possuir acesso à View Object.
-
-</details>
 
 <details>
 
