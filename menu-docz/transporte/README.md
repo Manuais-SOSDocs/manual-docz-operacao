@@ -26,10 +26,9 @@ layout:
 # TRANSPORTE
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">**Gerenciar Transportes**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite criar, editar, acompanhar e finalizar operações de transporte documental.</mark>
-* [<mark style="color:red;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md)<mark style="color:red;">.</mark>
+* **Gerenciar Transportes** permite criar, editar, acompanhar e finalizar operações de transporte documental.
 {% endhint %}
 
 O módulo **Transporte** é responsável pelo gerenciamento logístico das movimentações físicas realizadas pela operação documental. Ele permite controlar os veículos utilizados nos atendimentos, os responsáveis pelas entregas e coletas, além do acompanhamento dos transportes vinculados às Ordens de Serviço (OS).

@@ -25,9 +25,9 @@ layout:
 # Painel de Solicitações
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissão de acesso ao painel de O.S.**</mark>
+**Permissão de acesso ao painel de O.S.**
 
-<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Guarda**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita as atividades operacionais no Painel de O.S., incluindo o acompanhamento das solicitações.</mark>
+A permissão **Guarda** habilita as atividades operacionais no Painel de O.S., incluindo o acompanhamento das solicitações.
 {% endhint %}
 
 O **Painel de Solicitações** oferece uma visão consolidada das Ordens de Serviço (O.S.) em andamento, permitindo acompanhar a situação das solicitações por prioridade, unidade operacional, cliente e tipo de solicitação.

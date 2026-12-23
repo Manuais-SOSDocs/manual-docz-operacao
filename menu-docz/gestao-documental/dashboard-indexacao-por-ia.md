@@ -1,12 +1,17 @@
 # Dashboard Indexação por IA
 
+{% hint style="info" %}
+**Requisitos de acesso**
+
+* Ser usuário do tipo Usuário SOS.
+* Possuir Administrador ou Gerenciar Gestão Documental e autorização para os clientes e projetos consultados.
+{% endhint %}
+
 O **Dashboard de Indexação por IA** é um painel gerencial que permite acompanhar a qualidade da indexação realizada por Inteligência Artificial e validada pelos usuários.
 
 Os indicadores apresentados são calculados a partir das validações humanas realizadas sobre os metadados extraídos pela IA, permitindo avaliar a assertividade da extração, identificar divergências e acompanhar a evolução da qualidade da indexação.
 
-{% hint style="warning" %}
-O painel possui **finalidade exclusivamente analítica** e não realiza qualquer ajuste automático no modelo de IA.
-{% endhint %}
+> O painel possui **finalidade exclusivamente analítica** e não realiza qualquer ajuste automático no modelo de IA.
 
 <figure><img src="../../.gitbook/assets/docz.sosdocs.com.br_Docz_app_dashboard_validacao_ia(laptop) (1).png" alt=""><figcaption></figcaption></figure>
 
@@ -20,13 +25,6 @@ O painel será exibido considerando automaticamente:
 
 #### Filtros disponíveis
 
-{% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
-
-* <mark style="color:red;">Ser usuário do tipo Usuário SOS.</mark>
-* <mark style="color:red;">Possuir Administrador ou Gerenciar Gestão Documental e autorização para os clientes e projetos consultados.</mark>
-{% endhint %}
-
 Antes de analisar os indicadores, é possível restringir os dados exibidos utilizando os filtros do painel.
 
 <figure><img src="../../.gitbook/assets/docz.sosdocs.com.br_Docz_app_dashboard_validacao_ia(laptop).png" alt=""><figcaption></figcaption></figure>
@@ -35,7 +33,7 @@ Os filtros disponíveis são:
 
 <table><thead><tr><th width="131.7777099609375">Filtro</th><th>Descrição</th></tr></thead><tbody><tr><td><strong>Cliente</strong></td><td>Define para qual cliente os indicadores serão exibidos. Usuários com acesso a apenas um cliente visualizarão esse campo preenchido e bloqueado automaticamente. Administradores poderão selecionar outros clientes conforme suas permissões.</td></tr><tr><td><strong>Projeto</strong></td><td>Permite restringir os indicadores a um projeto específico ou visualizar os dados consolidados de todos os projetos aos quais o usuário possui acesso. Apenas projetos autorizados são exibidos na lista.</td></tr><tr><td><strong>Período</strong></td><td>Define o intervalo de datas utilizado para calcular os indicadores do painel. A consulta considera a data de conclusão da validação dos documentos. Por padrão, o período corresponde do primeiro dia do mês atual até a data da consulta.</td></tr><tr><td><strong>Tipo Documental</strong></td><td>Filtra os indicadores por um tipo documental específico, permitindo analisar a qualidade da indexação apenas para determinada categoria de documentos, como contratos, prontuários, processos ou outros tipos cadastrados no projeto.</td></tr><tr><td><strong>Etapa Documental</strong></td><td>Restringe os indicadores conforme a etapa documental selecionada. Nesta versão, o filtro é preenchido, por padrão, com <strong>Validado por Humano</strong>, exibindo apenas documentos cuja validação humana foi concluída.</td></tr><tr><td><strong>Metadado</strong></td><td>Permite analisar os indicadores de um metadado específico, como CPF, Nome, Data, Número do Processo ou qualquer outro campo configurado no projeto. Esse filtro facilita a identificação de quais informações apresentam maior assertividade ou maior necessidade de correção durante a validação.</td></tr></tbody></table>
 
-<mark style="color:red;">O filtro Usuário Validador permite direcionar os resultados ao responsável pela validação. O filtro Nível de Atenção permite analisar os registros conforme a classificação disponível, considerando os demais filtros aplicados.</mark>
+> O filtro Usuário Validador permite direcionar os resultados ao responsável pela validação. O filtro Nível de Atenção permite analisar os registros conforme a classificação disponível, considerando os demais filtros aplicados.
 
 Após selecionar os filtros desejados:
 

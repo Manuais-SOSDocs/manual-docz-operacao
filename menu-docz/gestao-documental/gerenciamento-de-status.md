@@ -48,25 +48,37 @@ A caixa será adicionada automaticamente à lista de movimentação.
 Acompanhe o campo **“Última numeração bipada”**, que mostra o último código lido, ajudando na conferência.
 {% endhint %}
 
-### <mark style="color:red;">Transições e passagem obrigatória</mark>
+### Mais informações:
+
+<details>
+
+<summary><strong>Transições e passagem obrigatória</strong></summary>
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">Para configurar as etapas e os status, é necessário possuir Administrador ou Gerenciar Gestão Documental, conforme o acesso ao cliente e projeto. A autorização para configurar não substitui as permissões das ações operacionais.</mark>
+Para configurar as etapas e os status, é necessário possuir Administrador ou Gerenciar Gestão Documental, conforme o acesso ao cliente e projeto. A autorização para configurar não substitui as permissões das ações operacionais.
 {% endhint %}
 
-<mark style="color:red;">O DocZ permite configurar, por projeto, a sequência de etapas documentais e status da gestão documental, indicando as posições de passagem obrigatória. Nas ações operacionais que utilizam essa validação, o sistema considera a sequência configurada.</mark>
+O DocZ permite configurar, por projeto, a sequência de etapas documentais e status da gestão documental, indicando as posições de passagem obrigatória. Nas ações operacionais que utilizam essa validação, o sistema considera a sequência configurada.
 
-<mark style="color:red;">Se uma ação que valida passagens obrigatórias impedir a mudança direta, confira a posição atual do objeto e a sequência exigida pelo projeto. Realize as etapas necessárias antes de tentar avançar novamente.</mark>
+Se uma ação que valida passagens obrigatórias impedir a mudança direta, confira a posição atual do objeto e a sequência exigida pelo projeto. Realize as etapas necessárias antes de tentar avançar novamente.
 
-<mark style="color:red;">Exemplo: em um fluxo configurado com Indexação > Revisão obrigatória > Conclusão, o operador não deve avançar diretamente da Indexação para Conclusão quando a regra exigir a passagem por Revisão.</mark>
+Exemplo: em um fluxo configurado com Indexação > Revisão obrigatória > Conclusão, o operador não deve avançar diretamente da Indexação para Conclusão quando a regra exigir a passagem por Revisão.
 
-### <mark style="color:red;">Cadastro e configuração da sequência</mark>
+</details>
 
-<mark style="color:red;">Usuários autorizados podem acessar Gestão Documental > Configurações de Etapa do Projeto e consultar as etapas documentais e os status associados ao projeto. A configuração passa a utilizar uma lista pesquisável de nomenclaturas existentes nos Domínios do DocZ, substituindo a digitação livre. Selecione os termos padronizados e defina a sequência e as passagens obrigatórias conforme a regra do projeto.</mark>
+<details>
 
-<mark style="color:red;">As etapas documentais se referem aos documentos; os status da gestão documental são utilizados para as caixas, conforme a configuração operacional aplicável. Uma posição monitorada pelo Sentinela não é automaticamente uma passagem obrigatória: são recursos relacionados, porém distintos.</mark>
+<summary><strong>Cadastro e configuração da sequência</strong></summary>
+
+
+
+</details>
+
+Usuários autorizados podem acessar Gestão Documental > Configurações de Etapa do Projeto e consultar as etapas documentais e os status associados ao projeto. A configuração passa a utilizar uma lista pesquisável de nomenclaturas existentes nos Domínios do DocZ, substituindo a digitação livre. Selecione os termos padronizados e defina a sequência e as passagens obrigatórias conforme a regra do projeto.
+
+As etapas documentais se referem aos documentos; os status da gestão documental são utilizados para as caixas, conforme a configuração operacional aplicável. Uma posição monitorada pelo Sentinela não é automaticamente uma passagem obrigatória: são recursos relacionados, porém distintos.
 
 <details>
 
@@ -92,6 +104,6 @@ Acompanhe o campo **“Última numeração bipada”**, que mostra o último có
 
 </details>
 
-<mark style="color:red;">\[Revisão editorial: validar os controles específicos de ordem, obrigatoriedade e mensagem de bloqueio na tela de configurações antes da publicação.]</mark>
+
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

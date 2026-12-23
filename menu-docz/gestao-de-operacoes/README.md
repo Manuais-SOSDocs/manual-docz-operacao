@@ -5,11 +5,11 @@ icon: calendar-lines-pen
 # GESTÃO DE OPERAÇÕES
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">**Administrador**</mark> <mark style="color:red;"></mark><mark style="color:red;">ou</mark> <mark style="color:red;"></mark><mark style="color:red;">**Guarda**</mark><mark style="color:red;">: acesso à Trilha de Auditoria.</mark>
-* <mark style="color:red;">**Aprova Reimpressão**</mark><mark style="color:red;">: acesso ao gerenciamento e aprovação de pedidos de reimpressão de etiquetas.</mark>
-* [<mark style="color:red;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md)<mark style="color:red;">.</mark>
+* **Administrador** ou **Guarda**: acesso à Trilha de Auditoria.
+* **Aprova Reimpressão**: acesso ao gerenciamento e aprovação de pedidos de reimpressão de etiquetas.
+* [Consulte a relação de permissões](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md).
 {% endhint %}
 
 O módulo **Gestão de Operações** reúne funcionalidades de controle operacional e auditoria do DocZ, permitindo acompanhar atividades críticas realizadas pelos usuários e administrar processos que exigem validação operacional.

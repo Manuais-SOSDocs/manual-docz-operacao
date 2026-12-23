@@ -25,9 +25,9 @@ layout:
 # Gestão de transporte
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar Transportes**</mark><mark style="color:red;">, que habilita criar, editar, acompanhar e finalizar operações de transporte documental.</mark>
+Possuir **Gerenciar Transportes**, que habilita criar, editar, acompanhar e finalizar operações de transporte documental.
 {% endhint %}
 
 Esta aba permite registrar e organizar o transporte de Ordens de Serviço (O.S.) com controle de equipe, veículo e itens.

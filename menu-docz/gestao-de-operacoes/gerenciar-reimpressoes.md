@@ -25,9 +25,9 @@ layout:
 # Gerenciar Reimpressões
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Aprova Reimpressão**</mark> <mark style="color:red;"></mark><mark style="color:red;">para acessar o gerenciamento e decidir sobre solicitações de reimpressão de etiquetas.</mark>
+Possuir **Aprova Reimpressão** para acessar o gerenciamento e decidir sobre solicitações de reimpressão de etiquetas<mark style="color:red;">.</mark>
 {% endhint %}
 
 Esta tela é utilizada para aprovar ou recusar solicitações de **reimpressão de etiquetas** feitas no aplicativo.

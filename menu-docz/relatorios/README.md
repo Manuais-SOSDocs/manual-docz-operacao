@@ -25,12 +25,12 @@ layout:
 # RELATÓRIOS
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">**Emitir Relatórios**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita o módulo Relatórios, incluindo relatórios padrão, personalizados e Central de Downloads.</mark>
-* <mark style="color:red;">**Visualizar Relatórios Padrão**</mark><mark style="color:red;">: permite gerar relatórios padrão.</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Relatórios de Ações de Usuários**</mark><mark style="color:red;">: permite acessar os relatórios de atividades de usuários.</mark>
-* <mark style="color:red;">**Emitir Relatório de Arquivos**</mark> <mark style="color:red;"></mark><mark style="color:red;">e</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir Relatórios de Storage**</mark> <mark style="color:red;"></mark><mark style="color:red;">são permissões próprias de relatórios de arquivos e Storage.</mark>
-* [<mark style="color:red;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md)<mark style="color:red;">.</mark>
+* **Emitir Relatórios** habilita o módulo Relatórios, incluindo relatórios padrão, personalizados e Central de Downloads.
+* **Visualizar Relatórios Padrão**: permite gerar relatórios padrão. **Visualizar Relatórios de Ações de Usuários**: permite acessar os relatórios de atividades de usuários.
+* **Emitir Relatório de Arquivos** e **Emitir Relatórios de Storage** são permissões próprias de relatórios de arquivos e Storage.
+* [<mark style="color:$secondary;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md)<mark style="color:$secondary;">.</mark>
 {% endhint %}
 
 O módulo **Relatórios** reúne as funcionalidades responsáveis pela geração, consulta e exportação de informações operacionais e gerenciais do DocZ, permitindo acompanhar indicadores, atividades dos usuários, processos de indexação e dados relacionados aos clientes.

@@ -25,10 +25,10 @@ layout:
 # Gerenciar Arquivamento
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões para gerenciar o arquivamento**</mark>
+**Permissões para gerenciar o arquivamento**
 
-* <mark style="color:red;">**Gerencia Arquivamento**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita o gerenciamento de arquivamento, incluindo a distribuição de caixas para arquivamento.</mark>
-* <mark style="color:red;">**Arquivar/Desarquivar Documentos**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite arquivar ou desarquivar documentos, conforme as regras da operação.</mark>
+* **Gerencia Arquivamento** habilita o gerenciamento de arquivamento, incluindo a distribuição de caixas para arquivamento.
+* **Arquivar/Desarquivar Documentos** permite arquivar ou desarquivar documentos, conforme as regras da operação.
 {% endhint %}
 
 A tela **Gerenciar Arquivamento** permite agrupar documentos em lotes e acompanhar todo o processo de envio ao arquivo físico, desde a seleção dos objetos até a finalização da demanda.

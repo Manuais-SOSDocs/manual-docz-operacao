@@ -25,9 +25,9 @@ layout:
 # Projeto Etapa Indexação
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Gerenciar Gestão Documental**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a configuração de etapas e status dos fluxos de gestão documental, limitada aos projetos autorizados.</mark>
+A permissão **Gerenciar Gestão Documental** habilita a configuração de etapas e status dos fluxos de gestão documental, limitada aos projetos autorizados.
 {% endhint %}
 
 Esta tela permite cadastrar novas etapas no fluxo de gestão documental de um projeto.
@@ -57,4 +57,4 @@ Clique em <img src="../../.gitbook/assets/image (384).png" alt="" data-size="lin
 **A etapa será cadastrada e aparecerá automaticamente na grid abaixo.**
 {% endhint %}
 
-<a href="./" class="button secondary" data-icon="circle-left">Retornar para anterior</a>
+<a href="./" class="button secondary" data-icon="circle-left">Voltar</a>
