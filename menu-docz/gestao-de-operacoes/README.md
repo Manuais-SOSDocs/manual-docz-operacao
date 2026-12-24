@@ -9,7 +9,7 @@ icon: calendar-lines-pen
 
 * **Administrador** ou **Guarda**: acesso à Trilha de Auditoria.
 * **Aprova Reimpressão**: acesso ao gerenciamento e aprovação de pedidos de reimpressão de etiquetas.
-* [Consulte a relação de permissões](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md).
+* [Consulte a relação de permissões](../gestao-de-usuarios/permissoes-do-usuario-e-grupos-no-docz.md).
 {% endhint %}
 
 O módulo **Gestão de Operações** reúne funcionalidades de controle operacional e auditoria do DocZ, permitindo acompanhar atividades críticas realizadas pelos usuários e administrar processos que exigem validação operacional.

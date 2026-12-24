@@ -28,7 +28,7 @@ layout:
 **Requisitos de acesso**
 
 * A permissão **Guarda** habilita atividades de guarda física, incluindo cadastro, localização e movimentação de caixas e documentos, pesquisa do acervo físico e atendimento de O.S.
-* [Consulte a relação de permissões](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md).
+* [Consulte a relação de permissões](../gestao-de-usuarios/permissoes-do-usuario-e-grupos-no-docz.md).
 {% endhint %}
 
 O módulo **Gestão de Guarda** concentra as funcionalidades de controle do acervo físico custodiado no DocZ, abrangendo processos de armazenamento, localização, arquivamento, movimentação, auditoria e inventário de documentos e caixas.

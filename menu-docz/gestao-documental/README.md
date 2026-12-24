@@ -9,7 +9,7 @@ icon: files
 
 * <mark style="color:red;">**Gerenciar Gestão Documental**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a área Gestão Documental, incluindo a administração das atividades do ciclo de vida documental.</mark>
 * <mark style="color:red;">Para monitorar prazos de guarda e destinações, existe a permissão específica</mark> <mark style="color:red;"></mark><mark style="color:red;">**Monitorar Prazo de Guarda**</mark><mark style="color:red;">, conforme os requisitos da própria funcionalidade.</mark>
-* [<mark style="color:red;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md)<mark style="color:red;">.</mark>
+* [<mark style="color:red;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/permissoes-do-usuario-e-grupos-no-docz.md)<mark style="color:red;">.</mark>
 {% endhint %}
 
 O módulo **Gestão Documental** reúne as funcionalidades responsáveis pelo controle do ciclo de vida dos documentos dentro do DocZ, desde sua inclusão e tratamento até a definição dos prazos de guarda e destinação final.

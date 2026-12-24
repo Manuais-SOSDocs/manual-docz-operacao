@@ -29,7 +29,7 @@ layout:
 
 * **Visualizar Solicitação**: permite acessar o menu Solicitações e consultar os pedidos.
 * **Realizar Solicitação**: permite abrir pedidos pelo carrinho; **Guarda**: habilita as atividades de atendimento operacional.
-* [Consulte a relação de permissões](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md).
+* [Consulte a relação de permissões](../gestao-de-usuarios/permissoes-do-usuario-e-grupos-no-docz.md).
 {% endhint %}
 
 O módulo **Solicitações** é utilizado principalmente para acompanhamento, gerenciamento e controle das Ordens de Serviço (OS), além das funcionalidades específicas de **Solicitação de Implantação** e **Solicitação de Suprimentos**.

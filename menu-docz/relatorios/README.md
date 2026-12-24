@@ -30,7 +30,7 @@ layout:
 * **Emitir Relatórios** habilita o módulo Relatórios, incluindo relatórios padrão, personalizados e Central de Downloads.
 * **Visualizar Relatórios Padrão**: permite gerar relatórios padrão. **Visualizar Relatórios de Ações de Usuários**: permite acessar os relatórios de atividades de usuários.
 * **Emitir Relatório de Arquivos** e **Emitir Relatórios de Storage** são permissões próprias de relatórios de arquivos e Storage.
-* [<mark style="color:$secondary;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md)<mark style="color:$secondary;">.</mark>
+* [<mark style="color:$secondary;">Consulte a relação de permissões</mark>](../gestao-de-usuarios/permissoes-do-usuario-e-grupos-no-docz.md)<mark style="color:$secondary;">.</mark>
 {% endhint %}
 
 O módulo **Relatórios** reúne as funcionalidades responsáveis pela geração, consulta e exportação de informações operacionais e gerenciais do DocZ, permitindo acompanhar indicadores, atividades dos usuários, processos de indexação e dados relacionados aos clientes.

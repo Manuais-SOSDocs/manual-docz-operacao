@@ -29,7 +29,7 @@ layout:
 **Requisitos de acesso à pesquisa**
 
 * O acesso à pesquisa e à visualização dos registros respeita os vínculos com os projetos e as regras de visualização atribuídas pelo responsável.
-* [Consulte a relação de permissões](../gestao-de-usuarios/usuarios/permissoes-do-usuario-no-sistema-docz.md).
+* [Consulte a relação de permissões](../gestao-de-usuarios/permissoes-do-usuario-e-grupos-no-docz.md).
 {% endhint %}
 
 Essa tela permite realizar **consultas avançadas** sobre os documentos armazenados no projeto selecionado.

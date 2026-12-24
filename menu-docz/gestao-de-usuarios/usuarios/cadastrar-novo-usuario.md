@@ -35,7 +35,7 @@ Vá para a aba **Permissões** e selecione as funcionalidades que o usuário pod
 <figure><img src="../../../.gitbook/assets/image (692).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-Saiba o que cada permissão permite fazer — [acesse aqui](permissoes-do-usuario-no-sistema-docz.md).
+Saiba o que cada permissão permite fazer — [acesse aqui](../permissoes-do-usuario-e-grupos-no-docz.md).
 {% endhint %}
 {% endstep %}
 

@@ -1,43 +1,42 @@
 ---
-description: Menu > gestão de usuários > Usuários > NOVO ou ✏️ > aba Permissões
 hidden: true
 ---
 
-# Permissões do Usuário no Sistema DocZ
+# Permissões do Usuário e Grupos no DocZ
 
 Cada permissão define as funcionalidades e ações que o usuário pode executar dentro do sistema. Esta tabela tem como objetivo servir de **referência rápida e prática**, auxiliando na **compreensão de cada permissão** disponível e no **ajuste seguro dos perfis de acesso**.
 
-<mark style="color:red;">A habilitação de uma permissão não amplia automaticamente o acesso a clientes, projetos, pastas ou objetos. Considere também o tipo de usuário, as regras atribuídas ao projeto, os parâmetros do cliente e do projeto e as demais condições aplicáveis à ação. As permissões de usuário e as regras de projeto são controles distintos.</mark>
+> A habilitação de uma permissão não amplia automaticamente o acesso a clientes, projetos, pastas ou objetos. Considere também o tipo de usuário, as regras atribuídas ao projeto, os parâmetros do cliente e do projeto e as demais condições aplicáveis à ação. As permissões de usuário e as regras de projeto são controles distintos.
 
-<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3) (1) (1) (1) (1) (1).png" alt=""><figcaption><p>Permissões apresentadas nas configurações de usuários</p></figcaption></figure>
 
 {% hint style="info" %}
-<mark style="color:red;">**Antes de solicitar ou alterar uma permissão**</mark>
+**Antes de solicitar ou alterar uma permissão**
 
-<mark style="color:red;">Uma permissão indica quais ações o perfil pode executar. Para que a ação funcione, pode ser necessário também ter acesso ao cliente, projeto, pasta e objeto, bem como atender às configurações e à situação do registro.</mark>
+Uma permissão indica quais ações o perfil pode executar. Para que a ação funcione, pode ser necessário também ter acesso ao cliente, projeto, pasta e objeto, bem como atender às configurações e à situação do registro.
 {% endhint %}
 
 <details>
 
-<summary>[novo] Por que dois usuários com a mesma permissão veem opções diferentes?</summary>
+<summary>Por que dois usuários com a mesma permissão veem opções diferentes?</summary>
 
-<mark style="color:red;">Os vínculos de cliente, projeto e pasta, as regras de projeto e o tipo de usuário podem ser diferentes. Por exemplo, Avaliar Lotes não permite avaliar objetos de uma pasta à qual o usuário não tem acesso. Confira o escopo antes de solicitar novas permissões.</mark>
-
-</details>
-
-<details>
-
-<summary>[novo] Tenho permissão, mas o botão está indisponível. O que conferir?</summary>
-
-<mark style="color:red;">Verifique se o cliente ou projeto habilitou o parâmetro exigido, o tipo do objeto, seu status ou etapa e se a ação é aplicável à situação atual. Por exemplo, a inclusão em empréstimo após abertura depende de O.S. aberta ou em atendimento, objeto arquivado e autorização do cliente.</mark>
+Os vínculos de cliente, projeto e pasta, as regras de projeto e o tipo de usuário podem ser diferentes. Por exemplo, Avaliar Lotes não permite avaliar objetos de uma pasta à qual o usuário não tem acesso. Confira o escopo antes de solicitar novas permissões.
 
 </details>
 
 <details>
 
-<summary>[novo] A configuração de um projeto concede acesso aos demais?</summary>
+<summary>Tenho permissão, mas o botão está indisponível. O que conferir?</summary>
 
-<mark style="color:red;">Não. A regra Gerenciar é concedida por projeto e não substitui uma permissão de usuário. Ao solicitar acesso, informe ao responsável o cliente, o projeto e a funcionalidade necessária. Para Storage, após receber a permissão, entre novamente no sistema.</mark>
+Verifique se o cliente ou projeto habilitou o parâmetro exigido, o tipo do objeto, seu status ou etapa e se a ação é aplicável à situação atual. Por exemplo, a inclusão em empréstimo após abertura depende de O.S. aberta ou em atendimento, objeto arquivado e autorização do cliente.
+
+</details>
+
+<details>
+
+<summary>A configuração de um projeto concede acesso aos demais?</summary>
+
+Não. A regra Gerenciar é concedida por projeto e não substitui uma permissão de usuário. Ao solicitar acesso, informe ao responsável o cliente, o projeto e a funcionalidade necessária. Para Storage, após receber a permissão, entre novamente no sistema.
 
 </details>
 
@@ -57,7 +56,7 @@ Concede acesso irrestrito ao sistema, permitindo visualizar, cadastrar, editar, 
 Apenas usuários com essa permissão podem atribuí-la a outros usuários.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (615).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (615).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">Em Dados do Repositório (Storage), Administradores internos (tipo Usuário SOS) possuem acesso global, inclusive à opção Todos os clientes, à aba Storage por Cliente, às ações ATUALIZAR VALOR DO GB e CONFIGURAÇÕES e aos relatórios de Storage gerados por outros usuários. Administradores do tipo Usuário Cliente dependem da permissão Emitir Relatórios de Storage e permanecem restritos ao próprio cliente e aos projetos permitidos, sem acesso administrativo global ao Storage.</mark>
 
@@ -71,7 +70,7 @@ Apenas usuários com essa permissão podem atribuí-la a outros usuários.
 
 Com essa permissão habilitada, o usuário terá acesso à funcionalidade **`Gestão de usuários`** no menu lateral.
 
-<figure><img src="../../../.gitbook/assets/image (614).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (614).png" alt=""><figcaption></figcaption></figure>
 
 A partir dessa tela, é possível:
 
@@ -98,9 +97,9 @@ Com a permissão **"Gerenciar Projetos Usuários"**, é possível atribuir permi
 5. Selecione o projeto desejado e clique no ícone **"+"**.
 6. Clique em **Salvar** para confirmar.
 
-<figure><img src="../../../.gitbook/assets/image (612).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (612).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (613).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (613).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">As alterações de vínculo com projetos são registradas na Trilha de Auditoria, incluindo projetos adicionados ou removidos e prazos alterados. A concessão de acesso a um projeto não equivale, por si só, à regra Gerenciar desse projeto; verifique as Regras do Projeto para definir a autorização de configuração.</mark>
 
@@ -130,7 +129,7 @@ Na tela **Projetos**, ao selecionar um projeto na grade da esquerda, será exibi
 
 Essa funcionalidade é essencial para administradores e gestores de projeto que precisam configurar ou revisar os parâmetros de funcionamento de cada projeto.
 
-<figure><img src="../../../.gitbook/assets/image (611).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (611).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">Para usuários não administradores, a regra Gerenciar, disponível em Projetos > Regras do Projeto, deve ser concedida individualmente ao usuário ou grupo no projeto correspondente. Essa regra permite visualizar e editar parâmetros, acessar Campos e criar ou editar campos e formulários (Forms) apenas nos projetos autorizados. A autorização de um projeto não é transferida a outro. Sem a regra, as ações de criação e edição dessas configurações não são disponibilizadas.</mark>
 
@@ -158,7 +157,7 @@ Ao habilitá-la, será exibida no menu lateral a opção **Gestão de Clientes**
 * Cadastrar novos clientes;
 * Gerenciar contratos vinculados a cada cliente.
 
-<figure><img src="../../../.gitbook/assets/image (610).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (610).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">Na configuração do cliente, o parâmetro Permitir Inclusão de Objetos em O.S Após Abertura também se aplica à modalidade Empréstimo, além de Digitalização. Verifique o parâmetro em Gestão de Clientes > cliente selecionado > Configurações Gerais. A configuração do cliente não substitui as permissões Guarda ou Realizar Solicitação exigidas para a operação de inclusão.</mark>
 
@@ -174,7 +173,7 @@ Mesmo que o usuário tenha acesso às telas de gestão de clientes, **sem essa p
 
 Portanto, é necessário habilitar **Visualizar Clientes** para que o sistema exiba os registros existentes e permita a navegação adequada nas informações.
 
-<figure><img src="../../../.gitbook/assets/image (609).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (609).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -189,9 +188,9 @@ Essa permissão é restrita e deve ser concedida apenas a perfis autorizados, em
 📌 **Como marcar um campo como “Sensível”**:\
 Caminho: **Pesquisar > Campos > É um dado Pessoal / É um dado Sensível**
 
-<figure><img src="../../../.gitbook/assets/image (607).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (607).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (608).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (608).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -203,7 +202,7 @@ Usuários com esta permissão habilitada têm acesso ao **Painel Inicial** do si
 
 Ao habilitar essa permissão, a opção **Painel** será exibida no menu lateral do sistema.
 
-<figure><img src="../../../.gitbook/assets/image (606).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (606).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">O Painel apresenta a data e hora da última atualização dos indicadores consolidados. O usuário autorizado pode acionar Atualizar para solicitar o processamento completo, mediante confirmação da operação. A atualização pode levar algum tempo e não altera o escopo de acesso do usuário.</mark>
 
@@ -217,10 +216,10 @@ Ao habilitar essa permissão, a opção **Painel** será exibida no menu lateral
 
 Com essa permissão habilitada, o usuário poderá editar, excluir ou adicionar metadados em até 500 documentos simultaneamente.
 
-<figure><img src="../../../.gitbook/assets/image (604).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (604).png" alt=""><figcaption></figcaption></figure>
 
 Para acessar a funcionalidade:\
-**Pesquisar > Grade de Pesquisa > selecionar os documentos na checkbox >** ![](<../../../.gitbook/assets/image (605).png>) **> Alterar Metadados**
+**Pesquisar > Grade de Pesquisa > selecionar os documentos na checkbox >** ![](<../../.gitbook/assets/image (605).png>) **> Alterar Metadados**
 
 Ao selecionar essa opção, será exibida uma lista com as ações disponíveis para alteração em lote, permitindo otimizar a gestão documental em massa.
 
@@ -240,7 +239,7 @@ Essa permissão permite que o usuário realize a **exclusão lógica** de docume
 4. Clique no ícone da lixeira, exibido na parte superior da grade;
 5. A exclusão será confirmada e os documentos serão ocultados da visualização padrão.
 
-<figure><img src="../../../.gitbook/assets/image (602).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (602).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="danger" %}
 **Reversão da exclusão (exclusiva para usuários administradores):**
@@ -248,7 +247,7 @@ Essa permissão permite que o usuário realize a **exclusão lógica** de docume
 1. Marque a opção **"Visualizar Documentos Excluídos"** no formulário de pesquisa;
 2. Os documentos reaparecerão para consulta e poderão ser reativados conforme necessário.
 
-<img src="../../../.gitbook/assets/image (603).png" alt="" data-size="original">
+<img src="../../.gitbook/assets/image (603).png" alt="" data-size="original">
 {% endhint %}
 
 <mark style="color:red;">A versão de 15/12/2026 corrigiu a apresentação de documentos excluídos na pesquisa da pasta Documentos. A consulta e a recuperação permanecem condicionadas às autorizações próprias de visualização de excluídos; a exclusão lógica não é equivalente à exclusão definitiva.</mark>
@@ -264,7 +263,7 @@ Permite acessar e executar as ações relacionadas à funcionalidade de **Avalia
 Usuários com essa permissão podem analisar documentos submetidos ao fluxo de avaliação, aprovar ou reprovar registros e controlar a liberação dos documentos para composição de lotes, conforme as regras definidas no projeto.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../pesquisar/avaliacao.md)
+[Acesse o passo a passo disponível aqui.](../pesquisar/avaliacao.md)
 {% endhint %}
 
 <mark style="color:red;">A avaliação em lote passou a respeitar as permissões de acesso às pastas do projeto. A coluna Pasta identifica a pasta do objeto. A permissão de aprovação não concede acesso a objetos de pastas que o usuário não esteja autorizado a consultar.</mark>
@@ -277,7 +276,7 @@ Usuários com essa permissão podem analisar documentos submetidos ao fluxo de a
 
 O usuário podera acessar a aba de relacionamentos em detalhes do objeto, Permite remover vínculos ou associações entre documentos.
 
-Para descobrir o passo a passo, [acesse aqui.](../../pesquisar/como-pesquisar-objetos/view-object/aba-relacionamentos.md)
+Para descobrir o passo a passo, [acesse aqui.](../pesquisar/como-pesquisar-objetos/view-object/aba-relacionamentos.md)
 
 </details>
 
@@ -291,11 +290,11 @@ Usuários com a permissão **Indexador** têm acesso à **edição de metadados*
 
 1. Acesse a **aba Detalhes do Objeto**.
 2. Faça as alterações desejadas.
-3. Clique no ícone de ![](<../../../.gitbook/assets/image (600).png>) **disquete** para **salvar**.
+3. Clique no ícone de ![](<../../.gitbook/assets/image (600).png>) **disquete** para **salvar**.
 
-🔎 Para saber como acessar essa funcionalidade, [clique aqui e confira o passo a passo completo](../../pesquisar/como-pesquisar-objetos/view-object/aba-detalhes.md).
+🔎 Para saber como acessar essa funcionalidade, [clique aqui e confira o passo a passo completo](../pesquisar/como-pesquisar-objetos/view-object/aba-detalhes.md).
 
-<figure><img src="../../../.gitbook/assets/image (601).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (601).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">Quando o formulário de indexação estiver configurado para preenchimento automático de campo conforme a localização, o sistema pode recuperar o valor correspondente da caixa ao informar seu código e preencher o campo do documento. A configuração do formulário permanece uma atribuição própria dos usuários autorizados a criar e editar formulários.</mark>
 
@@ -312,7 +311,7 @@ Esta permissão permite ao usuário configurar os formulários utilizados na eta
 **Acesso ao recurso:**
 
 1. No menu lateral, clique em **Projetos**.
-2. Na grade da esquerda, selecione o projeto desejado clicando em ![](<../../../.gitbook/assets/image (598).png>).
+2. Na grade da esquerda, selecione o projeto desejado clicando em ![](<../../.gitbook/assets/image (598).png>).
 3. Depois na grade da direita, canto inferior direito da tela, clique no botão **"Formulários".**
 
 **Tela de configuração:**
@@ -325,7 +324,7 @@ Ao clicar em "Formulários", você será direcionado para a tela de **configura�
 * Habilitar campos como: obrigatório, campo fixo, valor padrão, duplo check, OCR, entre outros.
 * Adicionar e personalizar os campos que a equipe de operação deve preencher durante a indexação.
 
-<figure><img src="../../../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (599).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">Na configuração de campos de formulário de indexação, é possível definir o preenchimento automático conforme a localização, recuperando o valor do campo correspondente da caixa para o documento quando o parâmetro estiver habilitado. Exemplo: o campo Origem da caixa pode ser utilizado para preencher a Origem do documento ao informar o código da caixa.</mark>
 
@@ -351,7 +350,7 @@ Ao ativar essa permissão, a opção **"Gestão Documental"** aparecerá no menu
 * 🖨️ Gerenciamento de digitalizações;
 * ⚙️ Configuração de parâmetros e fluxos ligados à gestão documental.
 
-<figure><img src="../../../.gitbook/assets/image (597).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (597).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">Configurações do Módulo Sentinela: permite acessar a configuração das esteiras monitoradas de documentos e caixas por cliente e projeto, habilitar etapas e status, definir o tempo máximo sem avanço e configurar as situações gerenciais. O acesso é previsto para Administrador ou Gerenciar Gestão Documental.</mark>
 
@@ -383,7 +382,7 @@ Essa permissão permite que o usuário **visualize imagens digitalizadas** armaz
 4. Dentro da visualização dos detalhes, localize a aba de **Arquivos**.
 
 > ℹ️ **Precisa de ajuda para acessar os detalhes do documento?**\
-> [Clique aqui para visualizar o passo a passo completo.](../../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/)
+> [Clique aqui para visualizar o passo a passo completo.](../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/)
 
 <mark style="color:red;">Na aba Arquivos da View Object, a permissão também contempla a ação Exportar para Excel, que gera uma listagem dos metadados dos arquivos vinculados a um documento ou caixa, respeitando o acesso à visualização de arquivos. O arquivo é processado em segundo plano e disponibilizado na Central de Downloads, com aviso por e-mail após a conclusão. A exportação de metadados não equivale ao download dos arquivos digitais.</mark>
 
@@ -403,7 +402,7 @@ Ao habilitar esta permissão, o usuário será capaz de carregar documentos para
 
 No módulo **Pesquisar**, após localizar o objeto desejado, acesse a tela de detalhes do documento. Lá, você encontrará a aba **Adicionar**, onde poderá realizar o upload dos arquivos.
 
-Para saber como fazer o carregamento de arquivos, [**acesse aqui o passo a passo**](../../pesquisar/como-pesquisar-objetos/view-object/aba-adicionar.md)**.**
+Para saber como fazer o carregamento de arquivos, [**acesse aqui o passo a passo**](../pesquisar/como-pesquisar-objetos/view-object/aba-adicionar.md)**.**
 
 </details>
 
@@ -418,11 +417,11 @@ Permite editar os metadados dos arquivos vinculados a um objeto.
 **Como utilizar**
 
 1. Localize o objeto (caixa ou documento) por meio da pesquisa.
-2. Abra a [**View Object**](../../pesquisar/como-pesquisar-objetos/view-object/) do objeto desejado.
-3. Acesse a [**aba Arquivos**](../../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/).
-4. Localize o arquivo que deseja alterar e clique no ícone **Editar Metadados** ![](<../../../.gitbook/assets/image (620).png>).\
-   ![](<../../../.gitbook/assets/image (621).png>)
-5.  Realize as alterações necessárias e salve ( ![](<../../../.gitbook/assets/image (619).png>) ) as modificações.
+2. Abra a [**View Object**](../pesquisar/como-pesquisar-objetos/view-object/) do objeto desejado.
+3. Acesse a [**aba Arquivos**](../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/).
+4. Localize o arquivo que deseja alterar e clique no ícone **Editar Metadados** ![](<../../.gitbook/assets/image (620).png>).\
+   ![](<../../.gitbook/assets/image (621).png>)
+5.  Realize as alterações necessárias e salve ( ![](<../../.gitbook/assets/image (619).png>) ) as modificações.
 
     ![](https://manualsosdocs.gitbook.io/adm-docz/~gitbook/image?url=https%3A%2F%2F2165951091-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FH2zBMzYHjbRsfnTeRGr3%252Fuploads%252FYr8MeojaVfscbOAMpYBq%252Fimage.png%3Falt%3Dmedia%26token%3D475d827e-7af9-4fef-9212-bd114f0a4a84\&width=768\&dpr=3\&quality=100\&sign=5b4304ac\&sv=2)
 
@@ -436,7 +435,7 @@ Usuários com esta permissão habilitada podem adicionar comentários ou anotaç
 
 Para realizar essa ação, vá até a aba **Pesquisar**, selecione o documento desejado e clique em **abrir Documento**. Em seguida, acesse a aba **Comentários** para inserir suas observações.
 
-Para saber mais sobre como utilizar essa funcionalidade, [acesse aqui o passo a passo](../../pesquisar/como-pesquisar-objetos/view-object/aba-comentarios.md).
+Para saber mais sobre como utilizar essa funcionalidade, [acesse aqui o passo a passo](../pesquisar/como-pesquisar-objetos/view-object/aba-comentarios.md).
 
 </details>
 
@@ -446,9 +445,9 @@ Para saber mais sobre como utilizar essa funcionalidade, [acesse aqui o passo a 
 
 Usuários com esta permissão habilitada podem remover arquivos (como fotos de Documento de Conteúdo — DC — ou de caixas físicas/Box 20kg) que foram adicionados dentro de um objeto.
 
-Para realizar essa ação, acesse o objeto desejado, clique em **abrir documento** e, na aba **Arquivos**, selecione o item que deseja remover. Em seguida, clique no ícone ![](<../../../.gitbook/assets/image (594).png>) para excluir da visualização.
+Para realizar essa ação, acesse o objeto desejado, clique em **abrir documento** e, na aba **Arquivos**, selecione o item que deseja remover. Em seguida, clique no ícone ![](<../../.gitbook/assets/image (594).png>) para excluir da visualização.
 
-Para saber como acessar a aba de arquivos, [clique aqui](../../pesquisar/como-pesquisar-objetos/view-object/).
+Para saber como acessar a aba de arquivos, [clique aqui](../pesquisar/como-pesquisar-objetos/view-object/).
 
 {% hint style="danger" %}
 Importante: essa ação é registrada no sistema com captura de log para fins de auditoria e rastreabilidade.
@@ -466,10 +465,10 @@ Para isso:
 
 1. Acesse a aba **Pesquisar**;
 2. Na grade de resultados exibida na parte inferior da tela, selecione os itens desejados marcando os **checkboxes**;
-3. Clique no ícone ![](<../../../.gitbook/assets/image (592).png>);
+3. Clique no ícone ![](<../../.gitbook/assets/image (592).png>);
 4. <mark style="color:red;">Ao acionar Download em Lote, selecione uma das modalidades de exportação. O sistema gerará um arquivo ZIP contendo os arquivos autorizados dos documentos selecionados.</mark>
 
-<figure><img src="../../../.gitbook/assets/image (593).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (593).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">Exportação Completa: mantém a organização em uma pasta por documento (DC), contendo os respectivos arquivos.</mark>
 
@@ -487,13 +486,13 @@ Para realizar a exclusão:
 
 1. Acesse a aba **Pesquisar**;
 2. Na grade de resultados exibida na parte inferior da tela, selecione as caixas desejadas marcando os **checkboxes**;
-3. Clique no ícone de ![](<../../../.gitbook/assets/image (590).png>).
+3. Clique no ícone de ![](<../../.gitbook/assets/image (590).png>).
 
 {% hint style="danger" %}
 Apenas caixas **vazias** e com status **"Não Implantado"** poderão ser removidas.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (591).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (591).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -501,16 +500,16 @@ Apenas caixas **vazias** e com status **"Não Implantado"** poderão ser removid
 
 <summary>Versionar Arquivo</summary>
 
-Permite utilizar a funcionalidade **Substituir Arquivo**, disponível na tela **View Object > Aba Arquivos > Ações do Arquivo >** ![](<../../../.gitbook/assets/image (588).png>)
+Permite utilizar a funcionalidade **Substituir Arquivo**, disponível na tela **View Object > Aba Arquivos > Ações do Arquivo >** ![](<../../.gitbook/assets/image (588).png>)
 
-<figure><img src="../../../.gitbook/assets/image (589).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (589).png" alt=""><figcaption></figcaption></figure>
 
 Ao substituir um arquivo, o sistema cria uma nova versão do documento, preservando o histórico de alterações e garantindo a rastreabilidade das versões anteriores.
 
 Essa permissão é necessária para usuários que precisam atualizar arquivos já armazenados no sistema sem perder o histórico de versionamento.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/#acoes-disponiveis)
+[Acesse o passo a passo disponível aqui.](../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/#acoes-disponiveis)
 {% endhint %}
 
 <mark style="color:red;">A funcionalidade de versionamento de arquivos é distinta do histórico de versões dos metadados do objeto. A visualização ou restauração de versões de um objeto continua condicionada à configuração e às autorizações correspondentes; o metadado Etapa Documental passou a ser apresentado no histórico do objeto.</mark>
@@ -529,7 +528,7 @@ No menu lateral, acesse **Gestão de guarda** > **Gerenciar Arquivamento**, info
 
 <mark style="color:$info;">Também disponível no aplicativo.</mark>
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -549,7 +548,7 @@ Para utilizar a funcionalidade:
 A funcionalidade utiliza os cálculos automáticos de temporalidade configurados no sistema para identificar documentos que exigem atenção quanto à sua destinação final.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../gestao-documental/controle-de-prazos-e-destinacoes.md)
+[Acesse o passo a passo disponível aqui.](../gestao-documental/controle-de-prazos-e-destinacoes.md)
 {% endhint %}
 
 </details>
@@ -567,10 +566,10 @@ Essa permissão permite que o usuário acesse e utilize a funcionalidade **Avali
 3. Será aberta a tela de avaliação, onde o usuário poderá verificar as informações dos lotes e confirmar sua conformidade.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse aqui o passo a passo completo.](../../pesquisar/avaliacao.md)
+[Acesse aqui o passo a passo completo.](../pesquisar/avaliacao.md)
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (31).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (31).png" alt=""><figcaption></figcaption></figure>
 
 Essa funcionalidade é utilizada para controle de qualidade e verificação dos dados cadastrados antes de sua aprovação.
 
@@ -587,7 +586,7 @@ Permite criar e gerenciar espelhos personalizados para exibição de informaçõ
 Os espelhos definem quais campos serão exibidos ao usuário, permitindo personalizar a visualização dos resultados de acordo com a necessidade operacional de cada projeto.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../projetos/espelho-de-caixa.md)
+[Acesse o passo a passo disponível aqui.](../projetos/espelho-de-caixa.md)
 {% endhint %}
 
 <mark style="color:red;">A configuração individual dos campos do espelho é disponibilizada ao Administrador ou ao usuário com a permissão Configurar Espelho Personalizado. O ícone de engrenagem, exibido ao lado do campo selecionado, abre o modal Configuração do Campo para personalização de exibição e formatação. Confira a pré-visualização antes de salvar as alterações.</mark>
@@ -609,7 +608,7 @@ Para realizar a assinatura:
 3. Vá até a aba **Arquivos**;
 4. Selecione o arquivo a ser assinado e clique no ícone (assinar com certificado digital).
 
-Para descobrir como realizar todo o processo, acesse o passo a passo disponível para ver os detalhes e a assinatura de documentos [**aqui**](../../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
+Para descobrir como realizar todo o processo, acesse o passo a passo disponível para ver os detalhes e a assinatura de documentos [**aqui**](../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
 
 </details>
 
@@ -626,7 +625,7 @@ Para aplicar a chancela:
 3. Vá até a aba **Arquivos**;
 4. Selecione o arquivo a ser chancela e clique no ícone .
 
-Para descobrir como realizar todo o processo, acesse o passo a passo disponível para ver os detalhes da aplicação de chancela [**aqui**](../../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
+Para descobrir como realizar todo o processo, acesse o passo a passo disponível para ver os detalhes da aplicação de chancela [**aqui**](../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
 
 </details>
 
@@ -643,7 +642,7 @@ Para aplicar a chancela em lote:
 3. Clique na opção para aplicar **Chancela em lote**;
 4. Confirme a operação para validar os documentos em grupo.
 
-Para descobrir como realizar todo o processo, acesse o passo a passo disponível para aplicação de chancela em lote [**aqui**](../../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
+Para descobrir como realizar todo o processo, acesse o passo a passo disponível para aplicação de chancela em lote [**aqui**](../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
 
 </details>
 
@@ -660,7 +659,7 @@ Para realizar a assinatura em lote:
 3. Clique na opção para **Assinar com certificado pessoal em lote**;
 4. Insira a senha do certificado digital.
 
-Para descobrir como realizar todo o processo, acesse o passo a passo disponível para assinatura em lote [**aqui**](../../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
+Para descobrir como realizar todo o processo, acesse o passo a passo disponível para assinatura em lote [**aqui**](../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
 
 </details>
 
@@ -678,7 +677,7 @@ Para realizar a assinatura:
 4. Selecione o arquivo a ser assinado e clique no ícone **Assinar com certificado digital**.
 5. Insira a senha do certificado digital.
 
-Para descobrir como realizar todo o processo, acesse o passo a passo disponível para ver os detalhes e a assinatura de documentos [**aqui**](../../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
+Para descobrir como realizar todo o processo, acesse o passo a passo disponível para ver os detalhes e a assinatura de documentos [**aqui**](../pesquisar/como-pesquisar-objetos/view-object/aba-arquivos/assinatura-de-documentos/).
 
 </details>
 
@@ -713,7 +712,7 @@ Permite acessar a funcionalidade **Relatório de Projeto**, disponível em:
 Por meio dessa funcionalidade, o usuário pode gerar relatórios contendo informações dos documentos e arquivos armazenados no projeto.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../pesquisar/relatorio-projeto.md)
+[Acesse o passo a passo disponível aqui.](../pesquisar/relatorio-projeto.md)
 {% endhint %}
 
 <mark style="color:red;">No relatório analítico de arquivos, as abas do Excel passam a ser identificadas pelos nomes das pastas em vez dos identificadores. A mudança preserva o conteúdo do relatório e o escopo autorizado de projeto.</mark>
@@ -722,23 +721,45 @@ Por meio dessa funcionalidade, o usuário pode gerar relatórios contendo inform
 
 <details>
 
-<summary>[novo] Emitir Relatórios de Storage</summary>
+<summary>Emitir Relatórios de Storage</summary>
 
-<mark style="color:red;">Permite acessar Dados do Repositório (Storage), consultar indicadores, filtros e a grade de armazenamento e configurar e emitir relatórios detalhados de Storage, exclusivamente para os clientes e projetos autorizados ao usuário. Esta é uma permissão específica da categoria Operações.</mark>
+Esta permissão, disponível na categoria **Operações**, habilita o acesso à funcionalidade **Dados do Repositório (Storage)**, permitindo acompanhar o consumo de armazenamento digital e gerar relatórios personalizados.
 
-<mark style="color:red;">Acesso: usuários com a permissão habilitada consultam a aba Storage por Projeto, respeitando os vínculos concedidos. Administradores do tipo Usuário Cliente dependem desta permissão e permanecem limitados ao próprio cliente e seus projetos. A opção Todos os clientes, a aba Storage por Cliente e as ações ATUALIZAR VALOR DO GB e CONFIGURAÇÕES são exclusivas dos Administradores internos (Usuário SOS).</mark>
+#### **O que essa permissão habilita?**
 
-<mark style="color:red;">Como utilizar: acesse Dados do Repositório, selecione os filtros de cliente e projeto disponíveis, consulte os indicadores de Arquivos Ativos, Arquivos Versionados e Repositório Físico (HD), e utilize Configurar e Gerar Relatório para definir campos, filtros e agrupamentos. A atualização manual dos indicadores deve respeitar o recorte autorizado.</mark>
+* Acessar a aba **Storage por Projeto**;
+* Consultar os indicadores de arquivos ativos, arquivos versionados e ocupação do repositório físico (HD);
+* Aplicar filtros por cliente, projeto e período, conforme as regras da funcionalidade;
+* Solicitar a atualização dos indicadores de armazenamento;
+* Configurar e salvar modelos personalizados de relatórios;
+* Emitir relatórios em Excel, com seleção de campos, filtros e agrupamentos;
+* Baixar os relatórios solicitados na **Central de Downloads**.
 
-<mark style="color:red;">O relatório é processado em segundo plano, em XLSX, e disponibilizado na Central de Downloads. Quando forem selecionados campos em Posição Atual por Projeto, eles serão apresentados em uma aba específica do Excel. O sistema disponibiliza o relatório ao solicitante original; Administradores internos SOS podem visualizar e baixar também relatórios gerados por outros usuários.</mark>
+#### **Regras de acesso por perfil**
 
-<mark style="color:red;">A concessão desta permissão não amplia os vínculos com outros clientes ou projetos nem concede privilégios administrativos. Usuários sem autorização não visualizam o item de menu nem conseguem acessar a funcionalidade diretamente. Alterações na permissão são refletidas no menu após novo login.</mark>
+| **Perfil**                                               | **Abrangência do acesso**                                                              |
+| -------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| **Usuário com a permissão Emitir Relatórios de Storage** | Cliente ativo e projetos aos quais possui acesso.                                      |
+| **Administrador do tipo Usuário Cliente**                | Todos os projetos do próprio cliente, desde que possua a permissão de Storage.         |
+| **Administrador do tipo Usuário SOS**                    | Todos os clientes e projetos, incluindo as funcionalidades administrativas de Storage. |
 
-{% hint style="info" %}
-<mark style="color:red;">**Quando o menu ou o relatório não aparece**</mark>
+**Restrições administrativas**
 
-<mark style="color:red;">Confira a autorização de Storage e os vínculos de cliente e projeto. Se a permissão foi concedida recentemente, faça novo login. A visão global e o acesso a relatórios de outros solicitantes são reservados ao administrador interno (Usuário SOS).</mark>
-{% endhint %}
+As seguintes funcionalidades são exclusivas dos administradores internos do tipo Usuário SOS:
+
+* Selecionar **Todos os clientes**;
+* Acessar a aba **Storage por Cliente**;
+* Atualizar o valor do GB;
+* Acessar as configurações administrativas;
+* Consultar e baixar relatórios solicitados por outros usuários.
+
+A concessão da permissão de Storage não amplia os vínculos de acesso do usuário.
+
+#### **Onde encontrar?**
+
+Acesse **Menu → Storage**
+
+Para consultar o procedimento completo de utilização da funcionalidade, [acesse Storage](../dados-do-repositorio-storage/).
 
 </details>
 
@@ -750,7 +771,7 @@ Usuários com esta permissão habilitada têm acesso aos relatórios padrão do 
 
 Para gerar um relatório padrão:
 
-1. No menu lateral, acesse [**Relatórios > Relatório Padrão**](../../relatorios/relatorios-padrao.md);
+1. No menu lateral, acesse [**Relatórios > Relatório Padrão**](../relatorios/relatorios-padrao.md);
 2. Preencha os filtros e informações necessárias;
 3. Selecione o formato desejado (XLSX ou CSV);
 4. Clique em **Continuar**;
@@ -777,7 +798,7 @@ Os relatórios possibilitam acompanhar operações relacionadas a:
 Essa funcionalidade auxilia no acompanhamento operacional, auditoria e rastreabilidade das ações realizadas pelos usuários.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../relatorios/relatorios-de-acoes-de-usuarios.md)
+[Acesse o passo a passo disponível aqui.](../relatorios/relatorios-de-acoes-de-usuarios.md)
 {% endhint %}
 
 </details>
@@ -801,7 +822,7 @@ O compartilhamento disponibiliza um pacote contendo:
 Essa funcionalidade está disponível apenas para documentos marcados como **Documento Preservado** e quando o parâmetro do projeto **Compartilhar Pacotes de Preservação** estiver habilitado.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../pesquisar/como-pesquisar-objetos/resultados-da-pesquisa.md#compartilhamento-de-documentos)
+[Acesse o passo a passo disponível aqui.](../pesquisar/como-pesquisar-objetos/resultados-da-pesquisa.md#compartilhamento-de-documentos)
 {% endhint %}
 
 </details>
@@ -827,7 +848,7 @@ O compartilhamento pode incluir:
 Essa funcionalidade está disponível apenas para documentos marcados como **Documento Preservado** e quando o parâmetro do projeto **Compartilhar Pacotes de Preservação** estiver habilitado.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../pesquisar/como-pesquisar-objetos/resultados-da-pesquisa.md#compartilhamento-de-documentos)
+[Acesse o passo a passo disponível aqui.](../pesquisar/como-pesquisar-objetos/resultados-da-pesquisa.md#compartilhamento-de-documentos)
 {% endhint %}
 
 </details>
@@ -840,9 +861,9 @@ Essa permissão permite que o usuário compartilhe documentos diretamente pela g
 
 **O que essa permissão habilita:**
 
-Ao ser ativada, será exibido um ícone ![](<../../../.gitbook/assets/image (586).png>) na grade de resultados da pesquisa, permitindo o envio rápido de documentos para outros usuários via e-mail.
+Ao ser ativada, será exibido um ícone ![](<../../.gitbook/assets/image (586).png>) na grade de resultados da pesquisa, permitindo o envio rápido de documentos para outros usuários via e-mail.
 
-<figure><img src="../../../.gitbook/assets/image (587).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (587).png" alt=""><figcaption></figcaption></figure>
 
 **Como utilizar:**
 
@@ -870,9 +891,9 @@ Essa funcionalidade é ideal para envio controlado e seguro de documentos sem ne
 
 Permite acesso a aba de Solicitações > implantação, permite criar solicitações de implantação de caixas/documentos.
 
-Para conferir o passo a passo de como solicitar a implantação, [acesse aqui](../../solicitacoes/solicitar-implantacao.md).
+Para conferir o passo a passo de como solicitar a implantação, [acesse aqui](../solicitacoes/solicitar-implantacao.md).
 
-<figure><img src="../../../.gitbook/assets/image (585).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (585).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -891,7 +912,7 @@ Essa funcionalidade permite:
 * Cancelar a solicitação, se necessário;
 * Visualizar e baixar a Ordem de Serviço (O.S.) digital.
 
-<figure><img src="../../../.gitbook/assets/image (584).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (584).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">Na consulta de O.S. de Empréstimo, o histórico passa a registrar a inclusão posterior de objetos, identificando o objeto adicionado, o responsável, a data/hora e o status da O.S. A visualização da solicitação, por si só, não autoriza adicionar objetos: a operação exige Guarda ou Realizar Solicitação, além das demais condições da modalidade.</mark>
 
@@ -905,9 +926,9 @@ Com essa permissão habilitada, o usuário poderá criar solicitações no siste
 
 Na tela de pesquisa, será exibido o ícone do **carrinho** acima da grade de resultados, permitindo a seleção de documentos para compor a solicitação.
 
-Para conferir o passo a passo de como realizar uma solicitação, [acesse aqui](../../pesquisar/como-fazer-solicitacoes-de-objeto.md).
+Para conferir o passo a passo de como realizar uma solicitação, [acesse aqui](../pesquisar/como-fazer-solicitacoes-de-objeto.md).
 
-<figure><img src="../../../.gitbook/assets/image (583).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (583).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">A permissão Realizar Solicitação, assim como Guarda, permite incluir objetos em uma O.S. de Empréstimo existente, quando o cliente estiver com o parâmetro Permitir Inclusão de Objetos em O.S Após Abertura habilitado e a O.S. estiver ABERTA ou EM ATENDIMENTO.</mark>
 
@@ -941,7 +962,7 @@ Ao ativar essa permissão, o usuário poderá realizar **atividades operacionais
 * 🔄 **Atualização do status de caixas/documentos conforme fluxo operacional**;
 * 🧩 **Alimentação de projetos em andamento** com novas caixas, conforme planejamento de guarda.
 
-<figure><img src="../../../.gitbook/assets/image (582).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (582).png" alt=""><figcaption></figcaption></figure>
 
 <mark style="color:red;">Além do atendimento de solicitações, a permissão Guarda permite incluir objetos em O.S. de Empréstimo já ABERTA ou EM ATENDIMENTO, desde que o cliente tenha habilitado o parâmetro Permitir Inclusão de Objetos em O.S Após Abertura. O objeto deve estar ARQUIVADO, não pode estar duplicado na mesma O.S. e a inclusão é registrada no histórico.</mark>
 
@@ -965,7 +986,7 @@ Ao clicar nesta opção, o usuário será direcionado para a **tela de arquivame
 
 Essa funcionalidade garante maior controle, rastreabilidade e eficiência no processo de arquivamento físico.
 
-<figure><img src="../../../.gitbook/assets/image (581).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (581).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -987,7 +1008,7 @@ A solicitação será processada para avaliação e resposta pela equipe respons
 **Atenção**: Essa funcionalidade é exclusiva para uso do **Centro de Excelência – COE** do grupo **SOSDocs**.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (580).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (580).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -1000,7 +1021,7 @@ Permite realizar a importação em massa de objetos documentais para o sistema, 
 Essa funcionalidade é normalmente utilizada em processos de migração de dados ou carga inicial de documentos.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../importacao/)
+[Acesse o passo a passo disponível aqui.](../importacao/)
 {% endhint %}
 
 </details>
@@ -1014,7 +1035,7 @@ Permite gerar a Ficha de Transporte de Documentos, utilizada para registrar form
 A ficha contém informações que garantem a rastreabilidade da transferência documental.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../solicitacoes/emitir-ficha-de-transporte.md)
+[Acesse o passo a passo disponível aqui.](../solicitacoes/emitir-ficha-de-transporte.md)
 {% endhint %}
 
 </details>
@@ -1028,7 +1049,7 @@ Permite visualizar, em uma única tela, todas as **Fotolabels** vinculadas às c
 Com essa funcionalidade, o usuário pode navegar pela estrutura das caixas e verificar rapidamente as imagens das Fotolabels associadas, sem a necessidade de acessar cada caixa individualmente no repositório documental.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../pesquisar/como-pesquisar-objetos/mais-acoes-nas-pastas-do-repositorios.md#navegar-por-fotolabel)
+[Acesse o passo a passo disponível aqui.](../pesquisar/como-pesquisar-objetos/mais-acoes-nas-pastas-do-repositorios.md#navegar-por-fotolabel)
 {% endhint %}
 
 </details>
@@ -1039,9 +1060,9 @@ Com essa funcionalidade, o usuário pode navegar pela estrutura das caixas e ver
 
 Com essa permissão habilitada, o usuário passa a ter acesso à funcionalidade no menu: **`Gestão de Operações > Gerenciar Reimpressão`**.
 
-[`Acesse aqui o passo a passo.`](../../gestao-de-operacoes/gerenciar-reimpressoes.md)
+[`Acesse aqui o passo a passo.`](../gestao-de-operacoes/gerenciar-reimpressoes.md)
 
-<figure><img src="../../../.gitbook/assets/image (579).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (579).png" alt=""><figcaption></figcaption></figure>
 
 Essa funcionalidade permite visualizar e aprovar solicitações de impressão de etiquetas realizadas durante a operação — seja na fase de implantação ou em situações que demandem uma segunda impressão. A permissão oferece mais controle e rastreabilidade sobre o processo de rotulagem de documentos e caixas.
 
@@ -1056,7 +1077,7 @@ Permite criar, editar, acompanhar e finalizar operações de transporte document
 A funcionalidade possibilita controlar a movimentação de documentos, caixas e ordens de serviço, registrando ocorrências e mantendo a rastreabilidade de todas as etapas do transporte.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../transporte/)
+[Acesse o passo a passo disponível aqui.](../transporte/)
 {% endhint %}
 
 </details>
@@ -1077,7 +1098,7 @@ Para acessar o app, vá até a **barra superior** do sistema, clique em **`Outro
 Essa funcionalidade é exclusiva para dispositivos com sistema operacional Android.
 {% endhint %}
 
-<figure><img src="../../../.gitbook/assets/image (578).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (578).png" alt=""><figcaption></figcaption></figure>
 
 </details>
 
@@ -1090,7 +1111,7 @@ Essa funcionalidade é exclusiva para dispositivos com sistema operacional Andro
 Permite gerar e imprimir etiquetas vinculadas ao usuário autenticado para utilização em processos de identificação documental, guarda física ou movimentação de objetos.
 
 {% hint style="info" icon="link-horizontal" %}
-[Acesse o passo a passo disponível aqui.](../../../aplicativos/etiqpress.md)
+[Acesse o passo a passo disponível aqui.](../../aplicativos/etiqpress.md)
 {% endhint %}
 
 </details>
@@ -1127,4 +1148,4 @@ Essa integração possibilita compartilhar informações entre os sistemas, mant
 
 </details>
 
-<a href="./" class="button secondary" data-icon="circle-left">Voltar</a>
+<a href="usuarios/" class="button secondary" data-icon="circle-left">Voltar</a>
