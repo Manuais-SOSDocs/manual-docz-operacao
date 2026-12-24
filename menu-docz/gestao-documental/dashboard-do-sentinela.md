@@ -1,95 +1,204 @@
-# \[novo] Dashboard do Sentinela
+# Dashboard do Sentinela
 
-<mark style="color:red;">O Dashboard do Sentinela — Controladoria da Esteira Documental permite acompanhar a movimentação e a permanência de documentos e caixas nas posições monitoradas, identificar situações que requerem atenção e consultar o histórico de movimentações.</mark>
+O Dashboard do Sentinela — Controladoria da Esteira Documental permite acompanhar a movimentação e a permanência de documentos e caixas nas posições monitoradas, identificar situações que requerem atenção e consultar o histórico de movimentações.
 
-### <mark style="color:red;">Como acessar e consultar</mark>
+<figure><img src="../../.gitbook/assets/image (708).png" alt=""><figcaption></figcaption></figure>
+
+### Como acessar e consultar
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">Possuir Administrador ou Gerenciar Gestão Documental e acesso ao cliente e projeto.</mark>
-* <mark style="color:red;">Ter posições monitoradas e situações configuradas para a esteira de documentos ou caixas que deseja acompanhar.</mark>
+* Possuir Administrador ou Gerenciar Gestão Documental e acesso ao cliente e projeto.
+* Ter posições monitoradas e situações configuradas para a esteira de documentos ou caixas que deseja acompanhar.
 {% endhint %}
 
-1. <mark style="color:red;">Acesse Menu > Gestão Documental > Dashboard do Sentinela.</mark>
-2. <mark style="color:red;">Escolha Documentos — Etapas Documentais ou Caixas — Status da Gestão Documental. As duas esteiras possuem configurações independentes.</mark>
-3. <mark style="color:red;">Selecione Cliente e Projeto (obrigatórios). Defina Data inicial e Data final.</mark>
-4. <mark style="color:red;">Se necessário, delimite a Posição inicial e a Posição final. O intervalo inclui ambas as posições.</mark>
-5. <mark style="color:red;">Aplique os filtros disponíveis, como Situação Gerencial e Tipo de agente. Na consulta de documentos, o filtro Arquivo digital permite distinguir objetos com ou sem arquivo.</mark>
-6. <mark style="color:red;">Clique em Filtrar. Utilize Atualizar para repetir a consulta com os filtros aplicados ou Limpar filtros para preparar uma nova consulta.</mark>
+1. Acesse Menu > Gestão Documental > Dashboard do Sentinela.
+2.  Escolha Documentos — Etapas Documentais ou Caixas — Status da Gestão Documental. As duas esteiras possuem configurações independentes.<br>
 
-<mark style="color:red;">As posições e situações disponíveis dependem da configuração do Sentinela para o projeto. A consulta respeita o acesso do usuário.</mark>
+    <figure><img src="../../.gitbook/assets/image (709).png" alt=""><figcaption></figcaption></figure>
+3.  Selecione Cliente e Projeto (obrigatórios). Defina Data inicial e Data final.<br>
 
-### <mark style="color:red;">Posições monitoradas</mark>
+    <figure><img src="../../.gitbook/assets/image (710).png" alt=""><figcaption></figcaption></figure>
+4. Se necessário, delimite a Posição inicial e a Posição final. O intervalo inclui ambas as posições.
+5. Aplique os filtros disponíveis, como Situação Gerencial e Tipo de agente. Na consulta de documentos, o filtro Arquivo digital permite distinguir objetos com ou sem arquivo.
+6. Clique em Filtrar. Utilize Atualizar para repetir a consulta com os filtros aplicados ou Limpar filtros para preparar uma nova consulta.
 
-<mark style="color:red;">Apresenta a posição atual dos objetos na esteira, os objetos únicos por posição e os indicadores de atenção operacional. Use esta aba para entender onde os objetos estão concentrados e quais posições merecem acompanhamento. A ação Detalhar permite consultar os registros relacionados aos indicadores, quando oferecida.</mark>
+> _As posições e situações disponíveis dependem da_ [_configuração do Sentinela_](configuracoes-do-modulo-sentinela.md) _para o projeto. A consulta respeita o acesso do usuário._
 
-<details>
+### **Posições monitoradas**
 
-<summary>[novo] Por que a posição atual não coincide com os eventos do período?</summary>
+Permite acompanhar a distribuição atual dos documentos e caixas ao longo da esteira operacional, identificando onde os objetos estão concentrados e quais posições precisam de atenção.
 
-<mark style="color:red;">Posições Monitoradas mostra onde os objetos estão atualmente. Já as transições contabilizam mudanças efetivamente registradas no intervalo selecionado. Um documento pode estar em Revisão hoje, mas ter passado por Indexação durante o período anterior. Compare os indicadores considerando essa diferença.</mark>
+<figure><img src="../../.gitbook/assets/image (711).png" alt=""><figcaption></figcaption></figure>
 
-</details>
+**Nesta aba, você pode:**
 
-### <mark style="color:red;">Transições registradas</mark>
-
-<mark style="color:red;">Apresenta as movimentações efetivamente registradas entre uma posição de origem e uma posição de destino. A visualização pode incluir retornos, desvios e origem não identificada; por isso, não equivale necessariamente ao fluxo esperado.</mark>
-
-<mark style="color:red;">A grade exibe origem e destino, objetos movimentados, eventos registrados, participação, última ocorrência e responsável predominante. Um objeto pode ter mais de um evento. Utilize a pesquisa para localizar transições, Detalhar para consultar os registros e Exportar CSV para obter a listagem.</mark>
-
-### <mark style="color:red;">Sem movimentação</mark>
-
-<mark style="color:red;">Identifica posições monitoradas sem entradas nem saídas no período consultado, inclusive posições que não possuem objetos atualmente. A consulta informa a posição atual, a quantidade de objetos e a referência do último registro, quando disponível. Utilize Ver configuração completa para consultar as posições configuradas, conforme a permissão.</mark>
-
-<mark style="color:red;">Essa visão de posições sem entradas e saídas é diferente da situação gerencial Sem movimentação no período, que avalia os objetos segundo o tempo de referência configurado.</mark>
+* Identificar a posição atual dos objetos;
+* Consultar a quantidade de objetos únicos por posição;
+* Acompanhar os indicadores de atenção operacional;
+* Clicar em **Detalhar** para consultar os registros que compõem o indicador, quando disponível.
 
 <details>
 
-<summary>[novo] Uma posição sem movimentação significa que há objetos parados?</summary>
+<summary>Por que a posição atual não coincide com os eventos do período?</summary>
 
-<mark style="color:red;">Não necessariamente. A aba identifica posições sem entrada e saída durante o período, mesmo que estejam vazias. Verifique a quantidade atual de objetos e os registros antes de concluir que houve atraso. O filtro gerencial Sem movimentação no período analisa objetos conforme o tempo configurado.</mark>
+A posição atual representa onde o objeto se encontra, enquanto os eventos representam as movimentações realizadas durante o período consultado.
+
+**Exemplo:** um documento pode ter passado pela etapa de Indexação durante o período pesquisado, mas atualmente estar na etapa de Revisão.
 
 </details>
 
-### <mark style="color:red;">Gargalos e impedimentos</mark>
+### Transições registradas
 
-<mark style="color:red;">Destaca posições e objetos que requerem atenção operacional. As informações incluem posição atual, tempo na posição, classificação e última alteração. Utilize Detalhar ou Ver detalhamento completo quando disponíveis para investigar os registros.</mark>
+Permite acompanhar o caminho efetivamente percorrido pelos objetos dentro da esteira, identificando as movimentações entre as etapas ou status.
 
-<mark style="color:red;">O Sentinela diferencia possível gargalo, tempo excedido na posição e impedimento comprovado. Não atribua uma causa ao atraso sem evidência registrada no DocZ.</mark>
+<figure><img src="../../.gitbook/assets/image (712).png" alt=""><figcaption></figcaption></figure>
+
+**Nesta aba, você pode identificar:**
+
+* Posição de origem e destino;
+* Quantidade de objetos movimentados;
+* Quantidade de eventos registrados;
+* Participação da transição nas movimentações;
+* Data da última ocorrência;
+* Responsável predominante.
+
+Utilize as opções de **Pesquisar**, **Detalhar** e **Exportar CSV** para aprofundar a análise.
+
+{% hint style="info" %}
+#### **Importante**
+
+Um mesmo objeto pode realizar diversas movimentações durante o período. Por isso, a quantidade de eventos registrados não corresponde necessariamente à quantidade de objetos movimentados.
+
+As transições também podem apresentar retornos, desvios ou movimentações cuja origem não foi identificada.
+{% endhint %}
+
+### Sem movimentação
+
+Permite identificar as posições da esteira que não registraram entradas ou saídas de objetos durante o período pesquisado.
+
+<figure><img src="../../.gitbook/assets/image (713).png" alt=""><figcaption></figcaption></figure>
+
+**Nesta aba, você pode:**
+
+* Identificar posições sem atividade;
+* Consultar a quantidade atual de objetos nessas posições;
+* Verificar a referência da última movimentação registrada, quando disponível;
+* Consultar as posições configuradas por meio da opção **Ver configuração completa**, conforme sua permissão.
 
 <details>
 
-<summary>[novo] Quando devo investigar um possível gargalo?</summary>
+<summary>Uma posição sem movimentação significa que há objetos parados?</summary>
 
-<mark style="color:red;">Quando o objeto atingir o tempo máximo definido para a posição, consulte o detalhamento, a última alteração e os registros disponíveis. A permanência acima do esperado é um sinal de atenção, não uma confirmação de impedimento. Para classificar um bloqueio como comprovado, é necessária uma condição ou ocorrência registrada.</mark>
+Não necessariamente. Uma posição pode estar sem movimentação porque não recebeu objetos durante o período ou porque os objetos existentes permaneceram nela.
+
+A ausência de movimentação em uma posição é diferente da situação gerencial **Sem movimentação no período**, que considera o tempo de referência configurado para os objetos.
 
 </details>
 
-### <mark style="color:red;">Histórico detalhado</mark>
+### Gargalos e impedimentos
 
-<mark style="color:red;">Exibe uma linha por mudança efetiva de etapa documental ou status no período; o mesmo objeto pode aparecer em mais de uma linha. A grade permite consultar objeto, origem, destino ou posição atual, data e hora, tempo na posição, responsável e classificação. Pesquise o registro, utilize Detalhar ou abra o objeto pelo identificador quando disponibilizado. A opção Exportar CSV exporta os registros da consulta.</mark>
+Auxilia na identificação de situações que precisam de atenção, permitindo ao gestor investigar possíveis dificuldades na continuidade do fluxo operacional.
 
-### <mark style="color:red;">Como interpretar os resultados</mark>
+<figure><img src="../../.gitbook/assets/image (714).png" alt=""><figcaption></figcaption></figure>
 
-<mark style="color:red;">Utilize as posições monitoradas para identificar concentrações, Transições registradas para analisar o fluxo efetivo, Sem movimentação para verificar posições sem atividade, Gargalos e impedimentos para priorizar a análise e Histórico detalhado para rastrear eventos individualmente.</mark>
+**Nesta aba, você pode consultar:**
 
-<mark style="color:red;">Exemplo: em uma esteira com a posição Revisão monitorada por 2 dias corridos, um documento que permanece nela continuamente por esse período atinge o tempo máximo sem avanço. A classificação depende das situações habilitadas e das evidências registradas.</mark>
+* Posição atual do objeto;
+* Tempo de permanência na posição;
+* Classificação da situação gerencial;
+* Última alteração registrada.
+
+Utilize as opções **Detalhar** ou **Ver detalhamento completo**, quando disponíveis, para investigar os registros.
+
+#### **Entenda as situações gerenciais**
+
+<table><thead><tr><th width="172.00006103515625">Situação</th><th>O que significa?</th></tr></thead><tbody><tr><td><strong>Tempo excedido na posição</strong></td><td>O objeto ultrapassou o tempo máximo de permanência configurado para aquela posição.</td></tr><tr><td><strong>Possível gargalo</strong></td><td>Foi identificada uma situação que pode estar comprometendo a continuidade do fluxo e precisa ser investigada.</td></tr><tr><td><strong>Impedimento comprovado</strong></td><td>Existe evidência registrada de um impedimento à continuidade do fluxo.</td></tr></tbody></table>
 
 <details>
 
-<summary>[novo] Por que a consulta está vazia ou um filtro não aparece?</summary>
+<summary>Quando devo investigar um possível gargalo?</summary>
 
-<mark style="color:red;">Confira o cliente, projeto, período, esteira escolhida, posições monitoradas, situações habilitadas e demais filtros. Pode não haver eventos compatíveis com o recorte. Solicite a conferência da configuração quando esperava uma posição ou situação que não está disponível.</mark>
+Sempre que os indicadores sinalizarem situações que possam comprometer o andamento das atividades, como a concentração de objetos em determinada posição ou a permanência prolongada.
+
+_<mark style="color:$danger;">Um possível gargalo é um sinal de atenção, não uma confirmação da causa do atraso.</mark>_
+
+</details>
+
+### Histórico detalhado
+
+Permite consultar individualmente as movimentações realizadas pelos documentos e caixas, oferecendo uma visão cronológica do caminho percorrido por cada objeto.
+
+<figure><img src="../../.gitbook/assets/image (715).png" alt=""><figcaption></figcaption></figure>
+
+**Nesta aba, você pode consultar:**
+
+* Identificação do objeto;
+* Posição de origem e destino;
+* Data e hora da movimentação;
+* Tempo de permanência na posição;
+* Responsável pela movimentação;
+* Classificação da situação.
+
+Utilize a pesquisa para localizar registros específicos, a opção **Detalhar** para consultar informações complementares e **Exportar CSV** para obter a listagem da consulta. ↙️
+
+<figure><img src="../../.gitbook/assets/image (716).png" alt=""><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+#### **Importante**
+
+Cada linha representa uma movimentação registrada. Portanto, um mesmo objeto pode aparecer diversas vezes no histórico, conforme as mudanças de etapa ou status realizadas durante o período.
+{% endhint %}
+
+### **Como interpretar os resultados**
+
+Cada aba do Sentinela responde a uma necessidade diferente de acompanhamento operacional.
+
+<table><thead><tr><th width="512">Se você deseja saber...</th><th align="center">Acesse</th></tr></thead><tbody><tr><td>Onde os objetos estão atualmente?</td><td align="center"><strong>Posições monitoradas</strong></td></tr><tr><td>Qual caminho os objetos estão percorrendo?</td><td align="center"><strong>Transições registradas</strong></td></tr><tr><td>Quais posições estão sem atividade?</td><td align="center"><strong>Sem movimentação</strong></td></tr><tr><td>Quais situações precisam de atenção?</td><td align="center"><strong>Gargalos e impedimentos</strong></td></tr><tr><td>O que aconteceu com determinado objeto?</td><td align="center"><strong>Histórico detalhado</strong></td></tr></tbody></table>
+
+#### **Exemplo prático**
+
+{% columns %}
+{% column %}
+Considere uma esteira documental composta pelas seguintes etapas:
+
+<figure><img src="../../.gitbook/assets/image (717).png" alt=""><figcaption></figcaption></figure>
+{% endcolumn %}
+
+{% column %}
+Se um documento permanecer continuamente na etapa **Em revisão** durante dois dias corridos, ele atingirá o tempo máximo sem avanço configurado para essa posição.
+
+A situação gerencial apresentada dependerá das configurações de monitoramento e das evidências registradas no sistema.
+{% endcolumn %}
+{% endcolumns %}
+
+### **Dúvidas frequentes**
+
+<details>
+
+<summary>Por que a consulta está vazia ou um filtro não aparece?</summary>
+
+Verifique se:
+
+* O projeto selecionado está correto;
+* A esteira de documentos ou caixas está configurada para monitoramento;
+* Existem registros correspondentes ao período pesquisado;
+* As posições desejadas estão configuradas no Sentinela;
+* O usuário possui acesso ao projeto consultado.
 
 </details>
 
 <details>
 
-<summary>[novo] Consigo detalhar um indicador, mas não abrir o objeto?</summary>
+<summary>Consigo detalhar um indicador, mas não abrir o objeto?</summary>
 
-<mark style="color:red;">O direito de consultar o Dashboard não amplia automaticamente o acesso ao cadastro do objeto. A abertura de detalhes, a consulta das configurações e outras ações respeitam suas próprias autorizações. Solicite ao responsável a conferência do acesso, sem tentar contornar a restrição.</mark>
+O acesso aos indicadores do Sentinela não concede automaticamente acesso aos objetos monitorados.
+
+Para abrir um documento ou caixa, o usuário precisa possuir as permissões de acesso correspondentes ao objeto.
 
 </details>
 
-<mark style="color:red;">\[Revisão editorial: inserir capturas atuais dos filtros e das cinco abas, utilizando dados de demonstração anonimizados.]</mark>
+
+
+<a href="./" class="button secondary" data-icon="circle-left">Voltar</a>

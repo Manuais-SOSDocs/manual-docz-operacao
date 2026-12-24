@@ -200,34 +200,36 @@ Caso não existam registros para os filtros selecionados:
 
 </details>
 
-### <mark style="color:red;">Análise por usuário validador</mark>
+### Análise por usuário validador
 
 <details>
 
-<summary>[novo] Campo ausente significa que a indexação está errada?</summary>
+<summary>Campo ausente significa que a indexação está errada?</summary>
 
-<mark style="color:red;">Não. Significa que a IA não sugeriu um valor para aquele campo. Durante a validação, um usuário pode preencher manualmente a informação. Se o campo for opcional, permanecer vazio pode ser aceitável segundo as regras de preenchimento do projeto. Avalie a obrigatoriedade antes de concluir que houve falha.</mark>
+Não. Significa que a IA não sugeriu um valor para aquele campo. Durante a validação, um usuário pode preencher manualmente a informação. Se o campo for opcional, permanecer vazio pode ser aceitável segundo as regras de preenchimento do projeto. Avalie a obrigatoriedade antes de concluir que houve falha.
+
+> Analise Campos Ausentes em conjunto com a obrigatoriedade do campo. A ausência de sugestão da IA não significa necessariamente ausência de informação no cadastro final: a validação humana pode complementar o dado.
 
 </details>
 
 <details>
 
-<summary>[novo] Por que não aparecem dados de um determinado validador?</summary>
+<summary>Por que não aparecem dados de um determinado validador?</summary>
 
-<mark style="color:red;">Confira o cliente, projeto, período e os demais filtros. A consulta considera os documentos que possuem validação registrada dentro dos critérios selecionados. Se não houver registros compatíveis, a tela pode não apresentar indicadores; isso não prova que o usuário não tenha indexado documentos.</mark>
+Confira o cliente, projeto, período e os demais filtros. A consulta considera os documentos que possuem validação registrada dentro dos critérios selecionados. Se não houver registros compatíveis, a tela pode não apresentar indicadores; isso não prova que o usuário não tenha indexado documentos.
 
 </details>
 
 <details>
 
-<summary>[novo] Os indicadores servem para classificar o desempenho individual?</summary>
+<summary>Os indicadores servem para classificar o desempenho individual?</summary>
 
-<mark style="color:red;">O objetivo é compreender como as sugestões da IA foram utilizadas, corrigidas ou complementadas. Uma quantidade maior de correções ou campos ausentes pode refletir o tipo de documento, a configuração dos metadados e a complexidade da validação. Use os resultados para orientar melhorias, não como uma avaliação isolada de desempenho.</mark>
+O objetivo é compreender como as sugestões da IA foram utilizadas, corrigidas ou complementadas. Uma quantidade maior de correções ou campos ausentes pode refletir o tipo de documento, a configuração dos metadados e a complexidade da validação. Use os resultados para orientar melhorias, não como uma avaliação isolada de desempenho.
 
 </details>
 
-<mark style="color:red;">Na aba Por Usuário, acompanhe documentos e campos avaliados, valores mantidos conforme a IA, corrigidos ou preenchidos manualmente e divergências identificadas. Utilize o filtro Usuário Validador para direcionar a consulta a um responsável, conforme os clientes, projetos e filtros autorizados.</mark>
+> Na aba Por Usuário, acompanhe documentos e campos avaliados, valores mantidos conforme a IA, corrigidos ou preenchidos manualmente e divergências identificadas. Utilize o filtro Usuário Validador para direcionar a consulta a um responsável, conforme os clientes, projetos e filtros autorizados.
 
-<mark style="color:red;">Analise Campos Ausentes em conjunto com a obrigatoriedade do campo. A ausência de sugestão da IA não significa necessariamente ausência de informação no cadastro final: a validação humana pode complementar o dado.</mark>
+
 
 <a href="./" class="button secondary" data-icon="circle-left">Voltar</a>
