@@ -54,12 +54,6 @@ Cada um desses níveis é descrito a seguir.
 
 ***
 
-{% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso ao sistema**</mark>
-
-<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Realizar Login Externo (Keycloak)**</mark> <mark style="color:red;"></mark><mark style="color:red;">permite utilizar o login externo. A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Acessar Exclusivo por Certificado Digital**</mark> <mark style="color:red;"></mark><mark style="color:red;">restringe o acesso ao sistema exclusivamente por certificado digital, conforme a configuração da conta.</mark>
-{% endhint %}
-
 ## 🚪 Como acessar o DocZ <a href="#como-acessar-o-docz" id="como-acessar-o-docz"></a>
 
 <details>
@@ -123,6 +117,12 @@ Você será levado para o painel inicial da sua instituição
 {% endhint %}
 
 </details>
+
+{% hint style="info" %}
+**Autenticação no sistema**
+
+A permissão **Realizar Login Externo (Keycloak)** permite utilizar o login externo. A permissão **Acessar Exclusivo por Certificado Digital** restringe o acesso ao sistema exclusivamente por certificado digital, conforme a configuração da conta.
+{% endhint %}
 
 ***
 
