@@ -25,10 +25,10 @@ layout:
 # Central de Downloads
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir Relatórios**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita a Central de Downloads para acompanhar os relatórios exportados em segundo plano.</mark>
-* <mark style="color:red;">No caso de relatórios de Storage, somente o solicitante original e o administrador interno do tipo Usuário SOS podem baixar o resultado.</mark>
+* A permissão **Emitir Relatórios** habilita a Central de Downloads para acompanhar os relatórios exportados em segundo plano.
+* No caso de relatórios de Storage, somente o solicitante original e o administrador interno do tipo Usuário SOS podem baixar o resultado.
 {% endhint %}
 
 A tela **Central de Downloads** permite que o usuário localize e baixe relatórios que foram gerados em segundo plano pelo sistema.

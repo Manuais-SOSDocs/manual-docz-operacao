@@ -5,6 +5,12 @@ icon: house
 
 # PAINEL
 
+{% hint style="info" %}
+**Requisito de acesso**
+
+É necessário possuir a permissão Visualizar Painel e ter acesso aos clientes e projetos que deseja consultar.
+{% endhint %}
+
 ### <img src="../.gitbook/assets/barra superior.png" alt="" data-size="line"> Barra superior
 
 Antes de explorarmos o painel principal, observe a barra superior — ela está sempre visível no topo da tela.\
@@ -298,44 +304,44 @@ O menu lateral é o ponto de partida para acessar as principais funcionalidades 
 
 <table data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><p><img src="../.gitbook/assets/image (175).png" alt=""><br></p><p>Permite localizar caixas ou documentos pelos metadados.</p><p><sub><mark style="color:$warning;">🛈 Os campos buscáveis podem ser configurados, adaptando a busca às necessidades do cliente.</mark></sub></p></td><td></td></tr><tr><td><p><img src="../.gitbook/assets/image (160).png" alt=""><br></p><p>Fornece visão geral do sistema, incluindo indicadores, gráficos e atalhos para atividades frequentes.<br></p></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (161).png" alt=""><br><br>Redireciona o usuário logado diretamente para o ambiente SmartDocs sem novo login.<br><sub><mark style="color:$warning;">🛈 Requer permissão específica e acesso aos dois sistemas.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (162).png" alt=""><br><br>Exibe os projetos do cliente, permitindo selecionar, criar, editar, definir parâmetros de acesso, SLA e outras configurações.<br><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (163).png" alt=""><br><br>Pesquisa objetos, gerencia filtros e metadados, formulários de busca, relatórios e o banco de dados.<br><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (165).png" alt=""><br><br>Controle do espaço ocupado por cliente e projeto. Permite emissão de relatórios detalhados de governança.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (164).png" alt=""><br><br>Gerencia e controla as ordens de serviço (O.S.), permitindo visualizar e atender solicitações.<br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (166).png" alt=""><br><br>Área administrativa para ajustes e personalizações do sistema.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (167).png" alt=""><br><br>Permite importar metadados em massa sobre os objetos do projeto.<br><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (168).png" alt=""><br><br>Criação, edição e gerenciamento de usuários e grupos do sistema.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (169).png" alt=""><br><br>Cadastro e gerenciamento de clientes e contratos.<br><sub><mark style="color:$warning;">🛈 Permissão exclusivo para administradores.</mark></sub><br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (170).png" alt=""><br><br>Permite gerenciar o tratamento documental, distribuir atividades, cadastrar instrumentos arquivísticos e gerenciar digitalizações.</td><td></td></tr><tr><td><img src="../.gitbook/assets/image (171).png" alt=""><br><br>Gerencia informações de transporte, incluindo cadastro e acompanhamento de veículos e serviços.</td><td></td></tr><tr><td><img src="../.gitbook/assets/image (174).png" alt=""><br><br>Gerencia armazéns e o armazenamento dos objetos dos clientes, incluindo recursos para arquivamento e localização.</td><td></td></tr><tr><td><img src="../.gitbook/assets/image (173).png" alt=""><br><br>Permite realizar trilhas de auditoria e gerenciar reimpressões de etiquetas pelo EtiqPress.<br></td><td></td></tr><tr><td><img src="../.gitbook/assets/image (172).png" alt=""><br><br>Geração e exportação de relatórios e indicadores para análise ou prestação de contas.</td><td></td></tr></tbody></table>
 
-### <mark style="color:red;">Suporte</mark>
+### Suporte
 
-<mark style="color:red;">O botão SUPORTE, localizado na interface do DocZ, permite acessar o canal de suporte do produto. Na versão de dezembro de 2026, esse acesso passa a direcionar para o Yuupe.</mark>
+O botão SUPORTE, localizado na interface do DocZ, permite acessar o canal de suporte do produto.&#x20;
 
-1. <mark style="color:red;">Clique no botão Suporte no sistema.</mark>
-2. <mark style="color:red;">Acesse o canal exibido e siga as instruções de abertura do chamado.</mark>
-3. <mark style="color:red;">Descreva a situação de forma objetiva, informando cliente e projeto relacionados, número da O.S. quando aplicável e evidências necessárias. Evite incluir informações pessoais ou documentos desnecessários.</mark>
-4. <mark style="color:red;">Acompanhe o atendimento pelo canal disponibilizado.</mark>
+<figure><img src="../.gitbook/assets/image (729).png" alt=""><figcaption></figcaption></figure>
 
-<mark style="color:red;">\[Revisão editorial: substituir a captura do atendimento antigo e confirmar o fluxo e o endereço atual do Yuupe. O formulário antigo e seu link foram retirados para não direcionar o usuário a um canal desatualizado.]</mark>
+1. Clique no botão Suporte no sistema.
+2. Acesse o canal exibido e siga as instruções de abertura do chamado.
+3. Descreva a situação de forma objetiva, informando cliente e projeto relacionados, número da O.S. quando aplicável e evidências necessárias. Evite incluir informações pessoais ou documentos desnecessários.
+4. Acompanhe o atendimento pelo canal disponibilizado.
 
-### <mark style="color:red;">Data de referência e atualização dos indicadores do Painel</mark>
-
-{% hint style="info" %}
-<mark style="color:red;">**Requisito de acesso**</mark>
-
-<mark style="color:red;">É necessário possuir a permissão Visualizar Painel e ter acesso aos clientes e projetos que deseja consultar.</mark>
-{% endhint %}
-
-<mark style="color:red;">Indicadores de maior processamento são apresentados a partir de informações previamente consolidadas, atualizadas periodicamente.</mark>
-
-<mark style="color:red;">Consulte a data e hora da última atualização no Painel antes de interpretar os indicadores. Quando precisar de informações mais recentes, utilize Atualizar para solicitar novo processamento. O sistema informa que a atualização completa pode levar alguns minutos. Aguarde a conclusão e confira a nova referência.</mark>
+#### Mais informações:
 
 <details>
 
-<summary>[novo] Por que o total do Painel pode ser diferente da pesquisa?</summary>
+<summary>Data de referência e atualização dos indicadores do Painel</summary>
 
-<mark style="color:red;">O Painel apresenta informações consolidadas em determinada data e hora. Um documento cadastrado ou alterado depois dessa referência pode já aparecer na pesquisa, mas ainda não estar refletido nos indicadores.</mark>
+Indicadores de maior processamento são apresentados a partir de informações previamente consolidadas, atualizadas periodicamente.
 
-<mark style="color:red;">Confira os filtros de cliente e projeto e a data da última atualização. Se precisar de dados mais recentes, solicite Atualizar, confirme e aguarde o processamento antes de comparar novamente.</mark>
+Consulte a data e hora da última atualização no Painel antes de interpretar os indicadores. Quando precisar de informações mais recentes, utilize Atualizar para solicitar novo processamento. O sistema informa que a atualização completa pode levar alguns minutos. Aguarde a conclusão e confira a nova referência.
 
 </details>
 
 <details>
 
-<summary>[novo] Atualizar não significa alterar os registros</summary>
+<summary>Por que o total do Painel pode ser diferente da pesquisa?</summary>
 
-<mark style="color:red;">A atualização apenas recalcula os indicadores. Ela não muda o cadastro, a etapa nem o status das caixas ou documentos. Durante o processamento, considere a referência de atualização exibida.</mark>
+O Painel apresenta informações consolidadas em determinada data e hora. Um documento cadastrado ou alterado depois dessa referência pode já aparecer na pesquisa, mas ainda não estar refletido nos indicadores.
+
+Confira os filtros de cliente e projeto e a data da última atualização. Se precisar de dados mais recentes, solicite Atualizar, confirme e aguarde o processamento antes de comparar novamente.
+
+</details>
+
+<details>
+
+<summary>Atualizar não significa alterar os registros</summary>
+
+A atualização apenas recalcula os indicadores. Ela não muda o cadastro, a etapa nem o status das caixas ou documentos. Durante o processamento, considere a referência de atualização exibida.
 
 </details>
 

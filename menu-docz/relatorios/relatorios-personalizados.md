@@ -25,9 +25,9 @@ layout:
 # Relatórios Personalizados
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">A permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir Relatórios**</mark> <mark style="color:red;"></mark><mark style="color:red;">habilita o acesso ao módulo e permite criar e visualizar relatórios personalizados.</mark>
+A permissão **Emitir Relatórios** habilita o acesso ao módulo e permite criar e visualizar relatórios personalizados.
 {% endhint %}
 
 O módulo de **Relatórios Personalizados** do sistema DocZ permite extrair dados em formato `.xlsx` , com base em filtros específicos como tipo de relatório e período.

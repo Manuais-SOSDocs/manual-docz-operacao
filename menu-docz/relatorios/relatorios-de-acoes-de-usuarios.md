@@ -24,10 +24,10 @@ layout:
 # Relatórios de Ações de Usuários
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Relatórios de Ações de Usuários**</mark> <mark style="color:red;"></mark><mark style="color:red;">e acesso ao módulo Relatórios, conforme o perfil.</mark>
-* <mark style="color:red;">A consulta e a exportação respeitam as autorizações de cliente/projeto e as informações disponíveis para acompanhamento das atividades.</mark>
+* Possuir **Visualizar Relatórios de Ações de Usuários** e acesso ao módulo Relatórios, conforme o perfil.
+* A consulta e a exportação respeitam as autorizações de cliente/projeto e as informações disponíveis para acompanhamento das atividades.
 {% endhint %}
 
 A funcionalidade **Relatórios de Ações de Usuários** permite consultar e gerar relatórios relacionados às operações realizadas pelos usuários no sistema DocZ, especialmente atividades vinculadas à geração de etiquetas e processos de implantação, indexação e catalogação documental.

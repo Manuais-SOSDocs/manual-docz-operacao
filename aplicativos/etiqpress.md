@@ -24,9 +24,9 @@ layout:
 # EtiqPress
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões de impressão e aprovação**</mark>
+**Permissões de impressão e aprovação**
 
-<mark style="color:red;">Para imprimir etiquetas de usuário, possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Imprimir Etiqueta de Usuário**</mark><mark style="color:red;">. Quando uma reimpressão exigir aprovação, o responsável pela aprovação precisa da permissão</mark> <mark style="color:red;"></mark><mark style="color:red;">**Aprova Reimpressão**</mark><mark style="color:red;">.</mark>
+Para imprimir etiquetas de usuário, possuir **Imprimir Etiqueta de Usuário**. Quando uma reimpressão exigir aprovação, o responsável pela aprovação precisa da permissão **Aprova Reimpressão**.
 {% endhint %}
 
 <figure><img src="../.gitbook/assets/Estamos trabalhando para disponibilizar esse conteúdo o quanto antes. Volte em breve ou entre em contato caso precise de ajuda! (3).png" alt=""><figcaption></figcaption></figure>

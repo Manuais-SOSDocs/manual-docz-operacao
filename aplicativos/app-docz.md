@@ -24,9 +24,9 @@ layout:
 # App DocZ
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso ao App DocZ**</mark>
+**Requisitos de acesso ao App DocZ**
 
-<mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Acesso via Aplicativo Android**</mark> <mark style="color:red;"></mark><mark style="color:red;">para utilizar o aplicativo oficial DocZ em dispositivo Android. O acesso ao aplicativo não amplia os vínculos de acesso atribuídos ao usuário.</mark>
+Possuir **Acesso via Aplicativo Android** para utilizar o aplicativo oficial DocZ em dispositivo Android. O acesso ao aplicativo não amplia os vínculos de acesso atribuídos ao usuário.
 {% endhint %}
 
 O **DocZ Mobile** é o aplicativo utilizado para executar operações de gestão documental diretamente no campo ou no ambiente de armazenamento físico.

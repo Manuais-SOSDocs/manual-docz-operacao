@@ -25,10 +25,10 @@ layout:
 # Relatórios Padrão
 
 {% hint style="info" %}
-<mark style="color:red;">**Permissões de acesso aos relatórios padrão**</mark>
+**Permissões de acesso aos relatórios padrão**
 
-* <mark style="color:red;">Possuir</mark> <mark style="color:red;"></mark><mark style="color:red;">**Emitir Relatórios**</mark> <mark style="color:red;"></mark><mark style="color:red;">e</mark> <mark style="color:red;"></mark><mark style="color:red;">**Visualizar Relatórios Padrão**</mark><mark style="color:red;">, conforme o perfil e a autorização para os clientes e projetos selecionados.</mark>
-* <mark style="color:red;">Os relatórios específicos exigem as permissões correspondentes. Para o relatório analítico de arquivos e Storage, confira os requisitos descritos abaixo.</mark>
+* Possuir **Emitir Relatórios** e **Visualizar Relatórios Padrão**, conforme o perfil e a autorização para os clientes e projetos selecionados.
+* Os relatórios específicos exigem as permissões correspondentes. Para o relatório analítico de arquivos e Storage, confira os requisitos descritos abaixo.
 {% endhint %}
 
 <figure><img src="../../.gitbook/assets/image (270).png" alt=""><figcaption></figcaption></figure>
@@ -108,31 +108,57 @@ Após clicar, o sistema solicitará o formato do arquivo: **`.xlsx`** (Excel) **
 O sistema gerará automaticamente o relatório e fará o download no formato escolhido direto para seu computador.
 {% endhint %}
 
-### <mark style="color:red;">Identificação das abas do relatório analítico de arquivos</mark>
+### Identificação das abas do relatório analítico de arquivos
 
 {% hint style="info" %}
-<mark style="color:red;">**Requisitos de acesso**</mark>
+**Requisitos de acesso**
 
-<mark style="color:red;">Possuir as permissões necessárias ao relatório desejado. Para o Relatório Analítico de Arquivos, confira Emitir Relatórios e Emitir Relatórios de Arquivos. O Storage requer autorização específica, Emitir Relatórios de Storage, ou o perfil administrativo interno autorizado.</mark>
+Para gerar o Relatório Analítico de Arquivos, o usuário deve possuir as permissões:
+
+* **Emitir Relatórios**;
+* **Emitir Relatórios de Arquivos**.
 {% endhint %}
 
-<mark style="color:red;">No Relatório Analítico de Arquivos, os nomes das pastas passam a identificar as abas do Excel em lugar dos identificadores de pasta. Consulte os resultados na aba correspondente à pasta desejada.</mark>
+O Relatório Analítico de Arquivos organiza as informações exportadas em Excel de acordo com as pastas do repositório do projeto.
 
-<mark style="color:red;">Para obter indicadores de ocupação e exportações configuráveis de arquivos, metadados e repositório físico, consulte a funcionalidade Dados do Repositório — Storage.</mark>
+Cada aba do arquivo é identificada pelo **nome da pasta correspondente**, facilitando a localização e a análise dos registros.
+
+#### **Como consultar as informações?**
+
+1. Gere o Relatório Analítico de Arquivos.
+2. Abra o arquivo Excel disponibilizado pelo sistema.
+3. Localize a aba correspondente à pasta desejada.
+4. Consulte as informações dos arquivos relacionados àquela pasta.
+
+### Mais informações:
 
 <details>
 
-<summary>[novo] Por que o relatório está organizado por nome de pasta?</summary>
+<summary>Precisa consultar o consumo de armazenamento?</summary>
 
-<mark style="color:red;">O Excel identifica as abas pelo nome da pasta do projeto em vez do identificador. A alteração facilita a localização dos registros, mas não altera os documentos nem o escopo da consulta. Confira projeto, filtros e aba selecionada antes de interpretar os resultados.</mark>
+#### **Relatório Analítico de Arquivos x Relatório de Storage**
+
+Embora ambos apresentem informações relacionadas aos arquivos digitais, possuem finalidades distintas.
+
+<table><thead><tr><th width="195">Relatório</th><th>Finalidade</th></tr></thead><tbody><tr><td><strong>Relatório Analítico de Arquivos</strong></td><td>Consultar informações detalhadas dos arquivos, organizadas pelas pastas do repositório.</td></tr><tr><td><strong>Relatório de Storage</strong></td><td>Analisar a ocupação do armazenamento digital e gerar exportações personalizadas de informações sobre arquivos, metadados e repositório físico.</td></tr></tbody></table>
 
 </details>
 
 <details>
 
-<summary>[novo] Por que o relatório ainda não está disponível?</summary>
+<summary>Por que as abas são identificadas pelo nome das pastas?</summary>
 
-<mark style="color:red;">Alguns relatórios são gerados em segundo plano. Se essa for a forma de processamento da opção selecionada, aguarde a conclusão e consulte a Central de Downloads. Para consultar ocupação de armazenamento, use Dados do Repositório — Storage, que tem autorização e opções próprias.</mark>
+A identificação pelo nome da pasta, em substituição ao seu identificador, facilita a navegação pelo relatório e torna a localização das informações mais intuitiva.
+
+Essa organização não altera os documentos, os dados exportados ou os filtros utilizados na consulta.
+
+</details>
+
+<details>
+
+<summary>Por que o relatório ainda não está disponível?</summary>
+
+Dependendo da opção selecionada, o relatório poderá ser processado em segundo plano. Nesses casos, aguarde a conclusão do processamento e consulte a **Central de Downloads**.
 
 </details>
 

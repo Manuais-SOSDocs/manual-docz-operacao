@@ -36,7 +36,7 @@
     * [Novidades da Versão Publicada em 22/09/2026.](ultimas-novidades/repositorio-release-notes/novidades-da-versao-publicada-em-22-09-2026..md)
     * [Novidades da Versão Publicada em 23/10/2026.](ultimas-novidades/repositorio-release-notes/novidades-da-versao-publicada-em-23-10-2026..md)
     * [Novidades da Versão Publicada em 11/11/2026.](ultimas-novidades/repositorio-release-notes/novidades-da-versao-publicada-em-11-11-2026..md)
-    * [\[novo\] Novidades da Versão Publicada em 15/12/2026.](ultimas-novidades/repositorio-release-notes/novidades-da-versao-publicada-em-15-12-2026.md)
+    * [Novidades da Versão Publicada em 15/12/2026.](ultimas-novidades/repositorio-release-notes/novidades-da-versao-publicada-em-15-12-2026.md)
   * [Retrospectiva DocZ - 1º S - 2026](ultimas-novidades/retrospectiva-docz-1o-s-2026.md)
   * [Resumo 2025](ultimas-novidades/resumo-2025.md)
 * [Visão Geral do DocZ](visao-geral-do-docz.md)
@@ -78,6 +78,8 @@
       * [Aba - Relacionamentos](menu-docz/pesquisar/como-pesquisar-objetos/view-object/aba-relacionamentos.md)
       * [Aba - Integrações](menu-docz/pesquisar/como-pesquisar-objetos/view-object/aba-integracoes.md)
   * [Como fazer solicitações de objeto?](menu-docz/pesquisar/como-fazer-solicitacoes-de-objeto.md)
+* [STORAGE](menu-docz/dados-do-repositorio-storage/README.md)
+  * [Configurar Relatório de Storage](menu-docz/dados-do-repositorio-storage/configurar-relatorio-de-storage.md)
 * [SOLICITAÇÕES](menu-docz/solicitacoes/README.md)
   * [Todas as Solicitações](menu-docz/solicitacoes/todas-as-solicitacoes.md)
   * [Solicitações Abertas](menu-docz/solicitacoes/solicitacoes-abertas.md)
@@ -137,7 +139,6 @@
   * [Central de Downloads](menu-docz/relatorios/central-de-downloads.md)
   * [Relatórios Indexação por Etapa](menu-docz/relatorios/relatorios-indexacao-por-etapa.md)
   * [Relatórios Cliente](menu-docz/relatorios/relatorios-cliente.md)
-* [\[novo\] Dados do Repositório — Storage](menu-docz/dados-do-repositorio-storage.md)
 
 ## <i class="fa-down-from-bracket">:down-from-bracket:</i> Aplicativos
 
